@@ -1,5 +1,6 @@
 /* Micro Créatif
    Write abc website languages
+   Version 1.5 — 2026-11-30 ~18:00 (Vietnam time), by Claude AI: k03 removed (RA / Dec / AZ / Alt left the Apps menu), in every language.
    Version 1.4 — 2026-11-26 ~07:55 (Vietnam time), by Claude AI: k28 (Status) says version 1.1 is out (the new version)
    instead of "coming soon", now that it is on the App Store, in the 12 languages.
    Version 1.3 — 2026-11-23 ~14:20 (Vietnam time), by Claude AI: k40 says "the YouTube videos below" instead of
@@ -29,7 +30,6 @@ const WRITE_ABC_LANGUAGES = {
     "strings": {
       "k01": "Startseite",
       "k02": "Apps",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k05": "Write abc",
       "k06": "Alien Sky",
@@ -82,7 +82,6 @@ const WRITE_ABC_LANGUAGES = {
     "strings": {
       "k01": "Home",
       "k02": "Apps",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k05": "Write abc",
       "k06": "Alien Sky",
@@ -135,7 +134,6 @@ const WRITE_ABC_LANGUAGES = {
     "strings": {
       "k01": "Inicio",
       "k02": "Apps",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k05": "Write abc",
       "k06": "Alien Sky",
@@ -188,7 +186,6 @@ const WRITE_ABC_LANGUAGES = {
     "strings": {
       "k01": "Accueil",
       "k02": "Apps",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k05": "Write abc",
       "k06": "Alien Sky",
@@ -241,7 +238,6 @@ const WRITE_ABC_LANGUAGES = {
     "strings": {
       "k01": "Home",
       "k02": "App",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k05": "Write abc",
       "k06": "Alien Sky",
@@ -294,7 +290,6 @@ const WRITE_ABC_LANGUAGES = {
     "strings": {
       "k01": "Trang chủ",
       "k02": "Ứng dụng",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k05": "Write abc",
       "k06": "Alien Sky",
@@ -347,7 +342,6 @@ const WRITE_ABC_LANGUAGES = {
     "strings": {
       "k01": "Главная",
       "k02": "Приложения",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k05": "Write abc",
       "k06": "Alien Sky",
@@ -400,7 +394,6 @@ const WRITE_ABC_LANGUAGES = {
     "strings": {
       "k01": "الرئيسية",
       "k02": "التطبيقات",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k05": "Write abc",
       "k06": "Alien Sky",
@@ -453,7 +446,6 @@ const WRITE_ABC_LANGUAGES = {
     "strings": {
       "k01": "首页",
       "k02": "应用",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k05": "Write abc",
       "k06": "Alien Sky",
@@ -506,7 +498,6 @@ const WRITE_ABC_LANGUAGES = {
     "strings": {
       "k01": "首頁",
       "k02": "應用程式",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k05": "Write abc",
       "k06": "Alien Sky",
@@ -559,7 +550,6 @@ const WRITE_ABC_LANGUAGES = {
     "strings": {
       "k01": "ホーム",
       "k02": "アプリ",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k05": "Write abc",
       "k06": "Alien Sky",
@@ -612,7 +602,6 @@ const WRITE_ABC_LANGUAGES = {
     "strings": {
       "k01": "홈",
       "k02": "앱",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k05": "Write abc",
       "k06": "Alien Sky",

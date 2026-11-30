@@ -1,5 +1,6 @@
 /* Micro Créatif
    Time Travel Sky website languages
+   Version 3.44 — 2026-11-30 ~18:00 (Vietnam time), by Claude AI: nav.radec removed (RA / Dec / AZ / Alt left the Apps menu), in every language.
    Version 3.43 — 2026-11-23 ~15:30 (Vietnam time), by Claude AI: nav.writeAbc = Write abc (Apps menu), in every language.
    Version 3.42 — 2026-11-11 10:50 (Vietnam time), by Claude AI
    App 1.5 (7), in all languages: new sidereal.what.body3 — Fixed Sidereal Time is off by default
@@ -65,7 +66,6 @@ const TIME_TRAVEL_LANGUAGES = {
     "strings": {
       "nav.home": "Home",
       "nav.apps": "Apps",
-      "nav.radec": "RA / Dec / AZ / Alt",
       "nav.virtualTelescope": "Virtual Telescope",
       "nav.alienSky": "Alien Sky",
       "nav.timeTravel": "Time Travel Sky",
@@ -207,7 +207,6 @@ const TIME_TRAVEL_LANGUAGES = {
     "strings": {
       "nav.home": "Accueil",
       "nav.apps": "Apps",
-      "nav.radec": "AD / Déc / AZ / Alt",
       "nav.virtualTelescope": "Télescope virtuel",
       "nav.alienSky": "Alien Sky",
       "nav.timeTravel": "Time Travel Sky",
@@ -349,7 +348,6 @@ const TIME_TRAVEL_LANGUAGES = {
     "strings": {
       "nav.home": "Trang chủ",
       "nav.apps": "Ứng dụng",
-      "nav.radec": "RA / Dec / AZ / Alt",
       "nav.virtualTelescope": "Virtual Telescope",
       "nav.alienSky": "Alien Sky",
       "nav.timeTravel": "Time Travel Sky",
@@ -613,7 +611,6 @@ const TIME_TRAVEL_LANGUAGES = {
       "aria.hero": "Time Travel Sky の紹介",
       "alt.background": "銀河の背景 – Micro Créatif の天文アプリ",
       "alt.appIcon": "Time Travel Sky のアプリアイコン",
-      "nav.radec": "RA / Dec / AZ / Alt",
       "nav.virtualTelescope": "Virtual Telescope",
       "nav.alienSky": "Alien Sky",
       "nav.timeTravel": "Time Travel Sky",
@@ -755,7 +752,6 @@ const TIME_TRAVEL_LANGUAGES = {
       "aria.hero": "Time Travel Sky 介绍",
       "alt.background": "银河背景 – Micro Créatif 天文应用",
       "alt.appIcon": "Time Travel Sky 应用图标",
-      "nav.radec": "RA / Dec / AZ / Alt",
       "nav.virtualTelescope": "Virtual Telescope",
       "nav.alienSky": "Alien Sky",
       "nav.timeTravel": "Time Travel Sky",
@@ -897,7 +893,6 @@ const TIME_TRAVEL_LANGUAGES = {
       "aria.hero": "Time Travel Sky 介紹",
       "alt.background": "銀河背景 – Micro Créatif 天文應用程式",
       "alt.appIcon": "Time Travel Sky 應用程式圖示",
-      "nav.radec": "RA / Dec / AZ / Alt",
       "nav.virtualTelescope": "Virtual Telescope",
       "nav.alienSky": "Alien Sky",
       "nav.timeTravel": "Time Travel Sky",
@@ -1039,7 +1034,6 @@ const TIME_TRAVEL_LANGUAGES = {
       "aria.hero": "Introducción a Time Travel Sky",
       "alt.background": "Fondo de galaxia – apps de astronomía de Micro Créatif",
       "alt.appIcon": "Icono de la app Time Travel Sky",
-      "nav.radec": "RA / Dec / AZ / Alt",
       "nav.virtualTelescope": "Virtual Telescope",
       "nav.alienSky": "Alien Sky",
       "nav.timeTravel": "Time Travel Sky",
@@ -1181,7 +1175,6 @@ const TIME_TRAVEL_LANGUAGES = {
       "aria.hero": "Einführung in Time Travel Sky",
       "alt.background": "Galaxienhintergrund – Astronomie-Apps von Micro Créatif",
       "alt.appIcon": "App-Symbol von Time Travel Sky",
-      "nav.radec": "RA / Dec / AZ / Alt",
       "nav.virtualTelescope": "Virtual Telescope",
       "nav.alienSky": "Alien Sky",
       "nav.timeTravel": "Time Travel Sky",
@@ -1201,7 +1194,6 @@ const TIME_TRAVEL_LANGUAGES = {
     "strings": {
       "nav.home": "Home",
       "nav.apps": "App",
-      "nav.radec": "AR / Dec / AZ / Alt",
       "nav.virtualTelescope": "Telescopio virtuale",
       "nav.alienSky": "Alien Sky",
       "nav.timeTravel": "Time Travel Sky",
@@ -1343,7 +1335,6 @@ const TIME_TRAVEL_LANGUAGES = {
     "strings": {
       "nav.home": "Главная",
       "nav.apps": "Приложения",
-      "nav.radec": "RA / Dec / AZ / Alt",
       "nav.virtualTelescope": "Virtual Telescope",
       "nav.alienSky": "Alien Sky",
       "nav.timeTravel": "Time Travel Sky",
@@ -1486,7 +1477,6 @@ const TIME_TRAVEL_LANGUAGES = {
     "strings": {
       "nav.home": "الصفحة الرئيسية",
       "nav.apps": "التطبيقات",
-      "nav.radec": "RA / Dec / AZ / Alt",
       "nav.virtualTelescope": "Virtual Telescope",
       "nav.alienSky": "Alien Sky",
       "nav.timeTravel": "Time Travel Sky",
@@ -1629,7 +1619,6 @@ const TIME_TRAVEL_LANGUAGES = {
     "strings": {
       "nav.home": "홈",
       "nav.apps": "앱",
-      "nav.radec": "RA / Dec / AZ / Alt",
       "nav.virtualTelescope": "Virtual Telescope",
       "nav.alienSky": "Alien Sky",
       "nav.timeTravel": "Time Travel Sky",

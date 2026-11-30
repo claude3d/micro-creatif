@@ -1,4 +1,4 @@
-/* Micro Créatif - super-programmer article languages - Version 1.3 — 2026-11-23 ~15:30 (Vietnam time), by Claude AI: appWriteAbc = Write abc (Apps menu), in every language | Version 1.2 — 2026-11-02 ~15:40 (Vietnam time), by Claude AI: Sol and Stars removed (the app is dropped) (appSolAndStars removed) | Version 1.1 — 2026-09-29 23:00 EDT — Claude */
+/* Micro Créatif - super-programmer article languages - Version 1.4 — 2026-11-30 ~18:00 (Vietnam time), by Claude AI: appRadec removed (RA / Dec / AZ / Alt left the Apps menu), in every language | Version 1.3 — 2026-11-23 ~15:30 (Vietnam time), by Claude AI: appWriteAbc = Write abc (Apps menu), in every language | Version 1.2 — 2026-11-02 ~15:40 (Vietnam time), by Claude AI: Sol and Stars removed (the app is dropped) (appSolAndStars removed) | Version 1.1 — 2026-09-29 23:00 EDT — Claude */
 const SUPER_LANGUAGES = {
   "en": {
     "label": "English",
@@ -9,7 +9,6 @@ const SUPER_LANGUAGES = {
     "navAbout": "About",
     "navContact": "Contact",
     "languageSelector": "Choose language",
-    "appRadec": "RA / Dec / AZ / Alt",
     "appVirtualTelescope": "Virtual Telescope",
     "appAlienSky": "Alien Sky",
     "appTimeTravelSky": "Time Travel Sky",
@@ -143,7 +142,6 @@ const SUPER_LANGUAGES = {
     "navAbout": "À propos",
     "navContact": "Contact",
     "languageSelector": "Choisir la langue",
-    "appRadec": "RA / Dec / AZ / Alt",
     "appVirtualTelescope": "Virtual Telescope",
     "appAlienSky": "Alien Sky",
     "appTimeTravelSky": "Time Travel Sky",
@@ -272,7 +270,6 @@ const SUPER_LANGUAGES = {
     "navAbout": "Giới thiệu",
     "navContact": "Liên hệ",
     "languageSelector": "Chọn ngôn ngữ",
-    "appRadec": "RA / Dec / AZ / Alt",
     "appVirtualTelescope": "Virtual Telescope",
     "appAlienSky": "Alien Sky",
     "appTimeTravelSky": "Time Travel Sky",
@@ -406,7 +403,6 @@ const SUPER_LANGUAGES = {
     "navAbout": "概要",
     "navContact": "お問い合わせ",
     "languageSelector": "言語を選択",
-    "appRadec": "RA / Dec / AZ / Alt",
     "appVirtualTelescope": "Virtual Telescope",
     "appAlienSky": "Alien Sky",
     "appTimeTravelSky": "Time Travel Sky",
@@ -540,7 +536,6 @@ const SUPER_LANGUAGES = {
     "navAbout": "关于",
     "navContact": "联系",
     "languageSelector": "选择语言",
-    "appRadec": "RA / Dec / AZ / Alt",
     "appVirtualTelescope": "Virtual Telescope",
     "appAlienSky": "Alien Sky",
     "appTimeTravelSky": "Time Travel Sky",
@@ -674,7 +669,6 @@ const SUPER_LANGUAGES = {
     "navAbout": "關於",
     "navContact": "聯絡",
     "languageSelector": "選擇語言",
-    "appRadec": "RA / Dec / AZ / Alt",
     "appVirtualTelescope": "Virtual Telescope",
     "appAlienSky": "Alien Sky",
     "appTimeTravelSky": "Time Travel Sky",
@@ -808,7 +802,6 @@ const SUPER_LANGUAGES = {
     "navAbout": "Acerca de",
     "navContact": "Contacto",
     "languageSelector": "Elegir idioma",
-    "appRadec": "RA / Dec / AZ / Alt",
     "appVirtualTelescope": "Virtual Telescope",
     "appAlienSky": "Alien Sky",
     "appTimeTravelSky": "Time Travel Sky",
@@ -942,7 +935,6 @@ const SUPER_LANGUAGES = {
     "navAbout": "Über uns",
     "navContact": "Kontakt",
     "languageSelector": "Sprache auswählen",
-    "appRadec": "RA / Dec / AZ / Alt",
     "appVirtualTelescope": "Virtual Telescope",
     "appAlienSky": "Alien Sky",
     "appTimeTravelSky": "Time Travel Sky",
@@ -1076,7 +1068,6 @@ const SUPER_LANGUAGES = {
     "navAbout": "حول",
     "navContact": "اتصل بنا",
     "languageSelector": "اختر اللغة",
-    "appRadec": "RA / Dec / AZ / Alt",
     "appVirtualTelescope": "Virtual Telescope",
     "appAlienSky": "Alien Sky",
     "appTimeTravelSky": "Time Travel Sky",
@@ -1210,7 +1201,6 @@ const SUPER_LANGUAGES = {
     "navAbout": "정보",
     "navContact": "연락처",
     "languageSelector": "언어 선택",
-    "appRadec": "RA / Dec / AZ / Alt",
     "appVirtualTelescope": "Virtual Telescope",
     "appAlienSky": "Alien Sky",
     "appTimeTravelSky": "Time Travel Sky",
@@ -1344,7 +1334,6 @@ const SUPER_LANGUAGES = {
     "navAbout": "Chi siamo",
     "navContact": "Contatti",
     "languageSelector": "Scegli la lingua",
-    "appRadec": "RA / Dec / AZ / Alt",
     "appVirtualTelescope": "Virtual Telescope",
     "appAlienSky": "Alien Sky",
     "appTimeTravelSky": "Time Travel Sky",
@@ -1478,7 +1467,6 @@ const SUPER_LANGUAGES = {
     "navAbout": "О нас",
     "navContact": "Контакты",
     "languageSelector": "Выберите язык",
-    "appRadec": "RA / Dec / AZ / Alt",
     "appVirtualTelescope": "Virtual Telescope",
     "appAlienSky": "Alien Sky",
     "appTimeTravelSky": "Time Travel Sky",
@@ -1659,7 +1647,7 @@ const SUPER_LANGUAGES = {
 
     const map = {
       navHome:"navHome", navApps:"navApps", navAbout:"navAbout", navContact:"navContact",
-      appRadec:"appRadec", appVirtualTelescope:"appVirtualTelescope",
+      appVirtualTelescope:"appVirtualTelescope",
       appAlienSky:"appAlienSky",
       appTimeTravelSky:"appTimeTravelSky", appWriteAbc:"appWriteAbc", locations:"locations"
     };

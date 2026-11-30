@@ -2,6 +2,7 @@
 <html lang="en">
 <!-- Micro Créatif -->
 <!-- index.html -->
+<!-- Version 7.31 — 2026-11-30 ~18:00 (Vietnam time), by Claude AI: RA / Dec / AZ / Alt removed from the Apps menu (its converter is now part of Virtual Telescope Pro; the old address sends visitors to virtual-telescope.html); its icon and the mention in the description removed; languages file loaded as ?v=3.5 -->
 <!-- Version 7.30 — 2026-11-23 ~15:25 (Vietnam time), by Claude AI: the Write abc icon is images/WriteABC-framed.png: the app icon inside the same thin blue rounded frame on black as the astronomy icons, so it no longer looks bigger than them -->
 <!-- Version 7.29 — 2026-11-23 ~15:20 (Vietnam time), by Claude AI: Write abc added: in the Apps menu after a thin line under the astronomy apps, and its icon on a row of its own under a thin line below the astronomy icons; languages file loaded as ?v=3.4 -->
 <!-- Version 7.28 — 2026-11-02 ~15:35 (Vietnam time), by Claude AI: the ▾ beside Apps is as tall as the menu text (1.0em, was 0.8em) -->
@@ -13,7 +14,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Micro Créatif – Astronomy Apps for Exploring and Understanding the Sky</title>
-<meta name="description" content="Micro Créatif develops astronomy apps for exploring, observing, and understanding the sky. RA/Dec/AZ/Alt, Virtual Telescope, Alien Sky, and Time Travel Sky provide tools for celestial coordinates, telescope simulation, stars, planets, and the sky across time and space.">
+<meta name="description" content="Micro Créatif develops astronomy apps for exploring, observing, and understanding the sky. Virtual Telescope, Alien Sky, and Time Travel Sky provide tools for celestial coordinates, telescope simulation, stars, planets, and the sky across time and space.">
 <meta name="author" content="Micro Créatif">
 <meta name="robots" content="index, follow">
 <meta property="og:title" content="Micro Créatif – Astronomy Apps for Exploring and Understanding the Sky">
@@ -314,7 +315,6 @@ left:9px;
 <div class="dropdown">
 <a id="navApps"><span data-i18n="navApps"></span><span class="nav-caret-icon" aria-hidden="true">▾</span></a>
 <div class="submenu" id="appsMenu">
-<a href="radec-calculator.html" data-i18n="appRadec"></a>
 <a href="virtual-telescope.html" data-i18n="appVirtualTelescope"></a>
 <a href="alien-sky.html" data-i18n="appAlienSky"></a>
 <a href="time-travel.html" data-i18n="appTimeTravelSky"></a>
@@ -343,15 +343,6 @@ left:9px;
 
 <section class="apps" data-i18n-aria="ourApps">
 <div class="app-grid">
-
-<div class="app">
-<a href="radec-calculator.html">
-<div class="icon">
-<img src="images/RADEC.png" data-i18n-alt="radecAlt" alt="">
-</div>
-<p data-i18n="appRadec"></p>
-</a>
-</div>
 
 <div class="app">
 <a href="virtual-telescope.html">
@@ -397,7 +388,7 @@ left:9px;
 <footer>
     <p>© Micro Créatif</p>
     <p data-i18n="locations"></p>
-    <p>Version 7.30</p>
+    <p>Version 7.31</p>
     
 </footer>
 
@@ -486,6 +477,6 @@ window.location.href=target;
 },true);
 });
 </script>
-<script src="index-languages.js?v=3.4" defer></script>
+<script src="index-languages.js?v=3.5" defer></script>
 </body>
 </html>

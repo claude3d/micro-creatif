@@ -1,5 +1,6 @@
 /* Micro Créatif
    Alien Sky website languages
+   Version 3.7 — 2026-11-30 ~18:00 (Vietnam time), by Claude AI: k03 removed (RA / Dec / AZ / Alt left the Apps menu), in every language.
    Version 3.6 — 2026-11-23 ~15:30 (Vietnam time), by Claude AI: k05 = Write abc (Apps menu), in every language.
    Version 3.5 — 2026-11-22 ~12:30 (Vietnam time), by Claude AI: captions follow the new website pictures (from the Mac
    App Store set): k57 (coming back home, the Earth near Canopus), k95 (Helvetios / 51 Pegasi and 51 Peg b), new k104
@@ -88,7 +89,6 @@ const ALIEN_SKY_LANGUAGES = {
     "strings": {
       "k01": "Startseite",
       "k02": "Apps",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k06": "Alien Sky",
       "k07": "Time Travel Sky",
@@ -195,7 +195,6 @@ const ALIEN_SKY_LANGUAGES = {
     "strings": {
       "k01": "Home",
       "k02": "Apps",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k06": "Alien Sky",
       "k07": "Time Travel Sky",
@@ -302,7 +301,6 @@ const ALIEN_SKY_LANGUAGES = {
     "strings": {
       "k01": "Inicio",
       "k02": "Apps",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k06": "Alien Sky",
       "k07": "Time Travel Sky",
@@ -409,7 +407,6 @@ const ALIEN_SKY_LANGUAGES = {
     "strings": {
       "k01": "Accueil",
       "k02": "Apps",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k06": "Alien Sky",
       "k07": "Time Travel Sky",
@@ -516,7 +513,6 @@ const ALIEN_SKY_LANGUAGES = {
     "strings": {
       "k01": "Home",
       "k02": "App",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k06": "Alien Sky",
       "k07": "Time Travel Sky",
@@ -623,7 +619,6 @@ const ALIEN_SKY_LANGUAGES = {
     "strings": {
       "k01": "Trang chủ",
       "k02": "Ứng dụng",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k06": "Alien Sky",
       "k07": "Time Travel Sky",
@@ -730,7 +725,6 @@ const ALIEN_SKY_LANGUAGES = {
     "strings": {
       "k01": "Главная",
       "k02": "Приложения",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k06": "Alien Sky",
       "k07": "Time Travel Sky",
@@ -837,7 +831,6 @@ const ALIEN_SKY_LANGUAGES = {
     "strings": {
       "k01": "الرئيسية",
       "k02": "التطبيقات",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k06": "Alien Sky",
       "k07": "Time Travel Sky",
@@ -944,7 +937,6 @@ const ALIEN_SKY_LANGUAGES = {
     "strings": {
       "k01": "首页",
       "k02": "应用",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k06": "Alien Sky",
       "k07": "Time Travel Sky",
@@ -1051,7 +1043,6 @@ const ALIEN_SKY_LANGUAGES = {
     "strings": {
       "k01": "首頁",
       "k02": "應用程式",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k06": "Alien Sky",
       "k07": "Time Travel Sky",
@@ -1158,7 +1149,6 @@ const ALIEN_SKY_LANGUAGES = {
     "strings": {
       "k01": "ホーム",
       "k02": "アプリ",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k06": "Alien Sky",
       "k07": "Time Travel Sky",
@@ -1265,7 +1255,6 @@ const ALIEN_SKY_LANGUAGES = {
     "strings": {
       "k01": "홈",
       "k02": "앱",
-      "k03": "RA / Dec / AZ / Alt",
       "k04": "Virtual Telescope",
       "k06": "Alien Sky",
       "k07": "Time Travel Sky",
