@@ -3,6 +3,8 @@
 <html lang="en">
 <!-- Micro Créatif -->
 <!-- virtual-telescope.html -->
+<!-- Version 2.5 — 2026-11-30 ~18:00 (Vietnam time), by Claude AI: the four pictures are left out until the new screenshots are made (the page goes online now without the old app's pictures); their captions (k11–k14) and the .screenshots styles stay ready for them -->
+<!-- Version 2.4 — 2026-11-30 ~18:00 (Vietnam time), by Claude AI: one page for both apps, Virtual Telescope (free) and Virtual Telescope Pro: new title, "Version 2.0" heading removed, four new pictures (VT-Sky, VT-Telescope, VT-Messier, VT-Converter), Free vs Pro table with an App Store button for each app (shown as "Coming soon" until the apps are live), four cards (the sky right now, your telescope, made for the night, the Pro converter), a note saying the Messier pictures are long-exposure photographs, privacy line adds "Your location stays on this device."; RA / Dec / AZ / Alt removed from the Apps menu (its converter is now part of Virtual Telescope Pro); unused styles removed; languages file loaded as ?v=1.5 (12 languages) -->
 <!-- Version 2.3 — 2026-11-23 ~15:30 (Vietnam time), by Claude AI: Write abc added to the Apps menu, after a thin line under the astronomy apps (k05); languages file loaded as ?v=1.4 -->
 <!-- Version 2.2 — 2026-11-02 ~15:35 (Vietnam time), by Claude AI: the ▾ beside Apps is as tall as the menu text (1.0em, was 0.8em) -->
 <!-- Version 2.1 — 2026-11-02 ~15:30 (Vietnam time), by Claude AI: the ▾ beside Apps is larger and brighter: 0.8 of the menu text (was 10px) at 0.9 opacity (was 0.7) -->
@@ -12,13 +14,13 @@
 <!-- 10-language selector and page translations: 2026-08-16 -->
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Virtual Telescope – Micro Créatif</title>
-<meta content="Virtual Telescope is a Micro Créatif astronomy app concept for telescope observers. Enter telescope and eyepiece parameters, choose a target position, and visualize the true field of view with stars down to a selected magnitude. Star positions are based on catalogue data and corrected for the selected observation date." name="description"/>
-<meta content="virtual telescope, telescope field of view, eyepiece calculator, TFOV, astronomy app, telescope app, star field, amateur astronomy, Micro Créatif" name="keywords"/>
+<title>Virtual Telescope &amp; Virtual Telescope Pro – Micro Créatif</title>
+<meta content="Virtual Telescope (free) shows the sky as it is right now from where you are, and the view in your own telescope. Virtual Telescope Pro adds a coordinate converter, about 2.5 million stars, 110 Messier objects and the moons of Mars, Jupiter and Saturn." name="description"/>
+<meta content="Virtual Telescope, Virtual Telescope Pro, telescope app, telescope view, RA Dec converter, hour angle, azimuth altitude, Messier objects, alignment stars, amateur astronomy, Micro Créatif" name="keywords"/>
 <meta content="Micro Créatif" name="author"/>
 <meta content="index, follow" name="robots"/>
-<meta content="Virtual Telescope – Micro Créatif" property="og:title"/>
-<meta content="Visualize a telescope field of view from telescope, eyepiece, RA/Dec, and magnitude settings, with catalogue star positions corrected for the selected date." property="og:description"/>
+<meta content="Virtual Telescope &amp; Virtual Telescope Pro – Micro Créatif" property="og:title"/>
+<meta content="Virtual Telescope (free) shows the sky as it is right now from where you are, and the view in your own telescope. Virtual Telescope Pro adds a coordinate converter, about 2.5 million stars, 110 Messier objects and the moons of Mars, Jupiter and Saturn." property="og:description"/>
 <meta content="https://microcreatif.ca/virtual-telescope.html" property="og:url"/>
 <meta content="https://microcreatif.ca/images/og-virtual-telescope.jpg" property="og:image"/>
 <meta content="website" property="og:type"/>
@@ -179,11 +181,10 @@ margin:0 0 10px;
 color:#00ff28;
 text-shadow:0 0 18px rgba(0,255,60,0.65);
 }
-.app-version{
-font-size:0.45em;
-font-weight:normal;
-margin-inline-start:1.2em;
-white-space:nowrap;
+.h1-pro{
+display:block;
+font-size:0.6em;
+margin-top:6px;
 }
 .subtitle{
 font-size:22px;
@@ -222,9 +223,65 @@ max-width:1120px;
 margin:0 auto;
 padding:0 20px 40px;
 }
+.compare{
+background:rgba(0,0,0,0.52);
+border:1px solid rgba(255,255,255,0.24);
+border-radius:18px;
+padding:24px;
+box-shadow:0 0 18px rgba(0,255,60,0.14);
+}
+.compare h2{
+font-size:30px;
+margin:0 0 10px;
+color:#dfffe2;
+}
+.compare > p{
+font-size:17px;
+line-height:1.45;
+max-width:760px;
+margin:0 auto 18px;
+}
+.compare table{
+width:100%;
+border-collapse:collapse;
+font-size:17px;
+line-height:1.35;
+}
+.compare th,.compare td{
+padding:10px 12px;
+border-bottom:1px solid rgba(255,255,255,0.16);
+}
+.compare th{
+font-size:20px;
+color:#dfffe2;
+vertical-align:bottom;
+}
+.compare td:first-child{text-align:start;}
+.compare td:not(:first-child),.compare th{width:28%;}
+.compare th:first-child{width:auto;}
+.compare tfoot td{border-bottom:none;padding-top:18px;}
+.tag{
+display:block;
+font-size:14px;
+font-weight:normal;
+opacity:0.8;
+margin-top:4px;
+}
+.yes{color:#00ff28;font-size:20px;}
+.no{opacity:0.5;}
+.store-btn{
+display:inline-block;
+padding:10px 18px;
+border-radius:24px;
+border:1px solid rgba(0,255,60,0.6);
+color:white;
+text-decoration:none;
+font-size:16px;
+background:rgba(0,255,60,0.08);
+}
 .cards{
 display:grid;
-grid-template-columns:repeat(3, 1fr);
+grid-template-columns:repeat(2, 1fr);
 gap:18px;
 margin:24px 0;
 }
@@ -240,30 +297,13 @@ font-size:25px;
 margin:0 0 12px;
 color:#dfffe2;
 }
-.card p,.card li{
+.card p{
 font-size:17px;
 line-height:1.45;
 }
-.card ul{
-text-align:left;
-margin:0 auto;
-max-width:760px;
-}
-.wide{
-grid-column:span 2;
-}
-.status{
-max-width:760px;
-margin:28px auto;
-background:rgba(0,0,0,0.52);
-border:1px solid rgba(255,255,255,0.24);
-border-radius:18px;
-padding:24px;
-}
-.status h2{
-font-size:30px;
-margin:0 0 12px;
-color:#dfffe2;
+.note{
+max-width:860px;
+margin:0 auto 28px;
 }
 .back{
 display:inline-block;
@@ -291,8 +331,12 @@ h1{font-size:38px;}
 .subtitle{font-size:18px;}
 .screenshots{grid-template-columns:1fr;}
 .cards{grid-template-columns:1fr;}
-.wide{grid-column:span 1;}
 .app-icon{width:96px;height:96px;}
+.compare{padding:18px 10px;}
+.compare table{font-size:15px;}
+.compare th{font-size:16px;}
+.compare th,.compare td{padding:8px 6px;}
+.store-btn{display:block;font-size:13px;padding:8px 4px;border-radius:16px;}
 }
 
 /* Multilingual layout */
@@ -304,16 +348,6 @@ html[dir="rtl"] .lang-select-wrap .lang-caret-icon{right:auto;left:11px;}
 html[dir="rtl"] .lang-select-wrap .lang-globe-icon{right:9px;}
 html[dir="rtl"] .lang-select-wrap .lang-caret-icon{left:9px;}
 }
-html[dir="rtl"] .grid,
-html[dir="rtl"] .feature-list,
-html[dir="rtl"] .advanced,
-html[dir="rtl"] .advanced-block,
-html[dir="rtl"] .card ul{text-align:right;}
-html[dir="rtl"] ul{padding-left:0;padding-right:24px;}
-html[dir="rtl"] .advanced-block ul{padding-left:0;padding-right:23px;}
-html[dir="rtl"] .key-row{direction:ltr;}
-html[dir="rtl"] .key-row > span{direction:rtl;text-align:right;}
-html[dir="rtl"] .key-row code{direction:ltr;}
 @media (max-width:760px){nav{flex-wrap:wrap;justify-content:center;}}
 </style>
 </head>
@@ -326,7 +360,6 @@ html[dir="rtl"] .key-row code{direction:ltr;}
 <div class="dropdown">
 <a id="navApps"><span data-i18n="k02"></span><span class="nav-caret-icon" aria-hidden="true">▾</span></a>
 <div class="submenu" id="appsMenu">
-<a data-i18n="k03" href="radec-calculator.html"></a>
 <a data-i18n="k04" href="virtual-telescope.html"></a>
 <a data-i18n="k06" href="alien-sky.html"></a>
 <a data-i18n="k07" href="time-travel.html"></a>
@@ -345,54 +378,64 @@ html[dir="rtl"] .key-row code{direction:ltr;}
 </header>
 <section class="hero">
 <div class="app-icon"><img alt="Virtual Telescope app icon" src="images/VirtualTelescope.png"/></div>
-<h1><span data-i18n="k10"></span><span class="app-version">Version 2.0</span></h1>
-<p class="subtitle" data-i18n="k11"></p>
-</section>
-<section aria-label="Virtual Telescope screenshots" class="screenshots">
-<div class="shot"><img alt="Virtual Telescope star field view centered on Deneb" src="images/VT-1.png"/><p class="caption" data-i18n="k12"></p></div>
-<div class="shot"><img alt="Virtual Telescope input screen" src="images/VT-2.png"/><p class="caption" data-i18n="k13"></p></div>
+<h1>Virtual Telescope<span class="h1-pro">&amp; Virtual Telescope Pro</span></h1>
+<p class="subtitle" data-i18n="k10"></p>
 </section>
 <main class="content">
+<section class="compare">
+<h2 data-i18n="k15"></h2>
+<p data-i18n="k16"></p>
+<table>
+<thead>
+<tr><th></th><th>Virtual Telescope<span class="tag" data-i18n="k17"></span></th><th>Virtual Telescope Pro</th></tr>
+</thead>
+<tbody>
+<tr><td data-i18n="k18"></td><td data-i18n="k19"></td><td data-i18n="k20"></td></tr>
+<tr><td data-i18n="k21"></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td data-i18n="k22"></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td data-i18n="k23"></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td data-i18n="k24"></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td data-i18n="k25"></td><td class="no">—</td><td class="yes">✓</td></tr>
+<tr><td data-i18n="k26"></td><td class="no">—</td><td class="yes">✓</td></tr>
+<tr><td data-i18n="k27"></td><td class="no">—</td><td class="yes">✓</td></tr>
+<tr><td data-i18n="k28"></td><td class="no">—</td><td class="yes">✓</td></tr>
+<tr><td data-i18n="k29"></td><td class="no">—</td><td class="yes">✓</td></tr>
+</tbody>
+<tfoot>
+<!-- App Store buttons: once an app is live, its <span> becomes <a class="store-btn" href="https://apps.apple.com/app/id…" rel="noopener" target="_blank"> -->
+<tr><td></td><td><span class="store-btn" data-i18n="k30"></span></td><td><span class="store-btn" data-i18n="k30"></span></td></tr>
+</tfoot>
+</table>
+</section>
 <div class="cards">
 <div class="card">
-<h2 data-i18n="k14"></h2>
-<p data-i18n="k15"></p>
+<h2 data-i18n="k31"></h2>
+<p data-i18n="k32"></p>
 </div>
 <div class="card">
-<h2 data-i18n="k16"></h2>
-<p data-i18n="k17"></p>
+<h2 data-i18n="k33"></h2>
+<p data-i18n="k34"></p>
 </div>
 <div class="card">
-<h2 data-i18n="k18"></h2>
-<p data-i18n="k19"></p>
+<h2 data-i18n="k35"></h2>
+<p data-i18n="k36"></p>
 </div>
 <div class="card">
-<h2 data-i18n="k20"></h2>
-<p data-i18n="k21"></p>
-</div>
-<div class="card wide">
-<h2 data-i18n="k22"></h2>
-<ul>
-<li data-i18n="k23"></li>
-<li data-i18n="k24"></li>
-<li data-i18n="k25"></li>
-<li data-i18n="k26"></li>
-<li data-i18n="k27"></li>
-<li data-i18n="k28"></li>
-</ul>
+<h2 data-i18n="k37"></h2>
+<p data-i18n="k38"></p>
 </div>
 </div>
-<section class="status">
-<h2 data-i18n="k29"></h2>
-<p data-i18n="k30"></p>
-<a class="back" data-i18n="k31" href="index.html"></a>
-</section>
+<div class="card note">
+<h2 data-i18n="k39"></h2>
+<p data-i18n="k40"></p>
+</div>
+<a class="back" data-i18n="k41" href="index.html"></a>
 </main>
 <footer>
 <p>© Micro Créatif</p>
-<p data-i18n="k32"></p>
-<p>Version 2.3</p>
-<p data-i18n="k33"></p>
+<p data-i18n="k42"></p>
+<p>Version 2.5</p>
+<p data-i18n="k43"></p>
 </footer>
 <script>
 const appsButton=document.getElementById("navApps");
@@ -408,7 +451,7 @@ document.querySelectorAll(".submenu a").forEach(function(link){
 link.addEventListener("click",function(){menu.style.display="none";});
 });
 </script>
-<script defer="" src="virtual-telescope-languages.js?v=1.4"></script>
+<script defer="" src="virtual-telescope-languages.js?v=1.5"></script>
 <script>
 (function(){
 const box=document.getElementById("stars");
