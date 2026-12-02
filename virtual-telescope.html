@@ -3,6 +3,16 @@
 <html lang="en">
 <!-- Micro Créatif -->
 <!-- virtual-telescope.html -->
+<!-- Version 3.5 — 2026-12-02 15:00 (Vietnam time), by Claude AI: the star-information caption (k51) says about 2.5 million stars, like the rest of the page (the full AT-HYG catalog has over 2.5 million); languages file loaded as ?v=2.3 -->
+<!-- Version 3.4 — 2026-12-02 14:55 (Vietnam time), by Claude AI: "the main moons" of Mars, Jupiter and Saturn instead of "the moons" (Pro shows some of them, not all): page description, Titan caption (k13), Free vs Pro table (k27), star-information caption (k51); languages file loaded as ?v=2.2 -->
+<!-- Version 3.3 — 2026-12-02 14:50 (Vietnam time), by Claude AI: the Titan caption (k13) says that a tap on any moon of Mars, Jupiter or Saturn gives its information, Titan being the example; languages file loaded as ?v=2.1 -->
+<!-- Version 3.2 — 2026-12-02 14:45 (Vietnam time), by Claude AI: an 11th picture, a star’s information (VT-Star-Info.jpg), labelled "Free and Pro", after Titan, with its caption (k51); the Titan caption (k13) is shorter, as the new one says what a tap shows in each app; languages file loaded as ?v=2.0 -->
+<!-- Version 3.1 — 2026-12-02 14:40 (Vietnam time), by Claude AI: Titan moved after Saturn (now the last picture) -->
+<!-- Version 3.0 — 2026-12-02 14:35 (Vietnam time), by Claude AI: the pictures reordered: Converter, My Telescope, Go To, Moon Planets & Sun, Titan, Alignment Stars, All Stars, Messier Objects, Settings, Saturn -->
+<!-- Version 2.9 — 2026-12-02 14:30 (Vietnam time), by Claude AI: the Go To picture is labelled "Pro" again (its menu with Alignment Stars, All Stars and Messier Objects is Pro only; the free app's Moon, Planets & Sun list is in its own picture), and its caption (k45) is back to 2.6's; languages file loaded as ?v=1.9 -->
+<!-- Version 2.8 — 2026-12-02 14:25 (Vietnam time), by Claude AI: the Titan picture stays "Pro" (the planets' moons are Pro only); its caption (k13) now says that tapping a star or a planet for its information works in both apps; languages file loaded as ?v=1.8 -->
+<!-- Version 2.7 — 2026-12-02 14:20 (Vietnam time), by Claude AI: the Saturn picture and the Go To picture are labelled "Free and Pro" (was "Pro"): Saturn and its rings are in both apps (its moons are too small to see in the picture), and the free app's Go To has the Moon, the planets and the Sun; their captions say so (k12, k45) -->
+<!-- Version 2.6 — 2026-12-02 14:15 (Vietnam time), by Claude AI: the ten new pictures of Virtual Telescope Pro (taken on the iPad), each with a label saying which app has it — "Pro" or "Free and Pro" (k50) — and a caption (k11–k14 rewritten for the new pictures, k44–k49 new); .badge styles; languages file loaded as ?v=1.6 -->
 <!-- Version 2.5 — 2026-11-30 ~18:00 (Vietnam time), by Claude AI: the four pictures are left out until the new screenshots are made (the page goes online now without the old app's pictures); their captions (k11–k14) and the .screenshots styles stay ready for them -->
 <!-- Version 2.4 — 2026-11-30 ~18:00 (Vietnam time), by Claude AI: one page for both apps, Virtual Telescope (free) and Virtual Telescope Pro: new title, "Version 2.0" heading removed, four new pictures (VT-Sky, VT-Telescope, VT-Messier, VT-Converter), Free vs Pro table with an App Store button for each app (shown as "Coming soon" until the apps are live), four cards (the sky right now, your telescope, made for the night, the Pro converter), a note saying the Messier pictures are long-exposure photographs, privacy line adds "Your location stays on this device."; RA / Dec / AZ / Alt removed from the Apps menu (its converter is now part of Virtual Telescope Pro); unused styles removed; languages file loaded as ?v=1.5 (12 languages) -->
 <!-- Version 2.3 — 2026-11-23 ~15:30 (Vietnam time), by Claude AI: Write abc added to the Apps menu, after a thin line under the astronomy apps (k05); languages file loaded as ?v=1.4 -->
@@ -15,12 +25,12 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Virtual Telescope &amp; Virtual Telescope Pro – Micro Créatif</title>
-<meta content="Virtual Telescope (free) shows the sky as it is right now from where you are, and the view in your own telescope. Virtual Telescope Pro adds a coordinate converter, about 2.5 million stars, 110 Messier objects and the moons of Mars, Jupiter and Saturn." name="description"/>
+<meta content="Virtual Telescope (free) shows the sky as it is right now from where you are, and the view in your own telescope. Virtual Telescope Pro adds a coordinate converter, about 2.5 million stars, 110 Messier objects and the main moons of Mars, Jupiter and Saturn." name="description"/>
 <meta content="Virtual Telescope, Virtual Telescope Pro, telescope app, telescope view, RA Dec converter, hour angle, azimuth altitude, Messier objects, alignment stars, amateur astronomy, Micro Créatif" name="keywords"/>
 <meta content="Micro Créatif" name="author"/>
 <meta content="index, follow" name="robots"/>
 <meta content="Virtual Telescope &amp; Virtual Telescope Pro – Micro Créatif" property="og:title"/>
-<meta content="Virtual Telescope (free) shows the sky as it is right now from where you are, and the view in your own telescope. Virtual Telescope Pro adds a coordinate converter, about 2.5 million stars, 110 Messier objects and the moons of Mars, Jupiter and Saturn." property="og:description"/>
+<meta content="Virtual Telescope (free) shows the sky as it is right now from where you are, and the view in your own telescope. Virtual Telescope Pro adds a coordinate converter, about 2.5 million stars, 110 Messier objects and the main moons of Mars, Jupiter and Saturn." property="og:description"/>
 <meta content="https://microcreatif.ca/virtual-telescope.html" property="og:url"/>
 <meta content="https://microcreatif.ca/images/og-virtual-telescope.jpg" property="og:image"/>
 <meta content="website" property="og:type"/>
@@ -210,6 +220,7 @@ overflow:hidden;
 }
 .shot img{
 width:100%;
+height:auto;
 display:block;
 }
 .caption{
@@ -218,6 +229,16 @@ line-height:1.35;
 margin:10px 12px 14px;
 opacity:0.86;
 }
+.badge{
+display:inline-block;
+padding:2px 10px;
+margin-inline-end:8px;
+border-radius:12px;
+font-size:13px;
+font-weight:bold;
+}
+.badge.pro{background:#00ff28;color:black;}
+.badge.both{border:1px solid rgba(255,255,255,0.75);color:white;}
 .content{
 max-width:1120px;
 margin:0 auto;
@@ -381,6 +402,19 @@ html[dir="rtl"] .lang-select-wrap .lang-caret-icon{left:9px;}
 <h1>Virtual Telescope<span class="h1-pro">&amp; Virtual Telescope Pro</span></h1>
 <p class="subtitle" data-i18n="k10"></p>
 </section>
+<section class="screenshots">
+<div class="shot"><img alt="Virtual Telescope Pro – the coordinate converter" height="1200" loading="lazy" src="images/VT-Conversion.jpg" width="1600"/><p class="caption"><span class="badge pro">Pro</span><span data-i18n="k11"></span></p></div>
+<div class="shot"><img alt="Virtual Telescope Pro – the My Telescope panel" height="1200" loading="lazy" src="images/VT-My-Telescope.jpg" width="1600"/><p class="caption"><span class="badge both" data-i18n="k50"></span><span data-i18n="k44"></span></p></div>
+<div class="shot"><img alt="Virtual Telescope Pro – the Go To menu" height="1200" loading="lazy" src="images/VT-Go-To.jpg" width="1600"/><p class="caption"><span class="badge pro">Pro</span><span data-i18n="k45"></span></p></div>
+<div class="shot"><img alt="Virtual Telescope Pro – the Moon, planets and Sun list" height="1200" loading="lazy" src="images/VT-Moon-Planets-Sun.jpg" width="1600"/><p class="caption"><span class="badge both" data-i18n="k50"></span><span data-i18n="k14"></span></p></div>
+<div class="shot"><img alt="Virtual Telescope Pro – the alignment stars list" height="1200" loading="lazy" src="images/VT-Alignment-Stars.jpg" width="1600"/><p class="caption"><span class="badge pro">Pro</span><span data-i18n="k48"></span></p></div>
+<div class="shot"><img alt="Virtual Telescope Pro – the All Stars search" height="1200" loading="lazy" src="images/VT-All-Stars.jpg" width="1600"/><p class="caption"><span class="badge pro">Pro</span><span data-i18n="k47"></span></p></div>
+<div class="shot"><img alt="Virtual Telescope Pro – the Messier objects list" height="1200" loading="lazy" src="images/VT-Messier-Objects.jpg" width="1600"/><p class="caption"><span class="badge pro">Pro</span><span data-i18n="k46"></span></p></div>
+<div class="shot"><img alt="Virtual Telescope Pro – the Settings panel" height="1200" loading="lazy" src="images/VT-Settings.jpg" width="1600"/><p class="caption"><span class="badge pro">Pro</span><span data-i18n="k49"></span></p></div>
+<div class="shot"><img alt="Virtual Telescope Pro – Saturn in the telescope view" height="1200" loading="lazy" src="images/VT-Saturn-Moons.jpg" width="1600"/><p class="caption"><span class="badge both" data-i18n="k50"></span><span data-i18n="k12"></span></p></div>
+<div class="shot"><img alt="Virtual Telescope Pro – information on Saturn’s moon Titan" height="1200" loading="lazy" src="images/VT-Titan.jpg" width="1600"/><p class="caption"><span class="badge pro">Pro</span><span data-i18n="k13"></span></p></div>
+<div class="shot"><img alt="Virtual Telescope Pro – a star’s information" height="1200" loading="lazy" src="images/VT-Star-Info.jpg" width="1600"/><p class="caption"><span class="badge both" data-i18n="k50"></span><span data-i18n="k51"></span></p></div>
+</section>
 <main class="content">
 <section class="compare">
 <h2 data-i18n="k15"></h2>
@@ -434,7 +468,7 @@ html[dir="rtl"] .lang-select-wrap .lang-caret-icon{left:9px;}
 <footer>
 <p>© Micro Créatif</p>
 <p data-i18n="k42"></p>
-<p>Version 2.5</p>
+<p>Version 3.5</p>
 <p data-i18n="k43"></p>
 </footer>
 <script>
@@ -451,7 +485,7 @@ document.querySelectorAll(".submenu a").forEach(function(link){
 link.addEventListener("click",function(){menu.style.display="none";});
 });
 </script>
-<script defer="" src="virtual-telescope-languages.js?v=1.5"></script>
+<script defer="" src="virtual-telescope-languages.js?v=2.3"></script>
 <script>
 (function(){
 const box=document.getElementById("stars");
