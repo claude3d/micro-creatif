@@ -2,6 +2,7 @@
 ---
 <!-- Micro Créatif -->
 <!-- _layouts/home.html -->
+<!-- Version 7.25 — 2026-11-30 ~18:00 (Vietnam time), by Claude AI: RA / Dec / AZ / Alt removed from the Apps menu (its converter is now part of Virtual Telescope Pro; the old address sends visitors to virtual-telescope.html); its icon removed, as on index.html 7.31 -->
 <!-- Version 7.24 — 2026-11-23 ~15:35 (Vietnam time), by Claude AI: Write abc added, as on index.html 7.30: in the Apps menu after a thin line under the astronomy apps, and its icon (images/WriteABC-framed.png) on its own row under a thin line below the astronomy icons -->
 <!-- Version 7.23 — 2026-11-02 ~15:35 (Vietnam time), by Claude AI: the ▾ beside Apps is as tall as the menu text (1.0em, was 0.8em) -->
 <!-- Version 7.22 — 2026-11-02 ~15:30 (Vietnam time), by Claude AI: the ▾ beside Apps is larger and brighter: 0.8 of the menu text (was 10px) at 0.9 opacity (was 0.7) -->
@@ -307,7 +308,6 @@ opacity:0.85;
 <div class="dropdown">
 <a id="navApps"><span>{{ t.navApps }}</span><span class="nav-caret-icon" aria-hidden="true">▾</span></a>
 <div class="submenu" id="appsMenu">
-<a href="/radec-calculator.html">{{ t.appRadec }}</a>
 <a href="/virtual-telescope.html">{{ t.appVirtualTelescope }}</a>
 <a href="/alien-sky.html">{{ t.appAlienSky }}</a>
 <a href="/time-travel.html">{{ t.appTimeTravelSky }}</a>
@@ -349,15 +349,6 @@ opacity:0.85;
 
 <section class="apps" aria-label="{{ t.ourApps }}">
 <div class="app-grid">
-
-<div class="app">
-<a href="/radec-calculator.html">
-<div class="icon">
-<img src="/images/RADEC.png" alt="{{ t.radecAlt }}">
-</div>
-<p>{{ t.appRadec }}</p>
-</a>
-</div>
 
 <div class="app">
 <a href="/virtual-telescope.html">
@@ -403,7 +394,7 @@ opacity:0.85;
 <footer>
 <p>© Micro Créatif</p>
 <p>{{ t.locations }}</p>
-<p>Version 7.24</p>
+<p>Version 7.25</p>
 </footer>
 
 <script>
