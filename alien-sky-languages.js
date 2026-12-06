@@ -1,5 +1,7 @@
 /* Micro Créatif
    Alien Sky website languages
+   Version 3.8 — 2026-12-06 11:25 (Vietnam time), by Claude AI: Alien Sky is on the App Store: k46 (Status) says it is
+   available for iPhone, iPad and Mac (was "being tested… available soon"); new k106, the App Store button, in the 12 languages.
    Version 3.7 — 2026-11-30 ~18:00 (Vietnam time), by Claude AI: k03 removed (RA / Dec / AZ / Alt left the Apps menu), in every language.
    Version 3.6 — 2026-11-23 ~15:30 (Vietnam time), by Claude AI: k05 = Write abc (Apps menu), in every language.
    Version 3.5 — 2026-11-22 ~12:30 (Vietnam time), by Claude AI: captions follow the new website pictures (from the Mac
@@ -124,7 +126,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k36": "Sonne, Mond und Planeten werden für Datum und Standort des Beobachters berechnet. Der Mond verwendet eine topozentrische Position und seine sichtbare Phase.",
       "k37": "Während interstellarer Reisen werden die nur für Beobachtungen von der Erde nötigen scheinbaren Korrekturen bewusst entfernt. Die App arbeitet in einem physikalischen, festen dreidimensionalen J2000-Bezugssystem, sodass Parallaxe und veränderte Formen der Sternbilder auf natürliche Weise aus der neuen Position des Beobachters im Raum entstehen.",
       "k45": "Status",
-      "k46": "Alien Sky wird derzeit für iPhone, iPad und Mac getestet und ist bald im App Store erhältlich. Der Erdhimmel und die interstellare Reise verwenden dieselbe Astronomie-Engine wie Time Travel Sky.",
+      "k46": "Alien Sky ist im App Store für iPhone, iPad und Mac erhältlich. Der Erdhimmel und die interstellare Reise verwenden dieselbe Astronomie-Engine wie Time Travel Sky.",
       "k47": "← Zurück zu den Apps",
       "k48": "Montreal | Ho-Chi-Minh-Stadt",
       "k49": "Datenschutz: Alien Sky erfasst oder überträgt keine personenbezogenen Daten. Die App verwendet Ihren Standort nur zur Berechnung des Himmels. Ihr Standort wird lokal in der App auf diesem Gerät gespeichert und weder übertragen noch geteilt.",
@@ -180,7 +182,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky spricht 12 Sprachen: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Vietnamesisch, Russisch, Arabisch, Chinesisch (vereinfacht und traditionell), Japanisch und Koreanisch. Die App folgt der in den Einstellungen gewählten Sprache.",
       "k103": "Auf der 3D-Karte werden bei jedem Zoom alle Katalogsterne bis zur Grenzgröße gezeichnet. Zoomen Sie bis auf etwa 5.400 Lichtjahre heraus, wo der Katalog endet, und sehen Sie, wie sich die Sterne zur Ebene der Milchstraße hin drängen.",
       "k104": "Die Milchstraße von außen, mit Sol und dem Bereich, den der Sternkatalog abdeckt (95 % seiner Sterne). Reisen Sie von hier zu jedem Stern, zum Beispiel zu Vega.",
-      "k105": "Eine Reise von außerhalb der Milchstraße zu Sol: Das Bild der Galaxie weicht den Sternen des Katalogs, und die Reise endet knapp außerhalb des Sonnensystems."
+      "k105": "Eine Reise von außerhalb der Milchstraße zu Sol: Das Bild der Galaxie weicht den Sternen des Katalogs, und die Reise endet knapp außerhalb des Sonnensystems.",
+      "k106": "Laden im App Store"
     },
     "htmlLang": "de",
     "ogLocale": "de_DE"
@@ -230,7 +233,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k36": "The Sun, Moon and planets are calculated for the observer’s date and location. The Moon uses a topocentric position and its visible phase.",
       "k37": "During interstellar travel, Earth-only apparent corrections are deliberately removed. The app works in a physical fixed-J2000 three-dimensional frame, so parallax and the changing shapes of constellations arise naturally from the observer’s new position in space.",
       "k45": "Status",
-      "k46": "Alien Sky is now being tested for iPhone, iPad and Mac, and will be available soon on the App Store. Earth Sky and the interstellar journey use the same astronomy engine as Time Travel Sky.",
+      "k46": "Alien Sky is available on the App Store for iPhone, iPad and Mac. Earth Sky and the interstellar journey use the same astronomy engine as Time Travel Sky.",
       "k47": "← Back to apps",
       "k48": "Montreal | Ho Chi Minh City",
       "k49": "Privacy: Alien Sky does not collect or transmit personal information. The app uses your location only to calculate the sky. Your location is stored locally in the app on this device and is not transmitted or shared.",
@@ -286,7 +289,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky speaks 12 languages: English, French, German, Spanish, Italian, Vietnamese, Russian, Arabic, Chinese (Simplified and Traditional), Japanese and Korean. It follows the language chosen in Settings.",
       "k103": "On the 3D map, every catalogue star within the magnitude limit is drawn at every zoom. Zoom out to about 5,400 light-years, where the catalogue ends, and see the stars crowd toward the plane of the Milky Way.",
       "k104": "The Milky Way seen from outside, with Sol and the region the star catalogue covers (95% of its stars). From here, travel to any star, such as Vega.",
-      "k105": "A trip from outside the Milky Way to Sol: the picture of the galaxy gives way to the catalogue’s stars, and the trip ends just outside the Solar System."
+      "k105": "A trip from outside the Milky Way to Sol: the picture of the galaxy gives way to the catalogue’s stars, and the trip ends just outside the Solar System.",
+      "k106": "Download on the App Store"
     },
     "htmlLang": "en-CA",
     "ogLocale": "en_CA"
@@ -336,7 +340,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k36": "El Sol, la Luna y los planetas se calculan para la fecha y ubicación del observador. La Luna utiliza una posición topocéntrica y su fase visible.",
       "k37": "Durante el viaje interestelar se eliminan deliberadamente las correcciones aparentes propias de la observación desde la Tierra. La app trabaja en un marco físico tridimensional fijo J2000, por lo que la paralaje y los cambios en las formas de las constelaciones surgen de manera natural de la nueva posición del observador en el espacio.",
       "k45": "Estado",
-      "k46": "Alien Sky se está probando ahora para iPhone, iPad y Mac, y pronto estará disponible en el App Store. El cielo terrestre y el viaje interestelar usan el mismo motor astronómico que Time Travel Sky.",
+      "k46": "Alien Sky está disponible en el App Store para iPhone, iPad y Mac. El cielo terrestre y el viaje interestelar usan el mismo motor astronómico que Time Travel Sky.",
       "k47": "← Volver a las apps",
       "k48": "Montreal | Ciudad Ho Chi Minh",
       "k49": "Privacidad: Alien Sky no recopila ni transmite información personal. La app utiliza tu ubicación únicamente para calcular el cielo. Tu ubicación se guarda localmente en la app de este dispositivo y no se transmite ni se comparte.",
@@ -392,7 +396,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky habla 12 idiomas: inglés, francés, alemán, español, italiano, vietnamita, ruso, árabe, chino (simplificado y tradicional), japonés y coreano. La app sigue el idioma elegido en Ajustes.",
       "k103": "En el mapa 3D se dibujan, con cualquier zoom, todas las estrellas del catálogo hasta la magnitud límite. Aléjate hasta unos 5.400 años luz, donde termina el catálogo, y verás las estrellas concentrarse hacia el plano de la Vía Láctea.",
       "k104": "La Vía Láctea vista desde fuera, con Sol y la región que cubre el catálogo de estrellas (el 95 % de sus estrellas). Desde aquí, viaja a cualquier estrella, como Vega.",
-      "k105": "Un viaje desde fuera de la Vía Láctea hasta Sol: la imagen de la galaxia da paso a las estrellas del catálogo y el viaje termina justo fuera del Sistema Solar."
+      "k105": "Un viaje desde fuera de la Vía Láctea hasta Sol: la imagen de la galaxia da paso a las estrellas del catálogo y el viaje termina justo fuera del Sistema Solar.",
+      "k106": "Descárgalo en el App Store"
     },
     "htmlLang": "es",
     "ogLocale": "es_ES"
@@ -442,7 +447,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k36": "Le Soleil, la Lune et les planètes sont calculés pour la date et la position de l’observateur. La Lune utilise une position topocentrique et sa phase visible.",
       "k37": "Pendant le voyage interstellaire, les corrections apparentes propres à l’observation depuis la Terre sont volontairement retirées. L’app travaille dans un repère physique tridimensionnel fixe J2000, de sorte que la parallaxe et la transformation des constellations résultent naturellement de la nouvelle position de l’observateur dans l’espace.",
       "k45": "Statut",
-      "k46": "Alien Sky est maintenant en test pour iPhone, iPad et Mac, et sera bientôt offert sur l’App Store. Le ciel terrestre et le voyage interstellaire utilisent le même moteur astronomique que Time Travel Sky.",
+      "k46": "Alien Sky est offert sur l’App Store pour iPhone, iPad et Mac. Le ciel terrestre et le voyage interstellaire utilisent le même moteur astronomique que Time Travel Sky.",
       "k47": "← Retour aux apps",
       "k48": "Montréal | Hô Chi Minh-Ville",
       "k49": "Confidentialité : Alien Sky ne collecte ni ne transmet de renseignements personnels. L’application utilise votre position uniquement pour calculer le ciel. Votre position est enregistrée localement dans l’application sur cet appareil; elle n’est ni transmise ni partagée.",
@@ -498,7 +503,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky parle 12 langues : anglais, français, allemand, espagnol, italien, vietnamien, russe, arabe, chinois (simplifié et traditionnel), japonais et coréen. L’app suit la langue choisie dans Réglages.",
       "k103": "Sur la carte 3D, toutes les étoiles du catalogue jusqu’à la magnitude limite sont affichées à tous les zooms. Faites un zoom arrière jusqu’à environ 5 400 années-lumière, où s’arrête le catalogue, et voyez les étoiles se concentrer vers le plan de la Voie lactée.",
       "k104": "La Voie lactée vue de l’extérieur, avec Sol et la région couverte par le catalogue d’étoiles (95 % de ses étoiles). D’ici, voyagez vers n’importe quelle étoile, comme Vega.",
-      "k105": "Un voyage de l’extérieur de la Voie lactée jusqu’à Sol : l’image de la galaxie cède la place aux étoiles du catalogue, et le voyage se termine juste à l’extérieur du Système solaire."
+      "k105": "Un voyage de l’extérieur de la Voie lactée jusqu’à Sol : l’image de la galaxie cède la place aux étoiles du catalogue, et le voyage se termine juste à l’extérieur du Système solaire.",
+      "k106": "Télécharger dans l’App Store"
     },
     "htmlLang": "fr-CA",
     "ogLocale": "fr_CA"
@@ -548,7 +554,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k36": "Il Sole, la Luna e i pianeti sono calcolati per la data e la posizione dell’osservatore. La Luna usa una posizione topocentrica e la sua fase visibile.",
       "k37": "Durante il viaggio interstellare, le correzioni apparenti valide solo per la Terra vengono deliberatamente rimosse. L’app lavora in un sistema fisico tridimensionale fisso J2000, così la parallasse e il cambiamento di forma delle costellazioni nascono naturalmente dalla nuova posizione dell’osservatore nello spazio.",
       "k45": "Stato",
-      "k46": "Alien Sky è ora in fase di test per iPhone, iPad e Mac e sarà presto disponibile sull’App Store. Il cielo terrestre e il viaggio interstellare usano lo stesso motore astronomico di Time Travel Sky.",
+      "k46": "Alien Sky è disponibile sull’App Store per iPhone, iPad e Mac. Il cielo terrestre e il viaggio interstellare usano lo stesso motore astronomico di Time Travel Sky.",
       "k47": "← Torna alle app",
       "k48": "Montréal | Città di Ho Chi Minh",
       "k49": "Privacy: Alien Sky non raccoglie né trasmette informazioni personali. L’app usa la tua posizione solo per calcolare il cielo. La posizione è salvata localmente nell’app su questo dispositivo e non viene trasmessa né condivisa.",
@@ -604,7 +610,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky parla 12 lingue: inglese, francese, tedesco, spagnolo, italiano, vietnamita, russo, arabo, cinese (semplificato e tradizionale), giapponese e coreano. L’app segue la lingua scelta in Impostazioni.",
       "k103": "Sulla mappa 3D vengono disegnate, a ogni ingrandimento, tutte le stelle del catalogo fino alla magnitudine limite. Riduci fino a circa 5.400 anni luce, dove finisce il catalogo, e vedrai le stelle addensarsi verso il piano della Via Lattea.",
       "k104": "La Via Lattea vista dall’esterno, con Sol e la regione coperta dal catalogo stellare (il 95% delle sue stelle). Da qui, viaggia verso qualsiasi stella, come Vega.",
-      "k105": "Un viaggio dall’esterno della Via Lattea fino a Sol: l’immagine della galassia lascia il posto alle stelle del catalogo e il viaggio termina appena fuori dal Sistema solare."
+      "k105": "Un viaggio dall’esterno della Via Lattea fino a Sol: l’immagine della galassia lascia il posto alle stelle del catalogo e il viaggio termina appena fuori dal Sistema solare.",
+      "k106": "Scarica su App Store"
     },
     "htmlLang": "it-IT",
     "ogLocale": "it_IT"
@@ -654,7 +661,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k36": "Mặt Trời, Mặt Trăng và các hành tinh được tính cho ngày và vị trí của người quan sát. Mặt Trăng sử dụng vị trí địa tâm hiệu chỉnh theo người quan sát (topocentric) và pha nhìn thấy của nó.",
       "k37": "Trong hành trình liên sao, các hiệu chỉnh biểu kiến chỉ dành cho quan sát từ Trái Đất được chủ ý loại bỏ. Ứng dụng làm việc trong một hệ quy chiếu vật lý ba chiều J2000 cố định, vì vậy thị sai và sự thay đổi hình dạng các chòm sao xuất hiện tự nhiên do vị trí mới của người quan sát trong không gian.",
       "k45": "Trạng thái",
-      "k46": "Alien Sky hiện đang được thử nghiệm cho iPhone, iPad và Mac, và sẽ sớm có mặt trên App Store. Bầu trời Trái Đất và chuyến du hành giữa các vì sao dùng cùng bộ máy thiên văn với Time Travel Sky.",
+      "k46": "Alien Sky đã có trên App Store cho iPhone, iPad và Mac. Bầu trời Trái Đất và chuyến du hành giữa các vì sao dùng cùng bộ máy thiên văn với Time Travel Sky.",
       "k47": "← Quay lại ứng dụng",
       "k48": "Montréal | Thành phố Hồ Chí Minh",
       "k49": "Quyền riêng tư: Alien Sky không thu thập hoặc truyền thông tin cá nhân. Ứng dụng chỉ sử dụng vị trí của bạn để tính bầu trời. Vị trí được lưu cục bộ trong ứng dụng trên thiết bị này và không được truyền hoặc chia sẻ.",
@@ -710,7 +717,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky có 12 ngôn ngữ: tiếng Anh, Pháp, Đức, Tây Ban Nha, Ý, Việt, Nga, Ả Rập, Trung (giản thể và phồn thể), Nhật và Hàn. Ứng dụng dùng ngôn ngữ bạn chọn trong Cài đặt.",
       "k103": "Trên bản đồ 3D, mọi ngôi sao trong danh mục đến cấp sao giới hạn đều được vẽ ở mọi mức phóng. Thu nhỏ đến khoảng 5.400 năm ánh sáng, nơi danh mục kết thúc, để thấy các ngôi sao dồn về mặt phẳng của Dải Ngân Hà.",
       "k104": "Dải Ngân Hà nhìn từ bên ngoài, với Sol và vùng mà danh mục sao bao phủ (95% số sao của danh mục). Từ đây, hãy du hành đến bất kỳ ngôi sao nào, như Vega.",
-      "k105": "Chuyến du hành từ bên ngoài Dải Ngân Hà đến Sol: hình ảnh thiên hà nhường chỗ cho các ngôi sao trong danh mục, và chuyến đi kết thúc ngay bên ngoài Hệ Mặt Trời."
+      "k105": "Chuyến du hành từ bên ngoài Dải Ngân Hà đến Sol: hình ảnh thiên hà nhường chỗ cho các ngôi sao trong danh mục, và chuyến đi kết thúc ngay bên ngoài Hệ Mặt Trời.",
+      "k106": "Tải xuống trên App Store"
     },
     "htmlLang": "vi-VN",
     "ogLocale": "vi_VN"
@@ -760,7 +768,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k36": "Солнце, Луна и планеты рассчитываются для даты и места наблюдателя. Для Луны используется топоцентрическое положение и её видимая фаза.",
       "k37": "Во время межзвёздного путешествия поправки, действующие только для Земли, намеренно отключаются. Приложение работает в физической трёхмерной системе, фиксированной на J2000, поэтому параллакс и изменение формы созвездий возникают естественно из нового положения наблюдателя в пространстве.",
       "k45": "Статус",
-      "k46": "Alien Sky сейчас проходит тестирование на iPhone, iPad и Mac и скоро появится в App Store. Небо Земли и межзвёздное путешествие используют тот же астрономический движок, что и Time Travel Sky.",
+      "k46": "Alien Sky доступно в App Store для iPhone, iPad и Mac. Небо Земли и межзвёздное путешествие используют тот же астрономический движок, что и Time Travel Sky.",
       "k47": "← Назад к приложениям",
       "k48": "Монреаль | Хошимин",
       "k49": "Конфиденциальность: Alien Sky не собирает и не передаёт личную информацию. Приложение использует ваше местоположение только для расчёта неба. Местоположение хранится локально в приложении на этом устройстве и никуда не передаётся.",
@@ -816,7 +824,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky говорит на 12 языках: английском, французском, немецком, испанском, итальянском, вьетнамском, русском, арабском, китайском (упрощённом и традиционном), японском и корейском. Приложение использует язык, выбранный в Настройках.",
       "k103": "На 3D-карте при любом масштабе отображаются все звёзды каталога до предельной звёздной величины. Отдалитесь примерно до 5 400 световых лет, где заканчивается каталог, и увидите, как звёзды собираются к плоскости Млечного Пути.",
       "k104": "Млечный Путь извне, с Sol и областью, которую охватывает звёздный каталог (95 % его звёзд). Отсюда можно отправиться к любой звезде, например к Vega.",
-      "k105": "Полёт из-за пределов Млечного Пути к Sol: изображение галактики уступает место звёздам каталога, а путешествие заканчивается сразу за пределами Солнечной системы."
+      "k105": "Полёт из-за пределов Млечного Пути к Sol: изображение галактики уступает место звёздам каталога, а путешествие заканчивается сразу за пределами Солнечной системы.",
+      "k106": "Загрузите в App Store"
     },
     "htmlLang": "ru-RU",
     "ogLocale": "ru_RU"
@@ -866,7 +875,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k36": "تُحسب الشمس والقمر والكواكب وفق تاريخ المراقب وموقعه. يستخدم القمر موضعًا طبو مركزيًا وطورَه المرئي.",
       "k37": "أثناء السفر بين النجوم، تُزال عمدًا التصحيحات الظاهرية الخاصة بالمراقبة من الأرض. يعمل التطبيق في إطار فيزيائي ثلاثي الأبعاد ثابت J2000، ولذلك ينشأ اختلاف المنظر وتغير أشكال الكوكبات طبيعيًا من الموضع الجديد للمراقب في الفضاء.",
       "k45": "الحالة",
-      "k46": "يجري الآن اختبار Alien Sky على iPhone وiPad وMac، وسيتوفر قريبًا على App Store. تستخدم سماء الأرض والرحلة بين النجوم محرك الفلك نفسه المستخدم في Time Travel Sky.",
+      "k46": "يتوفر Alien Sky الآن على App Store لأجهزة iPhone وiPad وMac. تستخدم سماء الأرض والرحلة بين النجوم محرك الفلك نفسه المستخدم في Time Travel Sky.",
       "k47": "← العودة إلى التطبيقات",
       "k48": "مونتريال | مدينة هو تشي منه",
       "k49": "الخصوصية: لا يجمع Alien Sky المعلومات الشخصية ولا يرسلها. يستخدم التطبيق موقعك فقط لحساب السماء. يُخزن موقعك محليًا داخل التطبيق على هذا الجهاز ولا يُرسل ولا يُشارك.",
@@ -922,7 +931,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "يتحدث Alien Sky اثنتي عشرة لغة: الإنجليزية والفرنسية والألمانية والإسبانية والإيطالية والفيتنامية والروسية والعربية والصينية (المبسطة والتقليدية) واليابانية والكورية. ويتبع التطبيق اللغة المختارة في الإعدادات.",
       "k103": "على خريطة 3D تُرسم كل نجوم الفهرس حتى حد القدر عند أي تكبير. صغّر العرض حتى نحو 5400 سنة ضوئية، حيث ينتهي الفهرس، وشاهد النجوم تتجمع نحو مستوى درب التبانة.",
       "k104": "درب التبانة من الخارج، مع Sol والمنطقة التي يغطيها فهرس النجوم (95% من نجومه). ومن هنا سافر إلى أي نجم، مثل Vega.",
-      "k105": "رحلة من خارج درب التبانة إلى Sol: تفسح صورة المجرة المجال لنجوم الفهرس، وتنتهي الرحلة خارج النظام الشمسي مباشرة."
+      "k105": "رحلة من خارج درب التبانة إلى Sol: تفسح صورة المجرة المجال لنجوم الفهرس، وتنتهي الرحلة خارج النظام الشمسي مباشرة.",
+      "k106": "تنزيل من App Store"
     },
     "htmlLang": "ar",
     "ogLocale": "ar_AR"
@@ -972,7 +982,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k36": "太阳、月亮和行星根据观测者的日期和位置计算。月亮使用站心位置以及可见月相。",
       "k37": "在星际旅行期间，会有意移除仅适用于地球观测的视位置修正。应用在固定 J2000 的物理三维参考系中工作，因此视差和星座形状的变化会由观测者在空间中的新位置自然产生。",
       "k45": "状态",
-      "k46": "Alien Sky 目前正在 iPhone、iPad 和 Mac 上进行测试，即将在 App Store 上架。地球天空和星际旅行使用与 Time Travel Sky 相同的天文引擎。",
+      "k46": "Alien Sky 现已在 App Store 上架，适用于 iPhone、iPad 和 Mac。地球天空和星际旅行使用与 Time Travel Sky 相同的天文引擎。",
       "k47": "← 返回应用",
       "k48": "蒙特利尔 | 胡志明市",
       "k49": "隐私：Alien Sky 不会收集或传输个人信息。应用仅使用您的位置来计算天空。您的位置只保存在本设备的应用中，不会被传输或共享。",
@@ -1028,7 +1038,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky 支持 12 种语言：英语、法语、德语、西班牙语、意大利语、越南语、俄语、阿拉伯语、中文（简体和繁体）、日语和韩语。应用会使用你在“设置”中选择的语言。",
       "k103": "在 3D 地图上，无论缩放到何种程度，都会绘制星表中达到极限星等的所有恒星。缩小到约 5,400 光年（星表的边界），就能看到恒星向银河系平面聚集。",
       "k104": "从外部看到的银河系，显示 Sol 和星表覆盖的区域（其中 95% 的恒星）。从这里可以前往任何恒星，例如 Vega。",
-      "k105": "从银河系外前往 Sol 的旅程：银河系的图片逐渐让位于星表中的恒星，旅程在太阳系外不远处结束。"
+      "k105": "从银河系外前往 Sol 的旅程：银河系的图片逐渐让位于星表中的恒星，旅程在太阳系外不远处结束。",
+      "k106": "在 App Store 下载"
     },
     "htmlLang": "zh-CN",
     "ogLocale": "zh_CN"
@@ -1078,7 +1089,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k36": "太陽、月亮和行星根據觀測者的日期和位置計算。月亮使用站心位置以及可見月相。",
       "k37": "在星際旅行期間，會有意移除僅適用於地球觀測的視位置修正。應用程式在固定 J2000 的物理三維參考系中工作，因此視差和星座形狀的變化會由觀測者在空間中的新位置自然產生。",
       "k45": "狀態",
-      "k46": "Alien Sky 目前正在 iPhone、iPad 和 Mac 上進行測試，即將在 App Store 上架。地球天空和星際旅行使用與 Time Travel Sky 相同的天文引擎。",
+      "k46": "Alien Sky 現已在 App Store 上架，適用於 iPhone、iPad 和 Mac。地球天空和星際旅行使用與 Time Travel Sky 相同的天文引擎。",
       "k47": "← 返回應用程式",
       "k48": "蒙特婁 | 胡志明市",
       "k49": "隱私：Alien Sky 不會收集或傳輸個人資訊。應用程式僅使用您的位置來計算天空。您的位置只儲存在本裝置的應用程式中，不會被傳輸或分享。",
@@ -1134,7 +1145,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky 支援 12 種語言：英文、法文、德文、西班牙文、義大利文、越南文、俄文、阿拉伯文、中文（簡體與繁體）、日文和韓文。App 會使用你在「設定」中選擇的語言。",
       "k103": "在 3D 地圖上，無論縮放到何種程度，都會繪製星表中達到極限星等的所有恆星。縮小到約 5,400 光年（星表的邊界），就能看到恆星向銀河系平面聚集。",
       "k104": "從外部看到的銀河系，顯示 Sol 和星表涵蓋的區域（其中 95% 的恆星）。從這裡可以前往任何恆星，例如 Vega。",
-      "k105": "從銀河系外前往 Sol 的旅程：銀河系的圖片逐漸讓位於星表中的恆星，旅程在太陽系外不遠處結束。"
+      "k105": "從銀河系外前往 Sol 的旅程：銀河系的圖片逐漸讓位於星表中的恆星，旅程在太陽系外不遠處結束。",
+      "k106": "在 App Store 下載"
     },
     "htmlLang": "zh-TW",
     "ogLocale": "zh_TW"
@@ -1184,7 +1196,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k36": "太陽、月、惑星は観測者の日付と場所に対して計算されます。月には地心視差を考慮した観測地点基準の位置と、見える位相を使用します。",
       "k37": "恒星間旅行中は、地球からの観測にだけ必要な見かけの補正を意図的に取り除きます。アプリは固定 J2000 の物理的な3次元座標系で動作するため、視差や星座の形の変化は、宇宙空間での観測者の新しい位置から自然に生じます。",
       "k45": "状況",
-      "k46": "Alien Sky は現在、iPhone、iPad、Mac 向けにテスト中で、まもなく App Store で公開されます。地球の空と恒星間の旅は、Time Travel Sky と同じ天文エンジンを使っています。",
+      "k46": "Alien Sky は App Store で iPhone、iPad、Mac 向けに配信中です。地球の空と恒星間の旅は、Time Travel Sky と同じ天文エンジンを使っています。",
       "k47": "← アプリ一覧に戻る",
       "k48": "モントリオール | ホーチミン市",
       "k49": "プライバシー：Alien Sky は個人情報を収集または送信しません。位置情報は空を計算するためだけに使用します。位置情報はこの端末のアプリ内にローカル保存され、送信も共有もされません。",
@@ -1240,7 +1252,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky は 12 言語に対応しています：英語、フランス語、ドイツ語、スペイン語、イタリア語、ベトナム語、ロシア語、アラビア語、中国語（簡体字・繁体字）、日本語、韓国語。アプリは「設定」で選んだ言語で表示されます。",
       "k103": "3D マップでは、どのズームでも限界等級までのカタログのすべての恒星を描きます。カタログが終わる約 5,400 光年までズームアウトすると、恒星が天の川銀河の円盤面に集まっている様子が見えます。",
       "k104": "外から見た天の川銀河。Sol と恒星カタログが収める範囲（カタログの恒星の95%）が表示されます。ここから Vega など好きな恒星へ旅できます。",
-      "k105": "天の川銀河の外から Sol への旅。銀河の画像がカタログの恒星に移り変わり、旅は太陽系のすぐ外で終わります。"
+      "k105": "天の川銀河の外から Sol への旅。銀河の画像がカタログの恒星に移り変わり、旅は太陽系のすぐ外で終わります。",
+      "k106": "App Store からダウンロード"
     },
     "htmlLang": "ja-JP",
     "ogLocale": "ja_JP"
@@ -1290,7 +1303,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k36": "태양, 달, 행성은 관측자의 날짜와 위치에 맞춰 계산됩니다. 달은 지심 시차를 반영한 관측지 기준 위치와 보이는 위상을 사용합니다.",
       "k37": "성간 여행 중에는 지구 관측에만 필요한 겉보기 보정을 의도적으로 제거합니다. 앱은 고정 J2000 물리 3차원 좌표계에서 작동하므로 시차와 별자리 모양의 변화가 우주에서 관측자의 새로운 위치로부터 자연스럽게 생깁니다.",
       "k45": "상태",
-      "k46": "Alien Sky는 현재 iPhone, iPad, Mac용으로 테스트 중이며 곧 App Store에 출시됩니다. 지구의 하늘과 성간 여행은 Time Travel Sky와 같은 천문 엔진을 사용합니다.",
+      "k46": "Alien Sky는 App Store에서 iPhone, iPad, Mac용으로 만나 볼 수 있습니다. 지구의 하늘과 성간 여행은 Time Travel Sky와 같은 천문 엔진을 사용합니다.",
       "k47": "← 앱으로 돌아가기",
       "k48": "몬트리올 | 호찌민시",
       "k49": "개인정보 보호: Alien Sky는 개인정보를 수집하거나 전송하지 않습니다. 앱은 하늘을 계산하기 위해서만 사용자의 위치를 사용합니다. 위치 정보는 이 기기의 앱에 로컬로 저장되며 전송되거나 공유되지 않습니다.",
@@ -1346,7 +1359,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky는 12개 언어를 지원합니다: 영어, 프랑스어, 독일어, 스페인어, 이탈리아어, 베트남어, 러시아어, 아랍어, 중국어(간체·번체), 일본어, 한국어. 앱은 설정에서 선택한 언어로 표시됩니다.",
       "k103": "3D 지도에서는 확대·축소 정도와 관계없이 한계 등급까지 카탈로그의 모든 별을 그립니다. 카탈로그가 끝나는 약 5,400광년까지 축소하면 별들이 우리은하 원반면 쪽으로 모여 있는 모습을 볼 수 있습니다.",
       "k104": "바깥에서 본 우리은하. Sol과 별 목록이 포함하는 영역(목록 별의 95%)이 표시됩니다. 여기에서 Vega 같은 어떤 별로든 여행할 수 있습니다.",
-      "k105": "우리은하 바깥에서 Sol까지의 여행: 은하 그림이 목록의 별들로 바뀌고, 여행은 태양계 바로 바깥에서 끝납니다."
+      "k105": "우리은하 바깥에서 Sol까지의 여행: 은하 그림이 목록의 별들로 바뀌고, 여행은 태양계 바로 바깥에서 끝납니다.",
+      "k106": "App Store에서 다운로드"
     },
     "htmlLang": "ko-KR",
     "ogLocale": "ko_KR"
