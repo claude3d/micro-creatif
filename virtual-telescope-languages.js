@@ -1,5 +1,7 @@
 /* Micro Créatif
    Virtual Telescope website languages
+   Version 2.4 — 2026-12-06 11:20 (Vietnam time), by Claude AI: k52, the App Store button for Virtual Telescope Pro, now
+   live ("Download on the App Store"), in the 12 languages.
    Version 2.3 — 2026-12-02 15:00 (Vietnam time), by Claude AI: k51 says about 2.5 million stars (was 2.4), like the rest
    of the page, in the 12 languages.
    Version 2.2 — 2026-12-02 14:55 (Vietnam time), by Claude AI: "the main moons" of Mars, Jupiter and Saturn instead of
@@ -91,7 +93,8 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "Die hellen Ausrichtungssterne zum Ausrichten Ihres Teleskops.",
       "k49": "Einstellungen: Koordinaten J2000 oder JNow, atmosphärische Refraktion, Temperatur und grüne oder rote Anzeige.",
       "k50": "Kostenlos und Pro",
-      "k51": "Tippen Sie auf einen Stern oder Planeten, um seine Informationen zu sehen. Der Katalog der kostenlosen App umfasst rund 110,000 Sterne; Pro umfasst rund 2.5 Millionen und zeigt zusätzlich die wichtigsten Monde von Mars, Jupiter und Saturn."
+      "k51": "Tippen Sie auf einen Stern oder Planeten, um seine Informationen zu sehen. Der Katalog der kostenlosen App umfasst rund 110,000 Sterne; Pro umfasst rund 2.5 Millionen und zeigt zusätzlich die wichtigsten Monde von Mars, Jupiter und Saturn.",
+      "k52": "Laden im App Store"
     },
     "htmlLang": "de",
     "ogLocale": "de_DE"
@@ -153,7 +156,8 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "The bright alignment stars, to align your telescope.",
       "k49": "Settings: J2000 or JNow coordinates, atmospheric refraction, temperature, and a green or red display.",
       "k50": "Free and Pro",
-      "k51": "Tap a star or a planet for its information. The free app’s catalog has about 110,000 stars; Pro has about 2.5 million and adds the main moons of Mars, Jupiter and Saturn."
+      "k51": "Tap a star or a planet for its information. The free app’s catalog has about 110,000 stars; Pro has about 2.5 million and adds the main moons of Mars, Jupiter and Saturn.",
+      "k52": "Download on the App Store"
     },
     "htmlLang": "en-CA",
     "ogLocale": "en_CA"
@@ -215,7 +219,8 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "Las estrellas brillantes de alineación, para alinear su telescopio.",
       "k49": "Ajustes: coordenadas J2000 o JNow, refracción atmosférica, temperatura y pantalla verde o roja.",
       "k50": "Gratis y Pro",
-      "k51": "Toque una estrella o un planeta para ver su información. El catálogo de la app gratuita tiene unas 110,000 estrellas; Pro tiene unos 2.5 millones y añade las principales lunas de Marte, Júpiter y Saturno."
+      "k51": "Toque una estrella o un planeta para ver su información. El catálogo de la app gratuita tiene unas 110,000 estrellas; Pro tiene unos 2.5 millones y añade las principales lunas de Marte, Júpiter y Saturno.",
+      "k52": "Descárgalo en el App Store"
     },
     "htmlLang": "es",
     "ogLocale": "es_ES"
@@ -277,7 +282,8 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "Les étoiles brillantes d’alignement, pour aligner votre télescope.",
       "k49": "Réglages : coordonnées J2000 ou JNow, réfraction atmosphérique, température, et affichage vert ou rouge.",
       "k50": "Gratuit et Pro",
-      "k51": "Touchez une étoile ou une planète pour voir ses informations. Le catalogue de l’app gratuite compte environ 110,000 étoiles ; Pro en compte environ 2.5 millions et ajoute les principales lunes de Mars, de Jupiter et de Saturne."
+      "k51": "Touchez une étoile ou une planète pour voir ses informations. Le catalogue de l’app gratuite compte environ 110,000 étoiles ; Pro en compte environ 2.5 millions et ajoute les principales lunes de Mars, de Jupiter et de Saturne.",
+      "k52": "Télécharger dans l’App Store"
     },
     "htmlLang": "fr-CA",
     "ogLocale": "fr_CA"
@@ -339,7 +345,8 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "Le stelle brillanti di allineamento, per allineare il tuo telescopio.",
       "k49": "Impostazioni: coordinate J2000 o JNow, rifrazione atmosferica, temperatura e schermo verde o rosso.",
       "k50": "Gratis e Pro",
-      "k51": "Tocca una stella o un pianeta per le sue informazioni. Il catalogo dell’app gratuita ha circa 110,000 stelle; Pro ne ha circa 2.5 milioni e aggiunge le principali lune di Marte, Giove e Saturno."
+      "k51": "Tocca una stella o un pianeta per le sue informazioni. Il catalogo dell’app gratuita ha circa 110,000 stelle; Pro ne ha circa 2.5 milioni e aggiunge le principali lune di Marte, Giove e Saturno.",
+      "k52": "Scarica su App Store"
     },
     "htmlLang": "it-IT",
     "ogLocale": "it_IT"
@@ -401,7 +408,8 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "Các sao căn chỉnh sáng, để căn chỉnh kính thiên văn của bạn.",
       "k49": "Cài đặt: tọa độ J2000 hoặc JNow, khúc xạ khí quyển, nhiệt độ, và màn hình xanh lục hoặc đỏ.",
       "k50": "Miễn phí và Pro",
-      "k51": "Chạm vào một ngôi sao hoặc hành tinh để xem thông tin. Danh mục của ứng dụng miễn phí có khoảng 110,000 ngôi sao; Pro có khoảng 2.5 triệu và bổ sung các vệ tinh chính của Sao Hỏa, Sao Mộc và Sao Thổ."
+      "k51": "Chạm vào một ngôi sao hoặc hành tinh để xem thông tin. Danh mục của ứng dụng miễn phí có khoảng 110,000 ngôi sao; Pro có khoảng 2.5 triệu và bổ sung các vệ tinh chính của Sao Hỏa, Sao Mộc và Sao Thổ.",
+      "k52": "Tải xuống trên App Store"
     },
     "htmlLang": "vi-VN",
     "ogLocale": "vi_VN"
@@ -463,7 +471,8 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "Яркие звёзды для выравнивания вашего телескопа.",
       "k49": "Настройки: координаты J2000 или JNow, атмосферная рефракция, температура и зелёный или красный экран.",
       "k50": "Бесплатно и Pro",
-      "k51": "Нажмите на звезду или планету, чтобы увидеть сведения о ней. Каталог бесплатного приложения — около 110,000 звёзд; в Pro — около 2.5 миллиона, а также основные спутники Марса, Юпитера и Сатурна."
+      "k51": "Нажмите на звезду или планету, чтобы увидеть сведения о ней. Каталог бесплатного приложения — около 110,000 звёзд; в Pro — около 2.5 миллиона, а также основные спутники Марса, Юпитера и Сатурна.",
+      "k52": "Загрузите в App Store"
     },
     "htmlLang": "ru-RU",
     "ogLocale": "ru_RU"
@@ -525,7 +534,8 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "نجوم المحاذاة الساطعة، لمحاذاة تلسكوبك.",
       "k49": "الإعدادات: إحداثيات J2000 أو JNow، والانكسار الجوي، ودرجة الحرارة، وعرض باللون الأخضر أو الأحمر.",
       "k50": "مجاني وPro",
-      "k51": "المس نجمًا أو كوكبًا لعرض معلوماته. يضم فهرس التطبيق المجاني نحو 110,000 نجم؛ ويضم Pro نحو 2.5 مليون نجم ويضيف الأقمار الرئيسية للمريخ والمشتري وزحل."
+      "k51": "المس نجمًا أو كوكبًا لعرض معلوماته. يضم فهرس التطبيق المجاني نحو 110,000 نجم؛ ويضم Pro نحو 2.5 مليون نجم ويضيف الأقمار الرئيسية للمريخ والمشتري وزحل.",
+      "k52": "تنزيل من App Store"
     },
     "htmlLang": "ar",
     "ogLocale": "ar_AR"
@@ -587,7 +597,8 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "明亮的校准星，用于校准您的望远镜。",
       "k49": "设置：J2000 或 JNow 坐标、大气折射、温度，以及绿色或红色显示。",
       "k50": "免费版和 Pro",
-      "k51": "轻点恒星或行星查看其信息。免费版的星表约有 11 万颗恒星；Pro 约有 250 万颗，并增加火星、木星和土星的主要卫星。"
+      "k51": "轻点恒星或行星查看其信息。免费版的星表约有 11 万颗恒星；Pro 约有 250 万颗，并增加火星、木星和土星的主要卫星。",
+      "k52": "在 App Store 下载"
     },
     "htmlLang": "zh-CN",
     "ogLocale": "zh_CN"
@@ -649,7 +660,8 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "明亮的校準星，用於校準您的望遠鏡。",
       "k49": "設定：J2000 或 JNow 座標、大氣折射、溫度，以及綠色或紅色顯示。",
       "k50": "免費版和 Pro",
-      "k51": "輕點恆星或行星查看其資訊。免費版的星表約有 11 萬顆恆星；Pro 約有 250 萬顆，並增加火星、木星和土星的主要衛星。"
+      "k51": "輕點恆星或行星查看其資訊。免費版的星表約有 11 萬顆恆星；Pro 約有 250 萬顆，並增加火星、木星和土星的主要衛星。",
+      "k52": "在 App Store 下載"
     },
     "htmlLang": "zh-TW",
     "ogLocale": "zh_TW"
@@ -711,7 +723,8 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "望遠鏡のアライメントに使う明るい星。",
       "k49": "設定：J2000 または JNow の座標、大気差、気温、緑または赤の表示。",
       "k50": "無料版と Pro",
-      "k51": "恒星や惑星をタップすると情報を表示。無料版のカタログは約11万個の恒星、Pro は約250万個で、火星・木星・土星の主な衛星も加わります。"
+      "k51": "恒星や惑星をタップすると情報を表示。無料版のカタログは約11万個の恒星、Pro は約250万個で、火星・木星・土星の主な衛星も加わります。",
+      "k52": "App Store からダウンロード"
     },
     "htmlLang": "ja-JP",
     "ogLocale": "ja_JP"
@@ -773,7 +786,8 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "망원경 정렬에 쓰는 밝은 정렬용 별.",
       "k49": "설정: J2000 또는 JNow 좌표, 대기 굴절, 온도, 녹색 또는 빨간색 화면.",
       "k50": "무료 및 Pro",
-      "k51": "별이나 행성을 탭하면 정보가 나타납니다. 무료 앱의 카탈로그는 약 11만 개의 별, Pro는 약 250만 개이며 화성·목성·토성의 주요 위성도 더합니다."
+      "k51": "별이나 행성을 탭하면 정보가 나타납니다. 무료 앱의 카탈로그는 약 11만 개의 별, Pro는 약 250만 개이며 화성·목성·토성의 주요 위성도 더합니다.",
+      "k52": "App Store에서 다운로드"
     },
     "htmlLang": "ko-KR",
     "ogLocale": "ko_KR"
