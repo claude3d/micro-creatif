@@ -1,4 +1,7 @@
 /* Micro Créatif - index page languages
+   Version 3.6 — 2026-12-06 11:30 (Vietnam time), by Claude AI: title and description say "Astronomy Apps for Exploring and Understanding the Sky",
+   as index.html and the Italian and Russian versions already did (was "for Serious Telescope Observers", which did not fit
+   Time Travel Sky and Alien Sky), in the 10 other languages.
    Version 3.5 — 2026-11-30 ~18:00 (Vietnam time), by Claude AI: RA / Dec / AZ / Alt removed (its converter is now part of Virtual Telescope Pro): appRadec and radecAlt removed, and the app left out of every description.
    Version 3.4 — 2026-11-23 ~15:20 (Vietnam time), by Claude AI: Write abc added: appWriteAbc (menu and icon name) and writeAbcAlt (icon description), in the 12 languages.
    Version 3.3 — 2026-11-02 ~15:30 (Vietnam time), by Claude AI: Sol and Stars removed (the app is dropped): appSolAndStars and solAndStarsAlt removed, and the app left out of every description.
@@ -6,8 +9,8 @@
 const INDEX_LANGUAGES = {
   "en": {
     "label": "English",
-    "title": "Micro Créatif – Astronomy Apps for Serious Telescope Observers",
-    "description": "Micro Créatif offers astronomy apps for serious and semi-professional telescope observers. Virtual Telescope, Alien Sky, and Time Travel Sky.",
+    "title": "Micro Créatif – Astronomy Apps for Exploring and Understanding the Sky",
+    "description": "Micro Créatif develops astronomy apps for exploring, observing and understanding the sky: Virtual Telescope, Alien Sky and Time Travel Sky.",
     "mainNavigation": "Main navigation",
     "navHome": "Home",
     "navApps": "Apps",
@@ -36,8 +39,8 @@ const INDEX_LANGUAGES = {
   },
   "fr": {
     "label": "Français",
-    "title": "Micro Créatif – Applications d’astronomie pour observateurs au télescope",
-    "description": "Micro Créatif propose des applications d’astronomie pour les observateurs sérieux et semi-professionnels : Virtual Telescope, Alien Sky et Time Travel Sky.",
+    "title": "Micro Créatif – Applications d’astronomie pour explorer et comprendre le ciel",
+    "description": "Micro Créatif développe des applications d’astronomie pour explorer, observer et comprendre le ciel : Virtual Telescope, Alien Sky et Time Travel Sky.",
     "mainNavigation": "Navigation principale",
     "navHome": "Accueil",
     "navApps": "Apps",
@@ -66,8 +69,8 @@ const INDEX_LANGUAGES = {
   },
   "vi": {
     "label": "Tiếng Việt",
-    "title": "Micro Créatif – Ứng dụng thiên văn dành cho người quan sát bằng kính thiên văn",
-    "description": "Micro Créatif cung cấp các ứng dụng thiên văn dành cho người quan sát nghiêm túc và bán chuyên nghiệp: Virtual Telescope, Alien Sky và Time Travel Sky.",
+    "title": "Micro Créatif – Ứng dụng thiên văn để khám phá và hiểu bầu trời",
+    "description": "Micro Créatif phát triển các ứng dụng thiên văn để khám phá, quan sát và hiểu bầu trời: Virtual Telescope, Alien Sky và Time Travel Sky.",
     "mainNavigation": "Điều hướng chính",
     "navHome": "Trang chủ",
     "navApps": "Ứng dụng",
@@ -96,8 +99,8 @@ const INDEX_LANGUAGES = {
   },
   "ja": {
     "label": "日本語",
-    "title": "Micro Créatif – 本格的な望遠鏡観測者向け天文アプリ",
-    "description": "Micro Créatif は、本格的な観測者やセミプロの望遠鏡観測者向けの天文アプリを提供しています：Virtual Telescope、Alien Sky、Time Travel Sky。",
+    "title": "Micro Créatif – 空を探り、理解するための天文アプリ",
+    "description": "Micro Créatif は、空を探り、観察し、理解するための天文アプリを開発しています：Virtual Telescope、Alien Sky、Time Travel Sky。",
     "mainNavigation": "メインナビゲーション",
     "navHome": "ホーム",
     "navApps": "アプリ",
@@ -126,8 +129,8 @@ const INDEX_LANGUAGES = {
   },
   "zh-Hans": {
     "label": "简体中文",
-    "title": "Micro Créatif – 面向专业望远镜观测者的天文应用",
-    "description": "Micro Créatif 为认真和半专业的望远镜观测者提供天文应用：Virtual Telescope、Alien Sky 和 Time Travel Sky。",
+    "title": "Micro Créatif – 探索和了解天空的天文应用",
+    "description": "Micro Créatif 开发用于探索、观测和了解天空的天文应用：Virtual Telescope、Alien Sky 和 Time Travel Sky。",
     "mainNavigation": "主导航",
     "navHome": "首页",
     "navApps": "应用",
@@ -156,8 +159,8 @@ const INDEX_LANGUAGES = {
   },
   "zh-Hant": {
     "label": "繁體中文",
-    "title": "Micro Créatif – 為專業望遠鏡觀測者設計的天文應用程式",
-    "description": "Micro Créatif 為認真及半專業的望遠鏡觀測者提供天文應用程式：Virtual Telescope、Alien Sky 和 Time Travel Sky。",
+    "title": "Micro Créatif – 探索與了解天空的天文應用程式",
+    "description": "Micro Créatif 開發用於探索、觀測與了解天空的天文應用程式：Virtual Telescope、Alien Sky 和 Time Travel Sky。",
     "mainNavigation": "主導覽",
     "navHome": "首頁",
     "navApps": "應用程式",
@@ -186,8 +189,8 @@ const INDEX_LANGUAGES = {
   },
   "es": {
     "label": "Español",
-    "title": "Micro Créatif – Apps de astronomía para observadores serios con telescopio",
-    "description": "Micro Créatif ofrece apps de astronomía para observadores serios y semiprofesionales con telescopio: Virtual Telescope, Alien Sky y Time Travel Sky.",
+    "title": "Micro Créatif – Apps de astronomía para explorar y comprender el cielo",
+    "description": "Micro Créatif desarrolla apps de astronomía para explorar, observar y comprender el cielo: Virtual Telescope, Alien Sky y Time Travel Sky.",
     "mainNavigation": "Navegación principal",
     "navHome": "Inicio",
     "navApps": "Apps",
@@ -216,8 +219,8 @@ const INDEX_LANGUAGES = {
   },
   "de": {
     "label": "Deutsch",
-    "title": "Micro Créatif – Astronomie-Apps für anspruchsvolle Teleskopbeobachter",
-    "description": "Micro Créatif bietet Astronomie-Apps für anspruchsvolle und semiprofessionelle Teleskopbeobachter: Virtual Telescope, Alien Sky und Time Travel Sky.",
+    "title": "Micro Créatif – Astronomie-Apps, um den Himmel zu erkunden und zu verstehen",
+    "description": "Micro Créatif entwickelt Astronomie-Apps, um den Himmel zu erkunden, zu beobachten und zu verstehen: Virtual Telescope, Alien Sky und Time Travel Sky.",
     "mainNavigation": "Hauptnavigation",
     "navHome": "Startseite",
     "navApps": "Apps",
@@ -247,8 +250,8 @@ const INDEX_LANGUAGES = {
   "ar": {
     "label": "العربية",
     "dir": "rtl",
-    "title": "Micro Créatif – تطبيقات فلكية للمراقبين الجادين باستخدام التلسكوبات",
-    "description": "تقدم Micro Créatif تطبيقات فلكية للمراقبين الجادين وشبه المحترفين: Virtual Telescope وAlien Sky وTime Travel Sky.",
+    "title": "Micro Créatif – تطبيقات فلكية لاستكشاف السماء وفهمها",
+    "description": "تطوّر Micro Créatif تطبيقات فلكية لاستكشاف السماء ورصدها وفهمها: Virtual Telescope وAlien Sky وTime Travel Sky.",
     "mainNavigation": "التنقل الرئيسي",
     "navHome": "الرئيسية",
     "navApps": "التطبيقات",
@@ -277,8 +280,8 @@ const INDEX_LANGUAGES = {
   },
   "ko": {
     "label": "한국어",
-    "title": "Micro Créatif – 진지한 망원경 관측자를 위한 천문학 앱",
-    "description": "Micro Créatif는 진지한 아마추어 및 준전문 망원경 관측자를 위한 천문학 앱을 제공합니다. Virtual Telescope, Alien Sky, Time Travel Sky를 만나보세요.",
+    "title": "Micro Créatif – 하늘을 탐구하고 이해하는 천문학 앱",
+    "description": "Micro Créatif는 하늘을 탐구하고 관측하고 이해하기 위한 천문학 앱을 개발합니다: Virtual Telescope, Alien Sky, Time Travel Sky.",
     "mainNavigation": "주요 탐색",
     "navHome": "홈",
     "navApps": "앱",
