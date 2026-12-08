@@ -1,5 +1,11 @@
 /* Micro Créatif
    Virtual Telescope website languages
+   Version 2.6 — 2026-12-08 17:50 (Vietnam time), by Claude AI: captions of the two new Messier pictures, k56 (M42, the
+   Orion Nebula) and k57 (M31, the Andromeda Galaxy, with M32 and M110), in the 12 languages.
+   Version 2.5 — 2026-12-07 12:35 (Vietnam time), by Claude AI: new rows of the Free vs Pro table, in the 12 languages:
+   k53 (objects below the horizon marked with their altitude, both apps), k54 (atmospheric refraction on the stars,
+   Sun, Moon and planets, both apps), k55 (tap a Messier object, Pro); k38 (Pro converter) adds tapping a field, Tab and
+   the arrow keys; k40 (Messier pictures) adds that the stars come from catalogs complete to about magnitude 11.5.
    Version 2.4 — 2026-12-06 11:20 (Vietnam time), by Claude AI: k52, the App Store button for Virtual Telescope Pro, now
    live ("Download on the App Store"), in the 12 languages.
    Version 2.3 — 2026-12-02 15:00 (Vietnam time), by Claude AI: k51 says about 2.5 million stars (was 2.4), like the rest
@@ -80,9 +86,9 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k35": "Für die Nacht gemacht",
       "k36": "Wählen Sie eine grüne oder rote Anzeige. Rotes Licht erhält die Dunkelanpassung Ihrer Augen beim Beobachten.",
       "k37": "Der Pro-Umrechner",
-      "k38": "Geben Sie ein Koordinatenpaar ein – RA/Dec, Stundenwinkel/Dec oder Azimut/Höhe – und erhalten Sie sofort die beiden anderen. Praktisch zum Ausrichten und Einstellen eines Teleskops.",
+      "k38": "Geben Sie ein Koordinatenpaar ein – RA/Dec, Stundenwinkel/Dec oder Azimut/Höhe – und erhalten Sie sofort die beiden anderen. Praktisch zum Ausrichten und Einstellen eines Teleskops. Tippen Sie auf ein Feld oder nutzen Sie Tab oder die Pfeiltasten einer Tastatur, um von Feld zu Feld zu wechseln.",
       "k39": "Zu den Messier-Bildern",
-      "k40": "Die Messier-Bilder in Virtual Telescope Pro sind Langzeitbelichtungen: Sie sind heller und detailreicher als das, was das Auge am Okular sieht. Im Teleskop wirken die meisten dieser Objekte viel schwächer – eine Galaxie wie M60 erscheint als sanfter, schwacher Schimmer.",
+      "k40": "Die Messier-Bilder in Virtual Telescope Pro sind Langzeitbelichtungen: Sie sind heller und detailreicher als das, was das Auge am Okular sieht. Im Teleskop wirken die meisten dieser Objekte viel schwächer – eine Galaxie wie M60 erscheint als sanfter, schwacher Schimmer. Die Sterne in der Teleskopansicht stammen aus Katalogen, die bis etwa Größenklasse 11.5 vollständig sind: Mit einem großen Teleskop erscheinen schwächere Sterne nur in den Messier-Fotos.",
       "k41": "← Zurück zu den Apps",
       "k42": "Montreal | Ho-Chi-Minh-Stadt",
       "k43": "Datenschutz: Virtual Telescope und Virtual Telescope Pro erfassen, speichern, übertragen oder teilen keinerlei personenbezogene Daten. Ihr Standort bleibt auf diesem Gerät.",
@@ -94,7 +100,12 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k49": "Einstellungen: Koordinaten J2000 oder JNow, atmosphärische Refraktion, Temperatur und grüne oder rote Anzeige.",
       "k50": "Kostenlos und Pro",
       "k51": "Tippen Sie auf einen Stern oder Planeten, um seine Informationen zu sehen. Der Katalog der kostenlosen App umfasst rund 110,000 Sterne; Pro umfasst rund 2.5 Millionen und zeigt zusätzlich die wichtigsten Monde von Mars, Jupiter und Saturn.",
-      "k52": "Laden im App Store"
+      "k52": "Laden im App Store",
+      "k53": "Objekte unter dem Horizont markiert, mit ihrer Höhe",
+      "k54": "Atmosphärische Refraktion für Sterne, Sonne, Mond und Planeten",
+      "k55": "Messier-Objekt antippen für Informationen",
+      "k56": "M42, der Orionnebel, mit den jungen Sternen des Trapezes in seinem Zentrum.",
+      "k57": "M31, die Andromedagalaxie, mit ihren beiden Begleitern M32 und M110."
     },
     "htmlLang": "de",
     "ogLocale": "de_DE"
@@ -143,9 +154,9 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k35": "Made for the night",
       "k36": "Choose a green or red display. Red light keeps your eyes used to the dark while you observe.",
       "k37": "The Pro converter",
-      "k38": "Enter one pair of coordinates — RA/Dec, hour angle/Dec or azimuth/altitude — and get the other two at once. Useful for aligning and pointing a telescope.",
+      "k38": "Enter one pair of coordinates — RA/Dec, hour angle/Dec or azimuth/altitude — and get the other two at once. Useful for aligning and pointing a telescope. Tap a field, or use Tab or the arrow keys on a keyboard, to move from one field to another.",
       "k39": "About the Messier pictures",
-      "k40": "The Messier pictures in Virtual Telescope Pro are long-exposure photographs: they are brighter and more detailed than what your eye sees at the eyepiece. Through a telescope, most of these objects look much fainter — a galaxy such as M60 looks like a soft, faint glow.",
+      "k40": "The Messier pictures in Virtual Telescope Pro are long-exposure photographs: they are brighter and more detailed than what your eye sees at the eyepiece. Through a telescope, most of these objects look much fainter — a galaxy such as M60 looks like a soft, faint glow. The stars in the telescope view come from catalogs complete to about magnitude 11.5: with a large telescope, fainter stars show only inside the Messier photographs.",
       "k41": "← Back to apps",
       "k42": "Montreal | Ho Chi Minh City",
       "k43": "Privacy: Virtual Telescope and Virtual Telescope Pro do not collect, store, transmit or share any personal information. Your location stays on this device.",
@@ -157,7 +168,12 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k49": "Settings: J2000 or JNow coordinates, atmospheric refraction, temperature, and a green or red display.",
       "k50": "Free and Pro",
       "k51": "Tap a star or a planet for its information. The free app’s catalog has about 110,000 stars; Pro has about 2.5 million and adds the main moons of Mars, Jupiter and Saturn.",
-      "k52": "Download on the App Store"
+      "k52": "Download on the App Store",
+      "k53": "Objects below the horizon marked, with their altitude",
+      "k54": "Atmospheric refraction on the stars, Sun, Moon and planets",
+      "k55": "Tap a Messier object for its information",
+      "k56": "M42, the Orion Nebula, with the young stars of the Trapezium at its heart.",
+      "k57": "M31, the Andromeda Galaxy, with its two companions M32 and M110."
     },
     "htmlLang": "en-CA",
     "ogLocale": "en_CA"
@@ -206,9 +222,9 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k35": "Hecho para la noche",
       "k36": "Elija una pantalla verde o roja. La luz roja mantiene sus ojos adaptados a la oscuridad mientras observa.",
       "k37": "El conversor Pro",
-      "k38": "Introduzca un par de coordenadas — AR/Dec, ángulo horario/Dec o acimut/altura — y obtenga al instante los otros dos. Útil para alinear y apuntar un telescopio.",
+      "k38": "Introduzca un par de coordenadas — AR/Dec, ángulo horario/Dec o acimut/altura — y obtenga al instante los otros dos. Útil para alinear y apuntar un telescopio. Toque un campo, o use Tab o las flechas de un teclado, para pasar de un campo a otro.",
       "k39": "Sobre las imágenes Messier",
-      "k40": "Las imágenes Messier de Virtual Telescope Pro son fotografías de larga exposición: son más brillantes y detalladas que lo que el ojo ve en el ocular. Con un telescopio, la mayoría de estos objetos se ven mucho más débiles: una galaxia como M60 parece un resplandor suave y tenue.",
+      "k40": "Las imágenes Messier de Virtual Telescope Pro son fotografías de larga exposición: son más brillantes y detalladas que lo que el ojo ve en el ocular. Con un telescopio, la mayoría de estos objetos se ven mucho más débiles: una galaxia como M60 parece un resplandor suave y tenue. Las estrellas de la vista del telescopio provienen de catálogos completos hasta la magnitud 11.5 aproximadamente: con un telescopio grande, las estrellas más débiles solo aparecen dentro de las fotografías Messier.",
       "k41": "← Volver a las apps",
       "k42": "Montreal | Ciudad Ho Chi Minh",
       "k43": "Privacidad: Virtual Telescope y Virtual Telescope Pro no recopilan, almacenan, transmiten ni comparten ninguna información personal. Su ubicación permanece en este dispositivo.",
@@ -220,7 +236,12 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k49": "Ajustes: coordenadas J2000 o JNow, refracción atmosférica, temperatura y pantalla verde o roja.",
       "k50": "Gratis y Pro",
       "k51": "Toque una estrella o un planeta para ver su información. El catálogo de la app gratuita tiene unas 110,000 estrellas; Pro tiene unos 2.5 millones y añade las principales lunas de Marte, Júpiter y Saturno.",
-      "k52": "Descárgalo en el App Store"
+      "k52": "Descárgalo en el App Store",
+      "k53": "Objetos bajo el horizonte señalados, con su altura",
+      "k54": "Refracción atmosférica en las estrellas, el Sol, la Luna y los planetas",
+      "k55": "Toque un objeto Messier para ver su información",
+      "k56": "M42, la nebulosa de Orión, con las jóvenes estrellas del Trapecio en su centro.",
+      "k57": "M31, la galaxia de Andrómeda, con sus dos compañeras M32 y M110."
     },
     "htmlLang": "es",
     "ogLocale": "es_ES"
@@ -269,9 +290,9 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k35": "Conçu pour la nuit",
       "k36": "Choisissez un affichage vert ou rouge. La lumière rouge garde vos yeux habitués à l’obscurité pendant l’observation.",
       "k37": "Le convertisseur Pro",
-      "k38": "Entrez une paire de coordonnées — AD/Déc, angle horaire/Déc ou azimut/hauteur — et obtenez aussitôt les deux autres. Pratique pour aligner et pointer un télescope.",
+      "k38": "Entrez une paire de coordonnées — AD/Déc, angle horaire/Déc ou azimut/hauteur — et obtenez aussitôt les deux autres. Pratique pour aligner et pointer un télescope. Touchez un champ, ou utilisez Tab ou les flèches d’un clavier, pour passer d’un champ à l’autre.",
       "k39": "À propos des images de Messier",
-      "k40": "Les images de Messier de Virtual Telescope Pro sont des photographies à longue pose : elles sont plus lumineuses et plus détaillées que ce que l’œil voit à l’oculaire. Au télescope, la plupart de ces objets paraissent beaucoup plus faibles — une galaxie comme M60 ressemble à une lueur douce et pâle.",
+      "k40": "Les images de Messier de Virtual Telescope Pro sont des photographies à longue pose : elles sont plus lumineuses et plus détaillées que ce que l’œil voit à l’oculaire. Au télescope, la plupart de ces objets paraissent beaucoup plus faibles — une galaxie comme M60 ressemble à une lueur douce et pâle. Les étoiles de la vue du télescope viennent de catalogues complets jusqu’à la magnitude 11.5 environ : avec un grand télescope, les étoiles plus faibles n’apparaissent que dans les photographies de Messier.",
       "k41": "← Retour aux apps",
       "k42": "Montréal | Hô Chi Minh-Ville",
       "k43": "Confidentialité : Virtual Telescope et Virtual Telescope Pro ne collectent, ne stockent, ne transmettent ni ne partagent aucun renseignement personnel. Votre position reste sur cet appareil.",
@@ -283,7 +304,12 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k49": "Réglages : coordonnées J2000 ou JNow, réfraction atmosphérique, température, et affichage vert ou rouge.",
       "k50": "Gratuit et Pro",
       "k51": "Touchez une étoile ou une planète pour voir ses informations. Le catalogue de l’app gratuite compte environ 110,000 étoiles ; Pro en compte environ 2.5 millions et ajoute les principales lunes de Mars, de Jupiter et de Saturne.",
-      "k52": "Télécharger dans l’App Store"
+      "k52": "Télécharger dans l’App Store",
+      "k53": "Objets sous l’horizon signalés, avec leur hauteur",
+      "k54": "Réfraction atmosphérique appliquée aux étoiles, au Soleil, à la Lune et aux planètes",
+      "k55": "Touchez un objet de Messier pour voir ses informations",
+      "k56": "M42, la nébuleuse d’Orion, avec les jeunes étoiles du Trapèze en son cœur.",
+      "k57": "M31, la galaxie d’Andromède, avec ses deux compagnes M32 et M110."
     },
     "htmlLang": "fr-CA",
     "ogLocale": "fr_CA"
@@ -332,9 +358,9 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k35": "Pensato per la notte",
       "k36": "Scegli uno schermo verde o rosso. La luce rossa mantiene i tuoi occhi abituati al buio mentre osservi.",
       "k37": "Il convertitore Pro",
-      "k38": "Inserisci una coppia di coordinate — AR/Dec, angolo orario/Dec o azimut/altezza — e ottieni subito le altre due. Utile per allineare e puntare un telescopio.",
+      "k38": "Inserisci una coppia di coordinate — AR/Dec, angolo orario/Dec o azimut/altezza — e ottieni subito le altre due. Utile per allineare e puntare un telescopio. Tocca un campo, oppure usa Tab o le frecce di una tastiera, per passare da un campo all’altro.",
       "k39": "Le immagini di Messier",
-      "k40": "Le immagini di Messier di Virtual Telescope Pro sono fotografie a lunga esposizione: sono più luminose e dettagliate di ciò che l’occhio vede all’oculare. Al telescopio, la maggior parte di questi oggetti appare molto più debole: una galassia come M60 sembra un tenue bagliore diffuso.",
+      "k40": "Le immagini di Messier di Virtual Telescope Pro sono fotografie a lunga esposizione: sono più luminose e dettagliate di ciò che l’occhio vede all’oculare. Al telescopio, la maggior parte di questi oggetti appare molto più debole: una galassia come M60 sembra un tenue bagliore diffuso. Le stelle nella vista del telescopio provengono da cataloghi completi fino a circa la magnitudine 11.5: con un grande telescopio, le stelle più deboli compaiono solo nelle fotografie di Messier.",
       "k41": "← Torna alle app",
       "k42": "Montréal | Città di Ho Chi Minh",
       "k43": "Privacy: Virtual Telescope e Virtual Telescope Pro non raccolgono, memorizzano, trasmettono né condividono alcuna informazione personale. La tua posizione rimane su questo dispositivo.",
@@ -346,7 +372,12 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k49": "Impostazioni: coordinate J2000 o JNow, rifrazione atmosferica, temperatura e schermo verde o rosso.",
       "k50": "Gratis e Pro",
       "k51": "Tocca una stella o un pianeta per le sue informazioni. Il catalogo dell’app gratuita ha circa 110,000 stelle; Pro ne ha circa 2.5 milioni e aggiunge le principali lune di Marte, Giove e Saturno.",
-      "k52": "Scarica su App Store"
+      "k52": "Scarica su App Store",
+      "k53": "Oggetti sotto l’orizzonte segnalati, con la loro altezza",
+      "k54": "Rifrazione atmosferica su stelle, Sole, Luna e pianeti",
+      "k55": "Tocca un oggetto di Messier per le sue informazioni",
+      "k56": "M42, la nebulosa di Orione, con le giovani stelle del Trapezio al suo centro.",
+      "k57": "M31, la galassia di Andromeda, con le sue due compagne M32 e M110."
     },
     "htmlLang": "it-IT",
     "ogLocale": "it_IT"
@@ -395,9 +426,9 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k35": "Dành cho ban đêm",
       "k36": "Chọn màn hình xanh lục hoặc đỏ. Ánh sáng đỏ giúp mắt bạn vẫn thích nghi với bóng tối khi quan sát.",
       "k37": "Công cụ chuyển đổi Pro",
-      "k38": "Nhập một cặp tọa độ — RA/Dec, góc giờ/Dec hoặc phương vị/độ cao — và nhận ngay hai cặp còn lại. Hữu ích để căn chỉnh và hướng kính thiên văn.",
+      "k38": "Nhập một cặp tọa độ — RA/Dec, góc giờ/Dec hoặc phương vị/độ cao — và nhận ngay hai cặp còn lại. Hữu ích để căn chỉnh và hướng kính thiên văn. Chạm vào một ô, hoặc dùng phím Tab hay các phím mũi tên trên bàn phím, để chuyển từ ô này sang ô khác.",
       "k39": "Về hình ảnh Messier",
-      "k40": "Hình ảnh Messier trong Virtual Telescope Pro là ảnh chụp phơi sáng dài: chúng sáng hơn và chi tiết hơn những gì mắt bạn thấy qua thị kính. Qua kính thiên văn, phần lớn các thiên thể này mờ hơn nhiều — một thiên hà như M60 trông như một vầng sáng mờ nhạt.",
+      "k40": "Hình ảnh Messier trong Virtual Telescope Pro là ảnh chụp phơi sáng dài: chúng sáng hơn và chi tiết hơn những gì mắt bạn thấy qua thị kính. Qua kính thiên văn, phần lớn các thiên thể này mờ hơn nhiều — một thiên hà như M60 trông như một vầng sáng mờ nhạt. Các sao trong khung nhìn kính thiên văn lấy từ các danh mục đầy đủ đến khoảng cấp sao 11.5: với kính thiên văn lớn, những sao mờ hơn chỉ xuất hiện trong ảnh Messier.",
       "k41": "← Quay lại ứng dụng",
       "k42": "Montréal | Thành phố Hồ Chí Minh",
       "k43": "Quyền riêng tư: Virtual Telescope và Virtual Telescope Pro không thu thập, lưu trữ, truyền hoặc chia sẻ bất kỳ thông tin cá nhân nào. Vị trí của bạn chỉ lưu trên thiết bị này.",
@@ -409,7 +440,12 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k49": "Cài đặt: tọa độ J2000 hoặc JNow, khúc xạ khí quyển, nhiệt độ, và màn hình xanh lục hoặc đỏ.",
       "k50": "Miễn phí và Pro",
       "k51": "Chạm vào một ngôi sao hoặc hành tinh để xem thông tin. Danh mục của ứng dụng miễn phí có khoảng 110,000 ngôi sao; Pro có khoảng 2.5 triệu và bổ sung các vệ tinh chính của Sao Hỏa, Sao Mộc và Sao Thổ.",
-      "k52": "Tải xuống trên App Store"
+      "k52": "Tải xuống trên App Store",
+      "k53": "Đánh dấu thiên thể dưới đường chân trời, kèm độ cao",
+      "k54": "Khúc xạ khí quyển cho các sao, Mặt Trời, Mặt Trăng và các hành tinh",
+      "k55": "Chạm vào một thiên thể Messier để xem thông tin",
+      "k56": "M42, tinh vân Lạp Hộ, với các ngôi sao trẻ của cụm Trapezium ở trung tâm.",
+      "k57": "M31, thiên hà Tiên Nữ, cùng hai thiên hà đồng hành M32 và M110."
     },
     "htmlLang": "vi-VN",
     "ogLocale": "vi_VN"
@@ -458,9 +494,9 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k35": "Создано для ночи",
       "k36": "Выберите зелёный или красный экран. Красный свет сохраняет темновую адаптацию глаз во время наблюдений.",
       "k37": "Конвертер Pro",
-      "k38": "Введите одну пару координат — RA/Dec, часовой угол/Dec или азимут/высота — и сразу получите две другие. Удобно для выравнивания и наведения телескопа.",
+      "k38": "Введите одну пару координат — RA/Dec, часовой угол/Dec или азимут/высота — и сразу получите две другие. Удобно для выравнивания и наведения телескопа. Нажмите на поле или используйте Tab либо клавиши со стрелками на клавиатуре, чтобы переходить от поля к полю.",
       "k39": "Об изображениях объектов Мессье",
-      "k40": "Изображения объектов Мессье в Virtual Telescope Pro — это фотографии с длительной выдержкой: они ярче и детальнее, чем то, что глаз видит в окуляр. В телескоп большинство этих объектов выглядят гораздо слабее — галактика вроде M60 видна как мягкое слабое свечение.",
+      "k40": "Изображения объектов Мессье в Virtual Telescope Pro — это фотографии с длительной выдержкой: они ярче и детальнее, чем то, что глаз видит в окуляр. В телескоп большинство этих объектов выглядят гораздо слабее — галактика вроде M60 видна как мягкое слабое свечение. Звёзды в поле зрения телескопа взяты из каталогов, полных примерно до звёздной величины 11.5: в большой телескоп более слабые звёзды видны только на фотографиях объектов Мессье.",
       "k41": "← Назад к приложениям",
       "k42": "Монреаль | Хошимин",
       "k43": "Конфиденциальность: Virtual Telescope и Virtual Telescope Pro не собирают, не хранят, не передают и не распространяют никакую личную информацию. Ваше местоположение остаётся на этом устройстве.",
@@ -472,7 +508,12 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k49": "Настройки: координаты J2000 или JNow, атмосферная рефракция, температура и зелёный или красный экран.",
       "k50": "Бесплатно и Pro",
       "k51": "Нажмите на звезду или планету, чтобы увидеть сведения о ней. Каталог бесплатного приложения — около 110,000 звёзд; в Pro — около 2.5 миллиона, а также основные спутники Марса, Юпитера и Сатурна.",
-      "k52": "Загрузите в App Store"
+      "k52": "Загрузите в App Store",
+      "k53": "Объекты под горизонтом отмечены, с их высотой",
+      "k54": "Атмосферная рефракция для звёзд, Солнца, Луны и планет",
+      "k55": "Нажмите на объект Мессье, чтобы увидеть сведения о нём",
+      "k56": "M42, туманность Ориона, с молодыми звёздами Трапеции в её центре.",
+      "k57": "M31, галактика Андромеды, с двумя её спутниками M32 и M110."
     },
     "htmlLang": "ru-RU",
     "ogLocale": "ru_RU"
@@ -521,9 +562,9 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k35": "مصمَّم لليل",
       "k36": "اختر عرضًا باللون الأخضر أو الأحمر. يحافظ الضوء الأحمر على تكيّف عينيك مع الظلام أثناء الرصد.",
       "k37": "محوّل Pro",
-      "k38": "أدخل زوجًا واحدًا من الإحداثيات — RA/Dec أو الزاوية الساعية/Dec أو السمت/الارتفاع — واحصل فورًا على الزوجين الآخرين. مفيد لمحاذاة التلسكوب وتوجيهه.",
+      "k38": "أدخل زوجًا واحدًا من الإحداثيات — RA/Dec أو الزاوية الساعية/Dec أو السمت/الارتفاع — واحصل فورًا على الزوجين الآخرين. مفيد لمحاذاة التلسكوب وتوجيهه. المس أي حقل، أو استخدم مفتاح Tab أو مفاتيح الأسهم في لوحة المفاتيح، للانتقال من حقل إلى آخر.",
       "k39": "عن صور أجرام مسييه",
-      "k40": "صور أجرام مسييه في Virtual Telescope Pro صور فوتوغرافية بتعريض طويل: فهي أكثر سطوعًا وتفصيلًا مما تراه العين في العدسة العينية. أما في التلسكوب فتبدو معظم هذه الأجرام أخفت بكثير — فمجرة مثل M60 تبدو توهجًا خافتًا ناعمًا.",
+      "k40": "صور أجرام مسييه في Virtual Telescope Pro صور فوتوغرافية بتعريض طويل: فهي أكثر سطوعًا وتفصيلًا مما تراه العين في العدسة العينية. أما في التلسكوب فتبدو معظم هذه الأجرام أخفت بكثير — فمجرة مثل M60 تبدو توهجًا خافتًا ناعمًا. تأتي النجوم في منظر التلسكوب من فهارس كاملة حتى القدر 11.5 تقريبًا: ففي التلسكوب الكبير لا تظهر النجوم الأخفت إلا داخل صور أجرام مسييه.",
       "k41": "← العودة إلى التطبيقات",
       "k42": "مونتريال | مدينة هو تشي منه",
       "k43": "الخصوصية: لا يجمع Virtual Telescope ولا Virtual Telescope Pro أي معلومات شخصية ولا يخزنانها ولا ينقلانها ولا يشاركانها. يبقى موقعك على هذا الجهاز.",
@@ -535,7 +576,12 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k49": "الإعدادات: إحداثيات J2000 أو JNow، والانكسار الجوي، ودرجة الحرارة، وعرض باللون الأخضر أو الأحمر.",
       "k50": "مجاني وPro",
       "k51": "المس نجمًا أو كوكبًا لعرض معلوماته. يضم فهرس التطبيق المجاني نحو 110,000 نجم؛ ويضم Pro نحو 2.5 مليون نجم ويضيف الأقمار الرئيسية للمريخ والمشتري وزحل.",
-      "k52": "تنزيل من App Store"
+      "k52": "تنزيل من App Store",
+      "k53": "تمييز الأجرام تحت الأفق مع ارتفاعها",
+      "k54": "الانكسار الجوي للنجوم والشمس والقمر والكواكب",
+      "k55": "المس جرمًا من أجرام مسييه لعرض معلوماته",
+      "k56": "M42، سديم الجبار، وفي قلبه نجوم شبه المنحرف الفتية.",
+      "k57": "M31، مجرة المرأة المسلسلة، مع رفيقتيها M32 وM110."
     },
     "htmlLang": "ar",
     "ogLocale": "ar_AR"
@@ -584,9 +630,9 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k35": "为夜间而设计",
       "k36": "选择绿色或红色显示。红光能让您的眼睛在观测时保持暗适应。",
       "k37": "Pro 转换器",
-      "k38": "输入一组坐标——RA/Dec、时角/Dec 或方位角/高度角——即可立即得到另外两组。便于校准和指向望远镜。",
+      "k38": "输入一组坐标——RA/Dec、时角/Dec 或方位角/高度角——即可立即得到另外两组。便于校准和指向望远镜。轻点任一字段，或使用键盘上的 Tab 键或方向键，即可在字段之间切换。",
       "k39": "关于梅西耶图片",
-      "k40": "Virtual Telescope Pro 中的梅西耶图片是长曝光照片：它们比您在目镜中用肉眼看到的更亮、细节更多。通过望远镜观看时，这些天体大多暗得多——像 M60 这样的星系看起来只是一团柔和而暗淡的光晕。",
+      "k40": "Virtual Telescope Pro 中的梅西耶图片是长曝光照片：它们比您在目镜中用肉眼看到的更亮、细节更多。通过望远镜观看时，这些天体大多暗得多——像 M60 这样的星系看起来只是一团柔和而暗淡的光晕。望远镜视野中的恒星来自完整至约 11.5 星等的星表：使用大口径望远镜时，更暗的恒星只会出现在梅西耶照片中。",
       "k41": "← 返回应用",
       "k42": "蒙特利尔 | 胡志明市",
       "k43": "隐私：Virtual Telescope 和 Virtual Telescope Pro 不会收集、存储、传输或分享任何个人信息。您的位置仅保留在本设备上。",
@@ -598,7 +644,12 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k49": "设置：J2000 或 JNow 坐标、大气折射、温度，以及绿色或红色显示。",
       "k50": "免费版和 Pro",
       "k51": "轻点恒星或行星查看其信息。免费版的星表约有 11 万颗恒星；Pro 约有 250 万颗，并增加火星、木星和土星的主要卫星。",
-      "k52": "在 App Store 下载"
+      "k52": "在 App Store 下载",
+      "k53": "标出地平线以下的天体及其高度",
+      "k54": "对恒星、太阳、月亮和行星计算大气折射",
+      "k55": "轻点梅西耶天体查看其信息",
+      "k56": "M42 猎户座大星云，中心是年轻的四边形星团。",
+      "k57": "M31 仙女座星系，以及它的两个伴星系 M32 和 M110。"
     },
     "htmlLang": "zh-CN",
     "ogLocale": "zh_CN"
@@ -647,9 +698,9 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k35": "為夜間而設計",
       "k36": "選擇綠色或紅色顯示。紅光能讓您的眼睛在觀測時保持暗適應。",
       "k37": "Pro 轉換器",
-      "k38": "輸入一組座標——RA/Dec、時角/Dec 或方位角/高度角——即可立即得到另外兩組。便於校準和指向望遠鏡。",
+      "k38": "輸入一組座標——RA/Dec、時角/Dec 或方位角/高度角——即可立即得到另外兩組。便於校準和指向望遠鏡。輕點任一欄位，或使用鍵盤上的 Tab 鍵或方向鍵，即可在欄位之間切換。",
       "k39": "關於梅西耶圖片",
-      "k40": "Virtual Telescope Pro 中的梅西耶圖片是長曝光照片：它們比您在目鏡中用肉眼看到的更亮、細節更多。透過望遠鏡觀看時，這些天體大多暗得多——像 M60 這樣的星系看起來只是一團柔和而暗淡的光暈。",
+      "k40": "Virtual Telescope Pro 中的梅西耶圖片是長曝光照片：它們比您在目鏡中用肉眼看到的更亮、細節更多。透過望遠鏡觀看時，這些天體大多暗得多——像 M60 這樣的星系看起來只是一團柔和而暗淡的光暈。望遠鏡視野中的恆星來自完整至約 11.5 星等的星表：使用大口徑望遠鏡時，更暗的恆星只會出現在梅西耶照片中。",
       "k41": "← 返回應用程式",
       "k42": "蒙特婁 | 胡志明市",
       "k43": "隱私：Virtual Telescope 和 Virtual Telescope Pro 不會收集、儲存、傳輸或分享任何個人資訊。您的位置僅保留在本裝置上。",
@@ -661,7 +712,12 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k49": "設定：J2000 或 JNow 座標、大氣折射、溫度，以及綠色或紅色顯示。",
       "k50": "免費版和 Pro",
       "k51": "輕點恆星或行星查看其資訊。免費版的星表約有 11 萬顆恆星；Pro 約有 250 萬顆，並增加火星、木星和土星的主要衛星。",
-      "k52": "在 App Store 下載"
+      "k52": "在 App Store 下載",
+      "k53": "標出地平線以下的天體及其高度",
+      "k54": "對恆星、太陽、月亮和行星計算大氣折射",
+      "k55": "輕點梅西耶天體查看其資訊",
+      "k56": "M42 獵戶座大星雲，中心是年輕的四邊形星團。",
+      "k57": "M31 仙女座星系，以及它的兩個伴星系 M32 和 M110。"
     },
     "htmlLang": "zh-TW",
     "ogLocale": "zh_TW"
@@ -710,9 +766,9 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k35": "夜のための設計",
       "k36": "緑または赤の表示を選べます。赤い光なら、観測中も目が暗さに慣れた状態を保てます。",
       "k37": "Pro の変換ツール",
-      "k38": "RA/Dec、時角/Dec、方位角/高度のいずれか1組を入力すると、残りの2組がすぐに求められます。望遠鏡のアライメントや導入に便利です。",
+      "k38": "RA/Dec、時角/Dec、方位角/高度のいずれか1組を入力すると、残りの2組がすぐに求められます。望遠鏡のアライメントや導入に便利です。フィールドをタップするか、キーボードの Tab キーや矢印キーで、フィールド間を移動できます。",
       "k39": "メシエ天体の画像について",
-      "k40": "Virtual Telescope Pro のメシエ天体の画像は長時間露光の写真で、接眼レンズで目に見えるものより明るく、細部まで写っています。望遠鏡で見ると、ほとんどの天体はずっと暗く見えます。たとえば M60 のような銀河は、ぼんやりとした淡い光に見えます。",
+      "k40": "Virtual Telescope Pro のメシエ天体の画像は長時間露光の写真で、接眼レンズで目に見えるものより明るく、細部まで写っています。望遠鏡で見ると、ほとんどの天体はずっと暗く見えます。たとえば M60 のような銀河は、ぼんやりとした淡い光に見えます。望遠鏡ビューの恒星は、約11.5等級まで網羅したカタログによるものです。大きな望遠鏡では、それより暗い星はメシエ天体の写真の中にしか表示されません。",
       "k41": "← アプリ一覧に戻る",
       "k42": "モントリオール | ホーチミン市",
       "k43": "プライバシー：Virtual Telescope と Virtual Telescope Pro は、個人情報を収集、保存、送信、共有することはありません。位置情報はこのデバイスから外に出ません。",
@@ -724,7 +780,12 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k49": "設定：J2000 または JNow の座標、大気差、気温、緑または赤の表示。",
       "k50": "無料版と Pro",
       "k51": "恒星や惑星をタップすると情報を表示。無料版のカタログは約11万個の恒星、Pro は約250万個で、火星・木星・土星の主な衛星も加わります。",
-      "k52": "App Store からダウンロード"
+      "k52": "App Store からダウンロード",
+      "k53": "地平線の下の天体を高度とともに表示",
+      "k54": "恒星・太陽・月・惑星に大気差を反映",
+      "k55": "メシエ天体をタップして情報を表示",
+      "k56": "M42 オリオン大星雲。中心にはトラペジウムの若い星々。",
+      "k57": "M31 アンドロメダ銀河と、2つの伴銀河 M32・M110。"
     },
     "htmlLang": "ja-JP",
     "ogLocale": "ja_JP"
@@ -773,9 +834,9 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k35": "밤을 위해 설계",
       "k36": "녹색 또는 빨간색 화면을 선택하세요. 빨간 빛은 관측하는 동안 눈의 암순응을 유지해 줍니다.",
       "k37": "Pro 변환기",
-      "k38": "RA/Dec, 시간각/Dec, 방위각/고도 중 한 쌍을 입력하면 나머지 두 쌍을 바로 얻을 수 있습니다. 망원경 정렬과 천체 찾기에 유용합니다.",
+      "k38": "RA/Dec, 시간각/Dec, 방위각/고도 중 한 쌍을 입력하면 나머지 두 쌍을 바로 얻을 수 있습니다. 망원경 정렬과 천체 찾기에 유용합니다. 필드를 탭하거나 키보드의 Tab 키 또는 화살표 키로 필드 사이를 이동할 수 있습니다.",
       "k39": "메시에 사진에 대하여",
-      "k40": "Virtual Telescope Pro의 메시에 사진은 장시간 노출 사진이어서 접안렌즈로 눈에 보이는 것보다 더 밝고 자세합니다. 망원경으로 보면 대부분의 천체는 훨씬 희미하게 보입니다. M60 같은 은하는 부드럽고 희미한 빛 덩어리처럼 보입니다.",
+      "k40": "Virtual Telescope Pro의 메시에 사진은 장시간 노출 사진이어서 접안렌즈로 눈에 보이는 것보다 더 밝고 자세합니다. 망원경으로 보면 대부분의 천체는 훨씬 희미하게 보입니다. M60 같은 은하는 부드럽고 희미한 빛 덩어리처럼 보입니다. 망원경 화면의 별은 약 11.5등급까지 수록된 카탈로그에서 가져온 것입니다. 큰 망원경에서는 그보다 어두운 별이 메시에 사진 안에서만 보입니다.",
       "k41": "← 앱으로 돌아가기",
       "k42": "몬트리올 | 호찌민시",
       "k43": "개인정보 보호: Virtual Telescope와 Virtual Telescope Pro는 어떠한 개인정보도 수집, 저장, 전송 또는 공유하지 않습니다. 위치 정보는 이 기기에만 남아 있습니다.",
@@ -787,7 +848,12 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k49": "설정: J2000 또는 JNow 좌표, 대기 굴절, 온도, 녹색 또는 빨간색 화면.",
       "k50": "무료 및 Pro",
       "k51": "별이나 행성을 탭하면 정보가 나타납니다. 무료 앱의 카탈로그는 약 11만 개의 별, Pro는 약 250만 개이며 화성·목성·토성의 주요 위성도 더합니다.",
-      "k52": "App Store에서 다운로드"
+      "k52": "App Store에서 다운로드",
+      "k53": "지평선 아래 천체를 고도와 함께 표시",
+      "k54": "별, 태양, 달, 행성에 대기 굴절 적용",
+      "k55": "메시에 천체를 탭하여 정보 보기",
+      "k56": "M42 오리온 대성운, 중심에 트라페지움의 젊은 별들.",
+      "k57": "M31 안드로메다은하와 두 동반 은하 M32, M110."
     },
     "htmlLang": "ko-KR",
     "ogLocale": "ko_KR"

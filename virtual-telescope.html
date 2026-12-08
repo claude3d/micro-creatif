@@ -3,6 +3,9 @@
 <html lang="en">
 <!-- Micro Créatif -->
 <!-- virtual-telescope.html -->
+<!-- Version 3.9 — 2026-12-08 17:52 (Vietnam time), by Claude AI: Titan moved back right after Saturn, so the two sit side by side; the order is now Saturn, Titan, M42, M31, star information -->
+<!-- Version 3.8 — 2026-12-08 17:50 (Vietnam time), by Claude AI: two Messier pictures in the telescope view, labelled "Pro", after Saturn: M42, the Orion Nebula (VT-M42-Orion-Nebula.jpg, k56) and M31, the Andromeda Galaxy (VT-M31-Andromeda.jpg, k57); languages file loaded as ?v=2.6 -->
+<!-- Version 3.7 — 2026-12-07 12:35 (Vietnam time), by Claude AI: three new rows in the Free vs Pro table: objects below the horizon marked with their altitude (k53) and atmospheric refraction on the stars, Sun, Moon and planets (k54) in both apps, after "Green or red display"; tap a Messier object (k55), Pro, after "110 Messier objects"; the converter card (k38) and the Messier note (k40) say more; languages file loaded as ?v=2.5 -->
 <!-- Version 3.6 — 2026-12-06 11:20 (Vietnam time), by Claude AI: Virtual Telescope Pro is live on the App Store: its button in the Free vs Pro table is now a link to https://apps.apple.com/app/id6840820438 ("Download on the App Store", k52); the free app's button stays "Coming soon" until 2.0 is released; languages file loaded as ?v=2.4 -->
 <!-- Version 3.5 —2026-12-02 15:00 (Vietnam time), by Claude AI: the star-information caption (k51) says about 2.5 million stars, like the rest of the page (the full AT-HYG catalog has over 2.5 million); languages file loaded as ?v=2.3 -->
 <!-- Version 3.4 — 2026-12-02 14:55 (Vietnam time), by Claude AI: "the main moons" of Mars, Jupiter and Saturn instead of "the moons" (Pro shows some of them, not all): page description, Titan caption (k13), Free vs Pro table (k27), star-information caption (k51); languages file loaded as ?v=2.2 -->
@@ -414,6 +417,8 @@ html[dir="rtl"] .lang-select-wrap .lang-caret-icon{left:9px;}
 <div class="shot"><img alt="Virtual Telescope Pro – the Settings panel" height="1200" loading="lazy" src="images/VT-Settings.jpg" width="1600"/><p class="caption"><span class="badge pro">Pro</span><span data-i18n="k49"></span></p></div>
 <div class="shot"><img alt="Virtual Telescope Pro – Saturn in the telescope view" height="1200" loading="lazy" src="images/VT-Saturn-Moons.jpg" width="1600"/><p class="caption"><span class="badge both" data-i18n="k50"></span><span data-i18n="k12"></span></p></div>
 <div class="shot"><img alt="Virtual Telescope Pro – information on Saturn’s moon Titan" height="1200" loading="lazy" src="images/VT-Titan.jpg" width="1600"/><p class="caption"><span class="badge pro">Pro</span><span data-i18n="k13"></span></p></div>
+<div class="shot"><img alt="Virtual Telescope Pro – M42, the Orion Nebula, in the telescope view" height="1200" loading="lazy" src="images/VT-M42-Orion-Nebula.jpg" width="1600"/><p class="caption"><span class="badge pro">Pro</span><span data-i18n="k56"></span></p></div>
+<div class="shot"><img alt="Virtual Telescope Pro – M31, the Andromeda Galaxy, in the telescope view" height="1200" loading="lazy" src="images/VT-M31-Andromeda.jpg" width="1600"/><p class="caption"><span class="badge pro">Pro</span><span data-i18n="k57"></span></p></div>
 <div class="shot"><img alt="Virtual Telescope Pro – a star’s information" height="1200" loading="lazy" src="images/VT-Star-Info.jpg" width="1600"/><p class="caption"><span class="badge both" data-i18n="k50"></span><span data-i18n="k51"></span></p></div>
 </section>
 <main class="content">
@@ -430,8 +435,11 @@ html[dir="rtl"] .lang-select-wrap .lang-caret-icon{left:9px;}
 <tr><td data-i18n="k22"></td><td class="yes">✓</td><td class="yes">✓</td></tr>
 <tr><td data-i18n="k23"></td><td class="yes">✓</td><td class="yes">✓</td></tr>
 <tr><td data-i18n="k24"></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td data-i18n="k53"></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td data-i18n="k54"></td><td class="yes">✓</td><td class="yes">✓</td></tr>
 <tr><td data-i18n="k25"></td><td class="no">—</td><td class="yes">✓</td></tr>
 <tr><td data-i18n="k26"></td><td class="no">—</td><td class="yes">✓</td></tr>
+<tr><td data-i18n="k55"></td><td class="no">—</td><td class="yes">✓</td></tr>
 <tr><td data-i18n="k27"></td><td class="no">—</td><td class="yes">✓</td></tr>
 <tr><td data-i18n="k28"></td><td class="no">—</td><td class="yes">✓</td></tr>
 <tr><td data-i18n="k29"></td><td class="no">—</td><td class="yes">✓</td></tr>
@@ -469,7 +477,7 @@ html[dir="rtl"] .lang-select-wrap .lang-caret-icon{left:9px;}
 <footer>
 <p>© Micro Créatif</p>
 <p data-i18n="k42"></p>
-<p>Version 3.6</p>
+<p>Version 3.9</p>
 <p data-i18n="k43"></p>
 </footer>
 <script>
@@ -486,7 +494,7 @@ document.querySelectorAll(".submenu a").forEach(function(link){
 link.addEventListener("click",function(){menu.style.display="none";});
 });
 </script>
-<script defer="" src="virtual-telescope-languages.js?v=2.4"></script>
+<script defer="" src="virtual-telescope-languages.js?v=2.6"></script>
 <script>
 (function(){
 const box=document.getElementById("stars");
