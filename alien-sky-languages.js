@@ -1,5 +1,8 @@
 /* Micro Créatif
    Alien Sky website languages
+   Version 4.0 — 2026-12-10 07:35 (Vietnam time), by Claude AI: app 1.1.1: new k107 (feature line), in the 12 languages:
+   at launch a panel shows while the app looks for the location (up to 15 seconds); if none is found, the last known
+   location is used, or else latitude 0°, longitude 0°, and the app says so.
    Version 3.9 — 2026-12-09 13:05 (Vietnam time), by Claude AI: corrections, in the 12 languages: k33 no longer says
    the star radii come from Gaia DR3 (the app uses none until ESA decides): most are estimated from colour, spectral
    type and brightness, a few are measured, and the line under Radius in a star's information tells which (decided
@@ -189,7 +192,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k103": "Auf der 3D-Karte werden bei jedem Zoom alle Katalogsterne bis zur Grenzgröße gezeichnet. Zoomen Sie bis auf etwa 5.400 Lichtjahre heraus, wo der Katalog endet, und sehen Sie, wie sich die Sterne zur Ebene der Milchstraße hin drängen.",
       "k104": "Die Milchstraße von außen, mit Sol und dem Bereich, den der Sternkatalog abdeckt (95 % seiner Sterne). Reisen Sie von hier zu jedem Stern, zum Beispiel zu Vega.",
       "k105": "Eine Reise von außerhalb der Milchstraße zu Sol: Das Bild der Galaxie weicht den Sternen des Katalogs, und die Reise endet knapp außerhalb des Sonnensystems.",
-      "k106": "Laden im App Store"
+      "k106": "Laden im App Store",
+      "k107": "Beim Start erscheint ein Fenster, während die App Ihren Standort sucht (bis zu 15 Sekunden). Wird er nicht gefunden, verwendet die App Ihren letzten bekannten Standort oder sonst Breite 0°, Länge 0° und teilt Ihnen das mit."
     },
     "htmlLang": "de",
     "ogLocale": "de_DE"
@@ -296,7 +300,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k103": "On the 3D map, every catalogue star within the magnitude limit is drawn at every zoom. Zoom out to about 5,400 light-years, where the catalogue ends, and see the stars crowd toward the plane of the Milky Way.",
       "k104": "The Milky Way seen from outside, with Sol and the region the star catalogue covers (95% of its stars). From here, travel to any star, such as Vega.",
       "k105": "A trip from outside the Milky Way to Sol: the picture of the galaxy gives way to the catalogue’s stars, and the trip ends just outside the Solar System.",
-      "k106": "Download on the App Store"
+      "k106": "Download on the App Store",
+      "k107": "At launch, a panel shows while the app looks for your location (up to 15 seconds). If it can’t be found, the app uses your last known location, or else latitude 0°, longitude 0°, and tells you so."
     },
     "htmlLang": "en-CA",
     "ogLocale": "en_CA"
@@ -403,7 +408,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k103": "En el mapa 3D se dibujan, con cualquier zoom, todas las estrellas del catálogo hasta la magnitud límite. Aléjate hasta unos 5.400 años luz, donde termina el catálogo, y verás las estrellas concentrarse hacia el plano de la Vía Láctea.",
       "k104": "La Vía Láctea vista desde fuera, con Sol y la región que cubre el catálogo de estrellas (el 95 % de sus estrellas). Desde aquí, viaja a cualquier estrella, como Vega.",
       "k105": "Un viaje desde fuera de la Vía Láctea hasta Sol: la imagen de la galaxia da paso a las estrellas del catálogo y el viaje termina justo fuera del Sistema Solar.",
-      "k106": "Descárgalo en el App Store"
+      "k106": "Descárgalo en el App Store",
+      "k107": "Al iniciarse, aparece un panel mientras la app busca tu ubicación (hasta 15 segundos). Si no la encuentra, la app usa tu última ubicación conocida o, si no hay ninguna, la latitud 0°, longitud 0°, y te lo indica."
     },
     "htmlLang": "es",
     "ogLocale": "es_ES"
@@ -510,7 +516,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k103": "Sur la carte 3D, toutes les étoiles du catalogue jusqu’à la magnitude limite sont affichées à tous les zooms. Faites un zoom arrière jusqu’à environ 5 400 années-lumière, où s’arrête le catalogue, et voyez les étoiles se concentrer vers le plan de la Voie lactée.",
       "k104": "La Voie lactée vue de l’extérieur, avec Sol et la région couverte par le catalogue d’étoiles (95 % de ses étoiles). D’ici, voyagez vers n’importe quelle étoile, comme Vega.",
       "k105": "Un voyage de l’extérieur de la Voie lactée jusqu’à Sol : l’image de la galaxie cède la place aux étoiles du catalogue, et le voyage se termine juste à l’extérieur du Système solaire.",
-      "k106": "Télécharger dans l’App Store"
+      "k106": "Télécharger dans l’App Store",
+      "k107": "Au lancement, un panneau s’affiche pendant que l’app cherche votre position (jusqu’à 15 secondes). Si elle est introuvable, l’app utilise votre dernière position connue, ou sinon la latitude 0°, longitude 0°, et vous en avertit."
     },
     "htmlLang": "fr-CA",
     "ogLocale": "fr_CA"
@@ -617,7 +624,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k103": "Sulla mappa 3D vengono disegnate, a ogni ingrandimento, tutte le stelle del catalogo fino alla magnitudine limite. Riduci fino a circa 5.400 anni luce, dove finisce il catalogo, e vedrai le stelle addensarsi verso il piano della Via Lattea.",
       "k104": "La Via Lattea vista dall’esterno, con Sol e la regione coperta dal catalogo stellare (il 95% delle sue stelle). Da qui, viaggia verso qualsiasi stella, come Vega.",
       "k105": "Un viaggio dall’esterno della Via Lattea fino a Sol: l’immagine della galassia lascia il posto alle stelle del catalogo e il viaggio termina appena fuori dal Sistema solare.",
-      "k106": "Scarica su App Store"
+      "k106": "Scarica su App Store",
+      "k107": "All’avvio, un pannello appare mentre l’app cerca la tua posizione (fino a 15 secondi). Se non la trova, l’app usa la tua ultima posizione nota oppure latitudine 0°, longitudine 0°, e te lo segnala."
     },
     "htmlLang": "it-IT",
     "ogLocale": "it_IT"
@@ -724,7 +732,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k103": "Trên bản đồ 3D, mọi ngôi sao trong danh mục đến cấp sao giới hạn đều được vẽ ở mọi mức phóng. Thu nhỏ đến khoảng 5.400 năm ánh sáng, nơi danh mục kết thúc, để thấy các ngôi sao dồn về mặt phẳng của Dải Ngân Hà.",
       "k104": "Dải Ngân Hà nhìn từ bên ngoài, với Sol và vùng mà danh mục sao bao phủ (95% số sao của danh mục). Từ đây, hãy du hành đến bất kỳ ngôi sao nào, như Vega.",
       "k105": "Chuyến du hành từ bên ngoài Dải Ngân Hà đến Sol: hình ảnh thiên hà nhường chỗ cho các ngôi sao trong danh mục, và chuyến đi kết thúc ngay bên ngoài Hệ Mặt Trời.",
-      "k106": "Tải xuống trên App Store"
+      "k106": "Tải xuống trên App Store",
+      "k107": "Khi khởi động, một bảng hiện ra trong lúc ứng dụng tìm vị trí của bạn (tối đa 15 giây). Nếu không tìm được, ứng dụng dùng vị trí đã biết gần nhất của bạn, hoặc nếu không có thì dùng vĩ độ 0°, kinh độ 0°, và báo cho bạn biết."
     },
     "htmlLang": "vi-VN",
     "ogLocale": "vi_VN"
@@ -831,7 +840,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k103": "На 3D-карте при любом масштабе отображаются все звёзды каталога до предельной звёздной величины. Отдалитесь примерно до 5 400 световых лет, где заканчивается каталог, и увидите, как звёзды собираются к плоскости Млечного Пути.",
       "k104": "Млечный Путь извне, с Sol и областью, которую охватывает звёздный каталог (95 % его звёзд). Отсюда можно отправиться к любой звезде, например к Vega.",
       "k105": "Полёт из-за пределов Млечного Пути к Sol: изображение галактики уступает место звёздам каталога, а путешествие заканчивается сразу за пределами Солнечной системы.",
-      "k106": "Загрузите в App Store"
+      "k106": "Загрузите в App Store",
+      "k107": "При запуске появляется панель, пока приложение определяет ваше местоположение (до 15 секунд). Если его не удаётся найти, приложение использует последнее известное местоположение, а если его нет — широту 0°, долготу 0°, и сообщает вам об этом."
     },
     "htmlLang": "ru-RU",
     "ogLocale": "ru_RU"
@@ -938,7 +948,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k103": "على خريطة 3D تُرسم كل نجوم الفهرس حتى حد القدر عند أي تكبير. صغّر العرض حتى نحو 5400 سنة ضوئية، حيث ينتهي الفهرس، وشاهد النجوم تتجمع نحو مستوى درب التبانة.",
       "k104": "درب التبانة من الخارج، مع Sol والمنطقة التي يغطيها فهرس النجوم (95% من نجومه). ومن هنا سافر إلى أي نجم، مثل Vega.",
       "k105": "رحلة من خارج درب التبانة إلى Sol: تفسح صورة المجرة المجال لنجوم الفهرس، وتنتهي الرحلة خارج النظام الشمسي مباشرة.",
-      "k106": "تنزيل من App Store"
+      "k106": "تنزيل من App Store",
+      "k107": "عند التشغيل، تظهر لوحة بينما يبحث التطبيق عن موقعك (حتى 15 ثانية). إذا تعذّر العثور عليه، يستخدم التطبيق آخر موقع معروف لك، وإلا فخط العرض 0° وخط الطول 0°، ويخبرك بذلك."
     },
     "htmlLang": "ar",
     "ogLocale": "ar_AR"
@@ -1045,7 +1056,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k103": "在 3D 地图上，无论缩放到何种程度，都会绘制星表中达到极限星等的所有恒星。缩小到约 5,400 光年（星表的边界），就能看到恒星向银河系平面聚集。",
       "k104": "从外部看到的银河系，显示 Sol 和星表覆盖的区域（其中 95% 的恒星）。从这里可以前往任何恒星，例如 Vega。",
       "k105": "从银河系外前往 Sol 的旅程：银河系的图片逐渐让位于星表中的恒星，旅程在太阳系外不远处结束。",
-      "k106": "在 App Store 下载"
+      "k106": "在 App Store 下载",
+      "k107": "启动时，应用查找您的位置期间会显示一个面板（最多 15 秒）。如果找不到位置，应用会使用您上次已知的位置；若没有，则使用纬度 0°、经度 0°，并告知您。"
     },
     "htmlLang": "zh-CN",
     "ogLocale": "zh_CN"
@@ -1152,7 +1164,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k103": "在 3D 地圖上，無論縮放到何種程度，都會繪製星表中達到極限星等的所有恆星。縮小到約 5,400 光年（星表的邊界），就能看到恆星向銀河系平面聚集。",
       "k104": "從外部看到的銀河系，顯示 Sol 和星表涵蓋的區域（其中 95% 的恆星）。從這裡可以前往任何恆星，例如 Vega。",
       "k105": "從銀河系外前往 Sol 的旅程：銀河系的圖片逐漸讓位於星表中的恆星，旅程在太陽系外不遠處結束。",
-      "k106": "在 App Store 下載"
+      "k106": "在 App Store 下載",
+      "k107": "啟動時，應用程式尋找您的位置期間會顯示一個面板（最多 15 秒）。如果找不到位置，應用程式會使用您上次已知的位置；若沒有，則使用緯度 0°、經度 0°，並告知您。"
     },
     "htmlLang": "zh-TW",
     "ogLocale": "zh_TW"
@@ -1259,7 +1272,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k103": "3D マップでは、どのズームでも限界等級までのカタログのすべての恒星を描きます。カタログが終わる約 5,400 光年までズームアウトすると、恒星が天の川銀河の円盤面に集まっている様子が見えます。",
       "k104": "外から見た天の川銀河。Sol と恒星カタログが収める範囲（カタログの恒星の95%）が表示されます。ここから Vega など好きな恒星へ旅できます。",
       "k105": "天の川銀河の外から Sol への旅。銀河の画像がカタログの恒星に移り変わり、旅は太陽系のすぐ外で終わります。",
-      "k106": "App Store からダウンロード"
+      "k106": "App Store からダウンロード",
+      "k107": "起動時、アプリが現在地を探している間はパネルが表示されます（最大15秒）。見つからない場合は最後に確認された位置を使い、それもなければ緯度0°・経度0°を使って、そのことをお知らせします。"
     },
     "htmlLang": "ja-JP",
     "ogLocale": "ja_JP"
@@ -1366,7 +1380,8 @@ const ALIEN_SKY_LANGUAGES = {
       "k103": "3D 지도에서는 확대·축소 정도와 관계없이 한계 등급까지 카탈로그의 모든 별을 그립니다. 카탈로그가 끝나는 약 5,400광년까지 축소하면 별들이 우리은하 원반면 쪽으로 모여 있는 모습을 볼 수 있습니다.",
       "k104": "바깥에서 본 우리은하. Sol과 별 목록이 포함하는 영역(목록 별의 95%)이 표시됩니다. 여기에서 Vega 같은 어떤 별로든 여행할 수 있습니다.",
       "k105": "우리은하 바깥에서 Sol까지의 여행: 은하 그림이 목록의 별들로 바뀌고, 여행은 태양계 바로 바깥에서 끝납니다.",
-      "k106": "App Store에서 다운로드"
+      "k106": "App Store에서 다운로드",
+      "k107": "실행 시 앱이 위치를 찾는 동안 패널이 표시됩니다(최대 15초). 위치를 찾지 못하면 마지막으로 알려진 위치를 사용하고, 그것도 없으면 위도 0°, 경도 0°를 사용하며 그 사실을 알려 줍니다."
     },
     "htmlLang": "ko-KR",
     "ogLocale": "ko_KR"
