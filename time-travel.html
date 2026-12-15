@@ -2,6 +2,14 @@
 <html lang="en">
 <!-- Micro Créatif -->
 <!-- time-travel.html -->
+<!-- Version 4.37 — 2026-12-11 13:00 (Vietnam time), by Claude AI: the space bar always played the guide (with its narration), even when the tutorial or another video was the one on screen, so two narrations could play at once; it now plays or pauses the video most on screen, and each video's own play/pause events handle its narration -->
+<!-- Version 4.36 — 2026-12-11 12:40 (Vietnam time), by Claude AI: tutorial texts loaded as ?v=1.8 (all 12 languages) -->
+<!-- Version 4.35 — 2026-12-11 12:20 (Vietnam time), by Claude AI: the page itself removes the tutorial subtitle after 3 s (small script under the subtitle); tutorial file loaded as ?v=1.7 -->
+<!-- Version 4.34 — 2026-12-11 12:15 (Vietnam time), by Claude AI: the tutorial video's title card no longer has the English subtitle in the picture; the subtitle is now text over the video in the page language (video.tutorialSubtitle, .tutorial-subtitle, placed where it was in the picture), shown on the poster and the title card, fading out with it; the tutorial video is shown 16:9 (no catalyst-video class, so no black bars); languages ?v=3.49, tutorial ?v=1.6 -->
+<!-- Version 4.33 — 2026-12-11 11:00 (Vietnam time), by Claude AI: the tutorial caption's fixed heights are removed; its height now comes from videos/time-travel-tutorial.js?v=1.5 (tallest caption of the language at the current width) -->
+<!-- Version 4.32 — 2026-12-11 10:55 (Vietnam time), by Claude AI: tutorial texts loaded as ?v=1.4 (German added) -->
+<!-- Version 4.31 — 2026-12-11 10:40 (Vietnam time), by Claude AI: tutorial caption box 3 lines high instead of 2 (its texts are longer than the guide's); on small portrait screens 8 lines, on small landscape screens 5, in the same proportion as the guide -->
+<!-- Version 4.30 — 2026-12-11 10:45 (Vietnam time), by Claude AI: new section after the event videos, the tutorial "How to make a video of an event" (video.tutorialTitle): silent video videos/TimeTravelSky-Tutorial.mp4 (poster TimeTravelSky-Tutorial-poster.jpg) with the narration videos/audio/TimeTravelSky-Tutorial-<language>.m4a and its caption under it, like the guide (player and texts in videos/time-travel-tutorial.js?v=1.3); caption box sized like the guide's; languages file loaded as ?v=3.48 -->
 <!-- Version 4.29 — 2026-12-10 18:50 (Vietnam time), by Claude AI: title shows Version 1.5.3 (was 1.5.1); two feature lines after the magnitude line, features.locationSearch (the panel while the app looks for the location) and features.compass (the compass ring when zoomed); languages file loaded as ?v=3.47 -->
 <!-- Version 4.28 — 2026-12-06 15:04 (Vietnam time), by Claude AI: languages file loaded as ?v=3.46 (Sources: Uranus and Neptune) -->
 <!-- Version 4.27 — 2026-12-06 12:40 (Vietnam time), by Claude AI: a "Download on the App Store" button (store.download) under the subtitle, above Download Manual, links to https://apps.apple.com/app/id6801940323 (.store-link: the manual button's look as a link), as on the Alien Sky page; languages file loaded as ?v=3.45 -->
@@ -534,6 +542,9 @@ aspect-ratio:2046 / 1534;
 }
 
 
+.tutorial-stage{position:relative;container-type:inline-size;}
+.tutorial-subtitle{position:absolute;left:0;right:0;top:78.75%;transform:translateY(-50%);margin:0;padding:0 5%;text-align:center;font-size:2.58cqw;line-height:1.2;color:rgba(255,255,255,0.92);text-shadow:0.12cqw 0.12cqw 0.25cqw rgba(0,0,0,0.85);pointer-events:none;transition:opacity 1s linear;}
+.tutorial-subtitle.gone{opacity:0;}
 .video-frame figcaption{
 padding:12px 8px 5px;
 font-size:16px;
@@ -867,6 +878,26 @@ left:9px;
 <p class="video-note" data-i18n="videos.note"></p>
 </section>
 
+<section class="video-gallery">
+<h2 data-i18n="video.tutorialTitle"></h2>
+<figure class="video-frame centered-video">
+<div class="tutorial-stage">
+<video controls playsinline preload="auto" poster="videos/TimeTravelSky-Tutorial-poster.jpg" id="tutorialVideo">
+<source src="videos/TimeTravelSky-Tutorial.mp4" type="video/mp4"/>
+</video>
+<p class="tutorial-subtitle" id="tutorialSubtitle" data-i18n="video.tutorialSubtitle"></p>
+<script>
+/* The subtitle shows over the title card and is removed when the title card ends (3 s). */
+document.getElementById("tutorialVideo").addEventListener("timeupdate", function () {
+  document.getElementById("tutorialSubtitle").classList.toggle("gone", this.currentTime >= 3);
+});
+</script>
+</div>
+<audio class="guide-audio" preload="auto" aria-label="Narration" id="tutorialNarration"></audio>
+<figcaption id="tutorialCaption" aria-live="polite"></figcaption>
+</figure>
+</section>
+
 <section class="advanced">
 <h2 data-i18n="sidereal.title"></h2>
 <div class="advanced-grid">
@@ -1108,7 +1139,7 @@ left:9px;
 <footer>
 <p>© Micro Créatif</p>
 <p data-i18n="footer.locations"></p>
-<p>Version 4.29</p>
+<p>Version 4.37</p>
 <p data-i18n="footer.privacy"></p>
 </footer>
 
@@ -1125,29 +1156,32 @@ document.addEventListener("DOMContentLoaded", function(){
     applyPlaybackRate();
   });
 
-  const video = document.getElementById("guideVideo");
-  const narration = document.getElementById("guideNarration");
-  if(!video) return;
+  /* The space bar plays or pauses the video that is most on screen; each video's own
+     play and pause events start and stop its narration. */
+  function videoOnScreen(){
+    let best = null, bestArea = 0;
+    document.querySelectorAll(".video-frame video").forEach(function(video){
+      const r = video.getBoundingClientRect();
+      const w = Math.min(r.right, window.innerWidth) - Math.max(r.left, 0);
+      const h = Math.min(r.bottom, window.innerHeight) - Math.max(r.top, 0);
+      if(w > 0 && h > 0 && w * h > bestArea){ bestArea = w * h; best = video; }
+    });
+    return best;
+  }
 
   document.addEventListener("keydown", function(event){
     if(event.code !== "Space" && event.key !== " ") return;
     const target = event.target;
     if(target?.closest?.("a, button, input, textarea, select, [contenteditable='true']")) return;
+    const video = videoOnScreen();
+    if(!video) return;
     event.preventDefault();
     if(event.repeat) return;
-
     if(video.paused){
-      if(narration){
-        try { narration.currentTime = video.currentTime; } catch (error) {}
-        narration.playbackRate = 1;
-        const audioStart = narration.play();
-        if(audioStart && typeof audioStart.catch === "function") audioStart.catch(function(){});
-      }
       const videoStart = video.play();
       if(videoStart && typeof videoStart.catch === "function") videoStart.catch(function(){});
     } else {
       video.pause();
-      if(narration) narration.pause();
     }
   });
 });
@@ -1188,7 +1222,8 @@ if (guideVideo && guideNarration) {
 </script>
 
 
-<script src="time-travel-languages.js?v=3.47" defer></script>
+<script src="time-travel-languages.js?v=3.49" defer></script>
+<script src="videos/time-travel-tutorial.js?v=1.8" defer></script>
 <script>
 /* HTML-only manual exporter. The translation file is left unchanged.
    It builds the PDF from the page's current, already-translated DOM.
