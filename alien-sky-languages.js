@@ -1,5 +1,9 @@
 /* Micro Créatif
    Alien Sky website languages
+   Version 4.3 — 2026-12-16 09:55 (Vietnam time), by Claude AI: k105 (the caption under the second video, AS-GalaxyTrip.mp4) now
+   says the same as its narration (alien-sky-narration.js 1.3), with the Orion Spur and the zoom to the Earth, in the 12 languages.
+   Version 4.2 — 2026-12-16 09:50 (Vietnam time), by Claude AI: k56 (the caption under the first video, AS-AlienSky.mp4) now
+   says the same as its narration (alien-sky-narration.js 1.3): from the Sun to Capella, 43 light-years away, in the 12 languages.
    Version 4.1 — 2026-12-10 18:50 (Vietnam time), by Claude AI: app 1.1.2: k23 adds how the compass ring works when zoomed (only the
    directions that cross the view, each where it meets the edge; 10° numbers away from the zenith), in the 12 languages.
    Version 4.0 — 2026-12-10 07:35 (Vietnam time), by Claude AI: app 1.1.1: new k107 (feature line), in the 12 languages:
@@ -144,7 +148,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k53": "Die Sterne oder die Exoplaneten-Wirtssterne rund um die Route auf einer sich drehenden 3D-Karte anzeigen und einen Stern am Himmel oder auf der 3D-Karte antippen, um seine Informationen zu sehen.",
       "k54": "Die Milchstraße von außen sehen, mit der Sonne und dem Bereich, den der Sternkatalog abdeckt, und dann von außerhalb der Galaxie zu Ihrem Ziel reisen: Das Bild weicht den Sternen des Katalogs, und bei der Ankunft wird die Ansicht zum Globus Ihres Ziels (zum Sonnensystem bei Sol).",
       "k55": "Quellen",
-      "k56": "Reisen Sie von der Erde zu einem anderen Stern und sehen Sie zu, wie die Sternbilder ihre Form verändern. Dasselbe geschieht auf dem Rückweg zur Erde. Bei Reisen von einem Stern zu einem anderen sind die Sternbildlinien standardmäßig ausgeschaltet, lassen sich aber einschalten.",
+      "k56": "Alien Sky bringt Sie zu den Sternen: von der Sonne zu Capella, 43 Lichtjahre entfernt. Während der Reise dehnen sich die Sternbilder, die wir von der Erde kennen, und verändern ihre Form, weil ihre Sterne sehr unterschiedlich weit entfernt sind. Capella wird immer heller, bis wir ankommen und sie als echte Sonne am Himmel sehen.",
       "k57": "Rückkehr nach Hause: Die Erde leuchtet zwischen den Sternen, nahe Canopus, mit Jupiter und Mars darüber. Was Sie bei der Rückkehr sehen, hängt von der Richtung Ihrer Reise ab.",
       "k58": "Zoomen Sie auf die Erde, bis Sie fast landen.",
       "k59": "Kurzbefehle und Gesten",
@@ -193,7 +197,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky spricht 12 Sprachen: Englisch, Französisch, Deutsch, Spanisch, Italienisch, Vietnamesisch, Russisch, Arabisch, Chinesisch (vereinfacht und traditionell), Japanisch und Koreanisch. Die App folgt der in den Einstellungen gewählten Sprache.",
       "k103": "Auf der 3D-Karte werden bei jedem Zoom alle Katalogsterne bis zur Grenzgröße gezeichnet. Zoomen Sie bis auf etwa 5.400 Lichtjahre heraus, wo der Katalog endet, und sehen Sie, wie sich die Sterne zur Ebene der Milchstraße hin drängen.",
       "k104": "Die Milchstraße von außen, mit Sol und dem Bereich, den der Sternkatalog abdeckt (95 % seiner Sterne). Reisen Sie von hier zu jedem Stern, zum Beispiel zu Vega.",
-      "k105": "Eine Reise von außerhalb der Milchstraße zu Sol: Das Bild der Galaxie weicht den Sternen des Katalogs, und die Reise endet knapp außerhalb des Sonnensystems.",
+      "k105": "Wir starten außerhalb der Milchstraße und sehen unsere Galaxie aus der Ferne. Wir fliegen in den Orionarm, wo das Bild der Galaxie den echten Sternen des Katalogs weicht. Die Reise endet knapp außerhalb des Sonnensystems, mit der Sonne und ihren Planeten im Blick. Zoomen Sie hinein, und da ist die Erde, die sich im All dreht.",
       "k106": "Laden im App Store",
       "k107": "Beim Start erscheint ein Fenster, während die App Ihren Standort sucht (bis zu 15 Sekunden). Wird er nicht gefunden, verwendet die App Ihren letzten bekannten Standort oder sonst Breite 0°, Länge 0° und teilt Ihnen das mit."
     },
@@ -252,7 +256,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k53": "See the stars or the exoplanet hosts around the route on a turning 3D map, and tap a star, on the sky or on the 3D map, for its information.",
       "k54": "See the Milky Way from outside, with the Sun and the region the star catalogue covers, then travel from outside the galaxy to your destination: the picture gives way to the catalogue’s stars, and on arrival the view becomes your destination’s globe (the Solar System for Sol).",
       "k55": "Credits",
-      "k56": "Travel from Earth to another star and watch the constellations change shape. The same happens on the way back to Earth. When travelling from one star to another, the constellation lines are off by default, but you can turn them on.",
+      "k56": "Alien Sky takes you to the stars. Here we leave the Sun for Capella, 43 light-years away. As we travel, the constellations we know from Earth slowly stretch and change shape, because their stars are at very different distances. Capella grows brighter and brighter, until we arrive and see it as a real sun in the sky.",
       "k57": "Coming back home: the Earth shines among the stars, near Canopus, with Jupiter and Mars above. What you see when coming back depends on the direction of your trip.",
       "k58": "Zoom in on the Earth until you almost land.",
       "k59": "Shortcuts & Gestures",
@@ -301,7 +305,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky speaks 12 languages: English, French, German, Spanish, Italian, Vietnamese, Russian, Arabic, Chinese (Simplified and Traditional), Japanese and Korean. It follows the language chosen in Settings.",
       "k103": "On the 3D map, every catalogue star within the magnitude limit is drawn at every zoom. Zoom out to about 5,400 light-years, where the catalogue ends, and see the stars crowd toward the plane of the Milky Way.",
       "k104": "The Milky Way seen from outside, with Sol and the region the star catalogue covers (95% of its stars). From here, travel to any star, such as Vega.",
-      "k105": "A trip from outside the Milky Way to Sol: the picture of the galaxy gives way to the catalogue’s stars, and the trip ends just outside the Solar System.",
+      "k105": "This trip starts outside the Milky Way, looking at our galaxy from far away. We fly into the Orion Spur, where the picture of the galaxy gives way to the real stars of the catalog. The trip ends just outside the Solar System, with the Sun and its planets in view. Zoom in, and there is the Earth, turning in space.",
       "k106": "Download on the App Store",
       "k107": "At launch, a panel shows while the app looks for your location (up to 15 seconds). If it can’t be found, the app uses your last known location, or else latitude 0°, longitude 0°, and tells you so."
     },
@@ -360,7 +364,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k53": "Ver las estrellas o las estrellas con exoplanetas alrededor de la ruta en un mapa 3D giratorio, y tocar una estrella, en el cielo o en el mapa 3D, para ver su información.",
       "k54": "Ver la Vía Láctea desde fuera, con el Sol y la región que cubre el catálogo de estrellas, y luego viajar desde fuera de la galaxia hasta tu destino: la imagen da paso a las estrellas del catálogo y, al llegar, la vista se convierte en el globo de tu destino (el sistema solar para Sol).",
       "k55": "Créditos",
-      "k56": "Viaja de la Tierra a otra estrella y observa cómo las constelaciones cambian de forma. Lo mismo ocurre en el viaje de regreso a la Tierra. Al viajar de una estrella a otra, las líneas de las constelaciones están desactivadas por defecto, pero puedes activarlas.",
+      "k56": "Alien Sky te lleva a las estrellas. Aquí dejamos el Sol rumbo a Capella, a 43 años luz. Durante el viaje, las constelaciones que conocemos desde la Tierra se estiran y cambian de forma, porque sus estrellas están a distancias muy distintas. Capella brilla cada vez más, hasta que llegamos y la vemos como un verdadero sol en el cielo.",
       "k57": "De vuelta a casa: la Tierra brilla entre las estrellas, cerca de Canopus, con Júpiter y Marte más arriba. Lo que ves al volver depende de la dirección de tu viaje.",
       "k58": "Acércate a la Tierra hasta casi aterrizar.",
       "k59": "Atajos y gestos",
@@ -409,7 +413,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky habla 12 idiomas: inglés, francés, alemán, español, italiano, vietnamita, ruso, árabe, chino (simplificado y tradicional), japonés y coreano. La app sigue el idioma elegido en Ajustes.",
       "k103": "En el mapa 3D se dibujan, con cualquier zoom, todas las estrellas del catálogo hasta la magnitud límite. Aléjate hasta unos 5.400 años luz, donde termina el catálogo, y verás las estrellas concentrarse hacia el plano de la Vía Láctea.",
       "k104": "La Vía Láctea vista desde fuera, con Sol y la región que cubre el catálogo de estrellas (el 95 % de sus estrellas). Desde aquí, viaja a cualquier estrella, como Vega.",
-      "k105": "Un viaje desde fuera de la Vía Láctea hasta Sol: la imagen de la galaxia da paso a las estrellas del catálogo y el viaje termina justo fuera del Sistema Solar.",
+      "k105": "Este viaje empieza fuera de la Vía Láctea, mirando nuestra galaxia desde muy lejos. Entramos en el brazo de Orión, donde la imagen de la galaxia da paso a las estrellas reales del catálogo. El viaje termina justo fuera del Sistema Solar, con el Sol y sus planetas a la vista. Acerca la imagen, y ahí está la Tierra, girando en el espacio.",
       "k106": "Descárgalo en el App Store",
       "k107": "Al iniciarse, aparece un panel mientras la app busca tu ubicación (hasta 15 segundos). Si no la encuentra, la app usa tu última ubicación conocida o, si no hay ninguna, la latitud 0°, longitud 0°, y te lo indica."
     },
@@ -468,7 +472,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k53": "Voir les étoiles ou les étoiles hôtes d’exoplanètes autour du trajet sur une carte 3D qui tourne, et toucher une étoile, dans le ciel ou sur la carte 3D, pour afficher ses renseignements.",
       "k54": "Voir la Voie lactée de l’extérieur, avec le Soleil et la région couverte par le catalogue d’étoiles, puis voyager de l’extérieur de la galaxie jusqu’à votre destination : l’image cède la place aux étoiles du catalogue et, à l’arrivée, la vue devient le globe de votre destination (le Système solaire pour Sol).",
       "k55": "Crédits",
-      "k56": "Voyagez de la Terre vers une autre étoile et regardez les constellations changer de forme. Il en va de même au retour vers la Terre. En voyageant d’une étoile à une autre, les lignes des constellations sont désactivées par défaut, mais vous pouvez les activer.",
+      "k56": "Alien Sky vous emmène vers les étoiles : du Soleil à Capella, à 43 années-lumière. Pendant le voyage, les constellations que nous connaissons depuis la Terre s’étirent et changent de forme, car leurs étoiles sont à des distances très différentes. Capella devient de plus en plus brillante, jusqu’à notre arrivée : c’est alors un vrai soleil dans le ciel.",
       "k57": "Retour à la maison : la Terre brille parmi les étoiles, près de Canopus, avec Jupiter et Mars plus haut. Ce que vous voyez en revenant dépend de la direction de votre voyage.",
       "k58": "Zoomez sur la Terre jusqu’à presque y atterrir.",
       "k59": "Raccourcis et gestes",
@@ -517,7 +521,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky parle 12 langues : anglais, français, allemand, espagnol, italien, vietnamien, russe, arabe, chinois (simplifié et traditionnel), japonais et coréen. L’app suit la langue choisie dans Réglages.",
       "k103": "Sur la carte 3D, toutes les étoiles du catalogue jusqu’à la magnitude limite sont affichées à tous les zooms. Faites un zoom arrière jusqu’à environ 5 400 années-lumière, où s’arrête le catalogue, et voyez les étoiles se concentrer vers le plan de la Voie lactée.",
       "k104": "La Voie lactée vue de l’extérieur, avec Sol et la région couverte par le catalogue d’étoiles (95 % de ses étoiles). D’ici, voyagez vers n’importe quelle étoile, comme Vega.",
-      "k105": "Un voyage de l’extérieur de la Voie lactée jusqu’à Sol : l’image de la galaxie cède la place aux étoiles du catalogue, et le voyage se termine juste à l’extérieur du Système solaire.",
+      "k105": "Ce voyage commence hors de la Voie lactée : notre galaxie vue de très loin. Nous entrons dans le bras d’Orion, où l’image de la galaxie laisse place aux vraies étoiles du catalogue. Le voyage s’arrête juste à l’extérieur du système solaire, avec le Soleil et ses planètes en vue. Zoomez, et voici la Terre, qui tourne dans l’espace.",
       "k106": "Télécharger dans l’App Store",
       "k107": "Au lancement, un panneau s’affiche pendant que l’app cherche votre position (jusqu’à 15 secondes). Si elle est introuvable, l’app utilise votre dernière position connue, ou sinon la latitude 0°, longitude 0°, et vous en avertit."
     },
@@ -576,7 +580,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k53": "Mostra le stelle o le stelle con esopianeti attorno al percorso su una mappa 3D che ruota, e tocca una stella, nel cielo o sulla mappa 3D, per vederne le informazioni.",
       "k54": "Guarda la Via Lattea dall’esterno, con il Sole e la regione coperta dal catalogo stellare, poi viaggia dall’esterno della galassia fino alla tua destinazione: l’immagine lascia il posto alle stelle del catalogo e, all’arrivo, la vista diventa il globo della tua destinazione (il Sistema solare per Sol).",
       "k55": "Crediti",
-      "k56": "Viaggia dalla Terra verso un’altra stella e guarda le costellazioni cambiare forma. Lo stesso accade nel viaggio di ritorno verso la Terra. Viaggiando da una stella all’altra, le linee delle costellazioni sono disattivate per impostazione predefinita, ma puoi attivarle.",
+      "k56": "Alien Sky ti porta tra le stelle. Qui lasciamo il Sole per Capella, a 43 anni luce. Durante il viaggio, le costellazioni che conosciamo dalla Terra si allungano e cambiano forma, perché le loro stelle si trovano a distanze molto diverse. Capella diventa sempre più luminosa, finché arriviamo e la vediamo come un vero sole nel cielo.",
       "k57": "Ritorno a casa: la Terra brilla tra le stelle, vicino a Canopus, con Giove e Marte più in alto. Ciò che vedi al ritorno dipende dalla direzione del tuo viaggio.",
       "k58": "Ingrandisci la Terra fino a quasi atterrare.",
       "k59": "Scorciatoie e gesti",
@@ -625,7 +629,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky parla 12 lingue: inglese, francese, tedesco, spagnolo, italiano, vietnamita, russo, arabo, cinese (semplificato e tradizionale), giapponese e coreano. L’app segue la lingua scelta in Impostazioni.",
       "k103": "Sulla mappa 3D vengono disegnate, a ogni ingrandimento, tutte le stelle del catalogo fino alla magnitudine limite. Riduci fino a circa 5.400 anni luce, dove finisce il catalogo, e vedrai le stelle addensarsi verso il piano della Via Lattea.",
       "k104": "La Via Lattea vista dall’esterno, con Sol e la regione coperta dal catalogo stellare (il 95% delle sue stelle). Da qui, viaggia verso qualsiasi stella, come Vega.",
-      "k105": "Un viaggio dall’esterno della Via Lattea fino a Sol: l’immagine della galassia lascia il posto alle stelle del catalogo e il viaggio termina appena fuori dal Sistema solare.",
+      "k105": "Questo viaggio parte fuori dalla Via Lattea, guardando la nostra galassia da molto lontano. Entriamo nel braccio di Orione, dove l’immagine della galassia lascia il posto alle vere stelle del catalogo. Il viaggio finisce appena fuori dal Sistema Solare, con il Sole e i suoi pianeti in vista. Ingrandisci, ed ecco la Terra, che gira nello spazio.",
       "k106": "Scarica su App Store",
       "k107": "All’avvio, un pannello appare mentre l’app cerca la tua posizione (fino a 15 secondi). Se non la trova, l’app usa la tua ultima posizione nota oppure latitudine 0°, longitudine 0°, e te lo segnala."
     },
@@ -684,7 +688,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k53": "Xem các ngôi sao hoặc các sao chủ có ngoại hành tinh quanh lộ trình trên bản đồ 3D đang xoay, và chạm vào một ngôi sao, trên bầu trời hoặc trên bản đồ 3D, để xem thông tin.",
       "k54": "Ngắm Dải Ngân Hà từ bên ngoài, cùng Mặt Trời và vùng mà danh mục sao bao phủ, rồi du hành từ bên ngoài thiên hà đến điểm đến của bạn: hình ảnh nhường chỗ cho các ngôi sao trong danh mục, và khi đến nơi, khung nhìn trở thành quả cầu của điểm đến (Hệ Mặt Trời nếu đến Sol).",
       "k55": "Ghi công",
-      "k56": "Du hành từ Trái Đất đến một ngôi sao khác và xem các chòm sao thay đổi hình dạng. Điều tương tự cũng xảy ra trên đường trở về Trái Đất. Khi du hành từ ngôi sao này sang ngôi sao khác, các đường chòm sao mặc định bị tắt, nhưng bạn có thể bật chúng lên.",
+      "k56": "Alien Sky đưa bạn đến các vì sao. Ở đây, chúng ta rời Mặt Trời để đến Capella, cách 43 năm ánh sáng. Trong chuyến đi, các chòm sao quen thuộc khi nhìn từ Trái Đất dần kéo giãn và đổi hình dạng, vì các ngôi sao của chúng ở những khoảng cách rất khác nhau. Capella ngày càng sáng hơn, cho đến khi chúng ta đến nơi và thấy nó như một mặt trời thật trên bầu trời.",
       "k57": "Trở về nhà: Trái Đất tỏa sáng giữa các vì sao, gần Canopus, với Sao Mộc và Sao Hỏa ở phía trên. Những gì bạn thấy khi trở về tùy thuộc vào hướng của chuyến đi.",
       "k58": "Phóng to Trái Đất cho đến khi gần như hạ cánh.",
       "k59": "Phím tắt và cử chỉ",
@@ -733,7 +737,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky có 12 ngôn ngữ: tiếng Anh, Pháp, Đức, Tây Ban Nha, Ý, Việt, Nga, Ả Rập, Trung (giản thể và phồn thể), Nhật và Hàn. Ứng dụng dùng ngôn ngữ bạn chọn trong Cài đặt.",
       "k103": "Trên bản đồ 3D, mọi ngôi sao trong danh mục đến cấp sao giới hạn đều được vẽ ở mọi mức phóng. Thu nhỏ đến khoảng 5.400 năm ánh sáng, nơi danh mục kết thúc, để thấy các ngôi sao dồn về mặt phẳng của Dải Ngân Hà.",
       "k104": "Dải Ngân Hà nhìn từ bên ngoài, với Sol và vùng mà danh mục sao bao phủ (95% số sao của danh mục). Từ đây, hãy du hành đến bất kỳ ngôi sao nào, như Vega.",
-      "k105": "Chuyến du hành từ bên ngoài Dải Ngân Hà đến Sol: hình ảnh thiên hà nhường chỗ cho các ngôi sao trong danh mục, và chuyến đi kết thúc ngay bên ngoài Hệ Mặt Trời.",
+      "k105": "Chuyến đi này bắt đầu từ bên ngoài Dải Ngân Hà, nhìn thiên hà của chúng ta từ rất xa. Chúng ta bay vào nhánh Orion, nơi hình ảnh thiên hà nhường chỗ cho những ngôi sao thật trong danh mục. Chuyến đi kết thúc ngay bên ngoài Hệ Mặt Trời, với Mặt Trời và các hành tinh trong tầm mắt. Phóng to, và đây là Trái Đất, đang quay trong không gian.",
       "k106": "Tải xuống trên App Store",
       "k107": "Khi khởi động, một bảng hiện ra trong lúc ứng dụng tìm vị trí của bạn (tối đa 15 giây). Nếu không tìm được, ứng dụng dùng vị trí đã biết gần nhất của bạn, hoặc nếu không có thì dùng vĩ độ 0°, kinh độ 0°, và báo cho bạn biết."
     },
@@ -792,7 +796,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k53": "Просматривайте звёзды или звёзды с экзопланетами вокруг маршрута на вращающейся 3D-карте и нажимайте на звезду на небе или на 3D-карте, чтобы увидеть сведения о ней.",
       "k54": "Смотрите на Млечный Путь извне, с Солнцем и областью, которую охватывает звёздный каталог, а затем летите из-за пределов галактики к своей цели: изображение уступает место звёздам каталога, а по прибытии вид превращается в глобус цели (для Sol — в Солнечную систему).",
       "k55": "Источники",
-      "k56": "Отправьтесь с Земли к другой звезде и наблюдайте, как меняется форма созвездий. То же самое происходит на обратном пути к Земле. При перелёте от одной звезды к другой линии созвездий по умолчанию выключены, но их можно включить.",
+      "k56": "Alien Sky уносит вас к звёздам. Здесь мы покидаем Солнце и летим к Капелле, до неё 43 световых года. В пути знакомые с Земли созвездия растягиваются и меняют форму, потому что их звёзды находятся на очень разных расстояниях. Капелла становится всё ярче, пока мы не прибываем и не видим её настоящим солнцем на небе.",
       "k57": "Возвращение домой: Земля сияет среди звёзд рядом с Canopus, а выше видны Юпитер и Марс. То, что вы видите при возвращении, зависит от направления вашего путешествия.",
       "k58": "Приближайте Землю, пока почти не приземлитесь.",
       "k59": "Сочетания клавиш и жесты",
@@ -841,7 +845,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky говорит на 12 языках: английском, французском, немецком, испанском, итальянском, вьетнамском, русском, арабском, китайском (упрощённом и традиционном), японском и корейском. Приложение использует язык, выбранный в Настройках.",
       "k103": "На 3D-карте при любом масштабе отображаются все звёзды каталога до предельной звёздной величины. Отдалитесь примерно до 5 400 световых лет, где заканчивается каталог, и увидите, как звёзды собираются к плоскости Млечного Пути.",
       "k104": "Млечный Путь извне, с Sol и областью, которую охватывает звёздный каталог (95 % его звёзд). Отсюда можно отправиться к любой звезде, например к Vega.",
-      "k105": "Полёт из-за пределов Млечного Пути к Sol: изображение галактики уступает место звёздам каталога, а путешествие заканчивается сразу за пределами Солнечной системы.",
+      "k105": "Это путешествие начинается за пределами Млечного Пути: мы видим нашу Галактику издалека. Мы влетаем в рукав Ориона, где изображение Галактики сменяется настоящими звёздами каталога. Путешествие заканчивается сразу за пределами Солнечной системы, с Солнцем и его планетами перед глазами. Приблизьте, и вот Земля, вращающаяся в космосе.",
       "k106": "Загрузите в App Store",
       "k107": "При запуске появляется панель, пока приложение определяет ваше местоположение (до 15 секунд). Если его не удаётся найти, приложение использует последнее известное местоположение, а если его нет — широту 0°, долготу 0°, и сообщает вам об этом."
     },
@@ -900,7 +904,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k53": "عرض النجوم أو النجوم المضيفة لكواكب خارجية حول المسار على خريطة ثلاثية الأبعاد دوّارة، والضغط على نجم في السماء أو على الخريطة ثلاثية الأبعاد لعرض معلوماته.",
       "k54": "شاهد درب التبانة من الخارج، مع الشمس والمنطقة التي يغطيها فهرس النجوم، ثم سافر من خارج المجرة إلى وجهتك: تفسح الصورة المجال لنجوم الفهرس، وعند الوصول يصبح المنظر كرة وجهتك (المجموعة الشمسية في حالة Sol).",
       "k55": "المصادر",
-      "k56": "سافر من الأرض إلى نجم آخر وشاهد الكوكبات تتغير أشكالها. ويحدث الأمر نفسه في طريق العودة إلى الأرض. عند السفر من نجم إلى نجم آخر، تكون خطوط الكوكبات مطفأة افتراضيًا، لكن يمكنك تشغيلها.",
+      "k56": "يأخذك Alien Sky إلى النجوم: من الشمس إلى العيّوق، على بعد 43 سنة ضوئية. خلال الرحلة، تتمدّد الكوكبات التي نعرفها من الأرض وتتغيّر أشكالها، لأن نجومها تقع على مسافات مختلفة جدًا. يزداد العيّوق سطوعًا شيئًا فشيئًا، حتى نصل ونراه شمسًا حقيقية في السماء.",
       "k57": "العودة إلى الوطن: تتألق الأرض بين النجوم قرب Canopus، ويظهر المشتري والمريخ فوقها. ما تراه عند العودة يعتمد على اتجاه رحلتك.",
       "k58": "قرّب الأرض حتى تكاد تهبط عليها.",
       "k59": "الاختصارات والإيماءات",
@@ -949,7 +953,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "يتحدث Alien Sky اثنتي عشرة لغة: الإنجليزية والفرنسية والألمانية والإسبانية والإيطالية والفيتنامية والروسية والعربية والصينية (المبسطة والتقليدية) واليابانية والكورية. ويتبع التطبيق اللغة المختارة في الإعدادات.",
       "k103": "على خريطة 3D تُرسم كل نجوم الفهرس حتى حد القدر عند أي تكبير. صغّر العرض حتى نحو 5400 سنة ضوئية، حيث ينتهي الفهرس، وشاهد النجوم تتجمع نحو مستوى درب التبانة.",
       "k104": "درب التبانة من الخارج، مع Sol والمنطقة التي يغطيها فهرس النجوم (95% من نجومه). ومن هنا سافر إلى أي نجم، مثل Vega.",
-      "k105": "رحلة من خارج درب التبانة إلى Sol: تفسح صورة المجرة المجال لنجوم الفهرس، وتنتهي الرحلة خارج النظام الشمسي مباشرة.",
+      "k105": "تبدأ هذه الرحلة خارج درب التبانة، حيث نرى مجرتنا من بعيد. نطير إلى ذراع الجبّار، حيث تحلّ النجوم الحقيقية من الفهرس محلّ صورة المجرة. تنتهي الرحلة خارج المجموعة الشمسية مباشرة، والشمس وكواكبها أمام أعيننا. كبّر الصورة، فتظهر الأرض وهي تدور في الفضاء.",
       "k106": "تنزيل من App Store",
       "k107": "عند التشغيل، تظهر لوحة بينما يبحث التطبيق عن موقعك (حتى 15 ثانية). إذا تعذّر العثور عليه، يستخدم التطبيق آخر موقع معروف لك، وإلا فخط العرض 0° وخط الطول 0°، ويخبرك بذلك."
     },
@@ -1008,7 +1012,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k53": "在旋转的 3D 地图上查看航线周围的恒星或系外行星宿主恒星，并在天空中或 3D 地图上点按恒星查看其信息。",
       "k54": "从外部观看银河系，显示太阳和星表覆盖的区域，然后从银河系外旅行到你的目的地：图片逐渐让位于星表中的恒星，抵达时视图变成目的地的球体（前往 Sol 时为太阳系）。",
       "k55": "数据来源",
-      "k56": "从地球前往另一颗恒星，观看星座的形状逐渐改变。返回地球的途中也是如此。从一颗恒星前往另一颗恒星时，星座线默认关闭，但你可以将其打开。",
+      "k56": "Alien Sky 带你飞向群星。这里我们离开太阳，前往 43 光年外的五车二。旅途中，我们在地球上熟悉的星座会慢慢拉伸、改变形状，因为组成它们的恒星距离相差很大。五车二越来越亮，直到我们抵达，看到它成为天空中一颗真正的太阳。",
       "k57": "返回家园：地球在群星之间闪耀，靠近 Canopus，上方是木星和火星。返回时看到什么，取决于你旅行的方向。",
       "k58": "放大地球，直到几乎着陆。",
       "k59": "快捷键与手势",
@@ -1057,7 +1061,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky 支持 12 种语言：英语、法语、德语、西班牙语、意大利语、越南语、俄语、阿拉伯语、中文（简体和繁体）、日语和韩语。应用会使用你在“设置”中选择的语言。",
       "k103": "在 3D 地图上，无论缩放到何种程度，都会绘制星表中达到极限星等的所有恒星。缩小到约 5,400 光年（星表的边界），就能看到恒星向银河系平面聚集。",
       "k104": "从外部看到的银河系，显示 Sol 和星表覆盖的区域（其中 95% 的恒星）。从这里可以前往任何恒星，例如 Vega。",
-      "k105": "从银河系外前往 Sol 的旅程：银河系的图片逐渐让位于星表中的恒星，旅程在太阳系外不远处结束。",
+      "k105": "这次旅程从银河系外开始，从远处眺望我们的星系。我们飞进猎户臂，星系的图像渐渐变成星表中真实的恒星。旅程在太阳系外不远处结束，太阳和行星都在眼前。放大，就能看到在太空中旋转的地球。",
       "k106": "在 App Store 下载",
       "k107": "启动时，应用查找您的位置期间会显示一个面板（最多 15 秒）。如果找不到位置，应用会使用您上次已知的位置；若没有，则使用纬度 0°、经度 0°，并告知您。"
     },
@@ -1116,7 +1120,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k53": "在旋轉的 3D 地圖上查看航線周圍的恆星或系外行星宿主恆星，並在天空中或 3D 地圖上點按恆星查看其資訊。",
       "k54": "從外部觀看銀河系，顯示太陽和星表涵蓋的區域，然後從銀河系外旅行到你的目的地：圖片逐漸讓位於星表中的恆星，抵達時視圖變成目的地的球體（前往 Sol 時為太陽系）。",
       "k55": "資料來源",
-      "k56": "從地球前往另一顆恆星，觀看星座的形狀逐漸改變。返回地球的途中也是如此。從一顆恆星前往另一顆恆星時，星座線預設為關閉，但你可以將其開啟。",
+      "k56": "Alien Sky 帶你飛向群星：從太陽前往 43 光年外的五車二。旅途中，我們在地球上熟悉的星座會慢慢拉長、改變形狀，因為組成它們的恆星距離相差很大。五車二越來越亮，直到我們抵達，看到它成為天空中一顆真正的太陽。",
       "k57": "返回家園：地球在群星之間閃耀，靠近 Canopus，上方是木星和火星。返回時看到什麼，取決於你旅行的方向。",
       "k58": "放大地球，直到幾乎著陸。",
       "k59": "快速鍵與手勢",
@@ -1165,7 +1169,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky 支援 12 種語言：英文、法文、德文、西班牙文、義大利文、越南文、俄文、阿拉伯文、中文（簡體與繁體）、日文和韓文。App 會使用你在「設定」中選擇的語言。",
       "k103": "在 3D 地圖上，無論縮放到何種程度，都會繪製星表中達到極限星等的所有恆星。縮小到約 5,400 光年（星表的邊界），就能看到恆星向銀河系平面聚集。",
       "k104": "從外部看到的銀河系，顯示 Sol 和星表涵蓋的區域（其中 95% 的恆星）。從這裡可以前往任何恆星，例如 Vega。",
-      "k105": "從銀河系外前往 Sol 的旅程：銀河系的圖片逐漸讓位於星表中的恆星，旅程在太陽系外不遠處結束。",
+      "k105": "這次旅程從銀河系外開始，從遠處眺望我們的星系。我們飛進獵戶臂，星系的圖像漸漸變成星表中真實的恆星。旅程在太陽系外不遠處結束，太陽和行星都在眼前。放大，就能看到在太空中旋轉的地球。",
       "k106": "在 App Store 下載",
       "k107": "啟動時，應用程式尋找您的位置期間會顯示一個面板（最多 15 秒）。如果找不到位置，應用程式會使用您上次已知的位置；若沒有，則使用緯度 0°、經度 0°，並告知您。"
     },
@@ -1224,7 +1228,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k53": "航路の周りの恒星や系外惑星の主星を回転する 3D マップで見て、空でも 3D マップでも恒星をタップして情報を表示する。",
       "k54": "銀河系を外側から眺め、太陽と恒星カタログが収める範囲を表示し、銀河の外から目的地へ旅すると、画像がカタログの恒星に移り変わり、到着すると目的地の球（Sol なら太陽系）に変わる。",
       "k55": "クレジット",
-      "k56": "地球から別の恒星へ旅し、星座の形が変わっていく様子を見られます。地球へ戻る途中も同じです。恒星から恒星への旅では、星座線は初期設定でオフになっていますが、オンにできます。",
+      "k56": "Alien Sky で星々へ。太陽を離れ、43光年先のカペラへ向かいます。旅の途中、地球から見慣れた星座は少しずつ伸びて形を変えます。星座の星々は、それぞれまったく違う距離にあるからです。カペラはどんどん明るくなり、到着すると空に輝く本物の太陽のように見えます。",
       "k57": "地球への帰還：地球は Canopus の近くで星々の中に輝き、その上に木星と火星が見えます。帰還時に何が見えるかは、旅の方向によって変わります。",
       "k58": "地球をズームして、着陸寸前まで近づけます。",
       "k59": "ショートカットとジェスチャー",
@@ -1273,7 +1277,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky は 12 言語に対応しています：英語、フランス語、ドイツ語、スペイン語、イタリア語、ベトナム語、ロシア語、アラビア語、中国語（簡体字・繁体字）、日本語、韓国語。アプリは「設定」で選んだ言語で表示されます。",
       "k103": "3D マップでは、どのズームでも限界等級までのカタログのすべての恒星を描きます。カタログが終わる約 5,400 光年までズームアウトすると、恒星が天の川銀河の円盤面に集まっている様子が見えます。",
       "k104": "外から見た天の川銀河。Sol と恒星カタログが収める範囲（カタログの恒星の95%）が表示されます。ここから Vega など好きな恒星へ旅できます。",
-      "k105": "天の川銀河の外から Sol への旅。銀河の画像がカタログの恒星に移り変わり、旅は太陽系のすぐ外で終わります。",
+      "k105": "旅は天の川銀河の外から。遠くから私たちの銀河を眺めます。オリオン腕に入ると、銀河の絵はカタログの本物の星々に変わります。旅は太陽系のすぐ外で終わり、太陽と惑星たちが見えます。ズームすると、宇宙で回る地球が現れます。",
       "k106": "App Store からダウンロード",
       "k107": "起動時、アプリが現在地を探している間はパネルが表示されます（最大15秒）。見つからない場合は最後に確認された位置を使い、それもなければ緯度0°・経度0°を使って、そのことをお知らせします。"
     },
@@ -1332,7 +1336,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k53": "회전하는 3D 지도에서 경로 주변의 별이나 외계행성 모항성을 보고, 하늘이나 3D 지도에서 별을 탭하여 정보를 표시.",
       "k54": "우리은하를 바깥에서 보고, 태양과 별 목록이 포함하는 영역을 표시하며, 은하 바깥에서 목적지까지 여행하면 그림이 목록의 별들로 바뀌고, 도착하면 목적지의 구(Sol이면 태양계)로 바뀜.",
       "k55": "출처",
-      "k56": "지구에서 다른 별로 여행하며 별자리의 모양이 바뀌는 모습을 지켜보세요. 지구로 돌아오는 길에도 마찬가지입니다. 별에서 별로 여행할 때는 별자리 선이 기본적으로 꺼져 있지만 켤 수 있습니다.",
+      "k56": "Alien Sky와 함께 별들로 떠나요. 태양에서 43광년 떨어진 카펠라로 갑니다. 여행하는 동안 지구에서 익숙한 별자리들이 조금씩 늘어나며 모양이 바뀝니다. 별자리의 별들이 서로 아주 다른 거리에 있기 때문입니다. 카펠라가 점점 밝아지다가, 도착하면 하늘에 뜬 진짜 태양처럼 보입니다.",
       "k57": "집으로 돌아오기: 지구가 Canopus 근처에서 별들 사이에 빛나고, 그 위로 목성과 화성이 보입니다. 돌아올 때 무엇이 보이는지는 여행 방향에 따라 달라집니다.",
       "k58": "지구를 확대해 거의 착륙할 때까지 다가가세요.",
       "k59": "단축키 및 제스처",
@@ -1381,7 +1385,7 @@ const ALIEN_SKY_LANGUAGES = {
       "k102": "Alien Sky는 12개 언어를 지원합니다: 영어, 프랑스어, 독일어, 스페인어, 이탈리아어, 베트남어, 러시아어, 아랍어, 중국어(간체·번체), 일본어, 한국어. 앱은 설정에서 선택한 언어로 표시됩니다.",
       "k103": "3D 지도에서는 확대·축소 정도와 관계없이 한계 등급까지 카탈로그의 모든 별을 그립니다. 카탈로그가 끝나는 약 5,400광년까지 축소하면 별들이 우리은하 원반면 쪽으로 모여 있는 모습을 볼 수 있습니다.",
       "k104": "바깥에서 본 우리은하. Sol과 별 목록이 포함하는 영역(목록 별의 95%)이 표시됩니다. 여기에서 Vega 같은 어떤 별로든 여행할 수 있습니다.",
-      "k105": "우리은하 바깥에서 Sol까지의 여행: 은하 그림이 목록의 별들로 바뀌고, 여행은 태양계 바로 바깥에서 끝납니다.",
+      "k105": "이 여행은 우리은하 밖에서 시작해, 멀리서 우리 은하를 바라봅니다. 오리온 팔로 들어가면, 은하 그림이 목록에 있는 실제 별들로 바뀝니다. 여행은 태양계 바로 바깥에서 끝나고, 태양과 행성들이 눈앞에 보입니다. 확대하면, 우주에서 자전하는 지구가 나타납니다.",
       "k106": "App Store에서 다운로드",
       "k107": "실행 시 앱이 위치를 찾는 동안 패널이 표시됩니다(최대 15초). 위치를 찾지 못하면 마지막으로 알려진 위치를 사용하고, 그것도 없으면 위도 0°, 경도 0°를 사용하며 그 사실을 알려 줍니다."
     },
