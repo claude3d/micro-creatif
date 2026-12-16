@@ -1,5 +1,11 @@
 /* Micro Créatif
    Alien Sky website languages
+   Version 4.6 — 2026-12-16 16:25 (Vietnam time), by Claude AI: k109 no longer says "however faint" about the nearest
+   stars, in the 12 languages.
+   Version 4.5 — 2026-12-16 16:20 (Vietnam time), by Claude AI: new k110 (Coming soon: the catalogue of stars with
+   exoplanets updated with new discoveries from the NASA Exoplanet Archive), in the 12 languages.
+   Version 4.4 — 2026-12-16 16:15 (Vietnam time), by Claude AI: new k108 (Coming soon heading) and k109 (the coming star
+   catalogue: stars chosen by absolute magnitude, the nearest stars kept), in the 12 languages.
    Version 4.3 — 2026-12-16 09:55 (Vietnam time), by Claude AI: k105 (the caption under the second video, AS-GalaxyTrip.mp4) now
    says the same as its narration (alien-sky-narration.js 1.3), with the Orion Spur and the zoom to the Earth, in the 12 languages.
    Version 4.2 — 2026-12-16 09:50 (Vietnam time), by Claude AI: k56 (the caption under the first video, AS-AlienSky.mp4) now
@@ -199,7 +205,10 @@ const ALIEN_SKY_LANGUAGES = {
       "k104": "Die Milchstraße von außen, mit Sol und dem Bereich, den der Sternkatalog abdeckt (95 % seiner Sterne). Reisen Sie von hier zu jedem Stern, zum Beispiel zu Vega.",
       "k105": "Wir starten außerhalb der Milchstraße und sehen unsere Galaxie aus der Ferne. Wir fliegen in den Orionarm, wo das Bild der Galaxie den echten Sternen des Katalogs weicht. Die Reise endet knapp außerhalb des Sonnensystems, mit der Sonne und ihren Planeten im Blick. Zoomen Sie hinein, und da ist die Erde, die sich im All dreht.",
       "k106": "Laden im App Store",
-      "k107": "Beim Start erscheint ein Fenster, während die App Ihren Standort sucht (bis zu 15 Sekunden). Wird er nicht gefunden, verwendet die App Ihren letzten bekannten Standort oder sonst Breite 0°, Länge 0° und teilt Ihnen das mit."
+      "k107": "Beim Start erscheint ein Fenster, während die App Ihren Standort sucht (bis zu 15 Sekunden). Wird er nicht gefunden, verwendet die App Ihren letzten bekannten Standort oder sonst Breite 0°, Länge 0° und teilt Ihnen das mit.",
+      "k108": "Demnächst",
+      "k109": "Ein besserer Sternkatalog für interstellare Reisen: Die Sterne werden nach ihrer wahren Leuchtkraft (absolute Helligkeit) ausgewählt statt danach, wie hell sie von der Erde aus erscheinen. So kommen mehr leuchtkräftige, von der Sonne weit entfernte Sterne auf Ihre Reisen, und die nächsten Sterne bleiben erhalten.",
+      "k110": "Der Katalog der Sterne mit Exoplaneten wird mit den neuen Entdeckungen aus dem NASA Exoplanet Archive aktualisiert."
     },
     "htmlLang": "de",
     "ogLocale": "de_DE"
@@ -307,7 +316,10 @@ const ALIEN_SKY_LANGUAGES = {
       "k104": "The Milky Way seen from outside, with Sol and the region the star catalogue covers (95% of its stars). From here, travel to any star, such as Vega.",
       "k105": "This trip starts outside the Milky Way, looking at our galaxy from far away. We fly into the Orion Spur, where the picture of the galaxy gives way to the real stars of the catalog. The trip ends just outside the Solar System, with the Sun and its planets in view. Zoom in, and there is the Earth, turning in space.",
       "k106": "Download on the App Store",
-      "k107": "At launch, a panel shows while the app looks for your location (up to 15 seconds). If it can’t be found, the app uses your last known location, or else latitude 0°, longitude 0°, and tells you so."
+      "k107": "At launch, a panel shows while the app looks for your location (up to 15 seconds). If it can’t be found, the app uses your last known location, or else latitude 0°, longitude 0°, and tells you so.",
+      "k108": "Coming soon",
+      "k109": "A better star catalogue for interstellar travel: stars will be chosen by their true brightness (absolute magnitude) instead of how bright they look from Earth. More of the luminous stars far from the Sun will join your trips, and the nearest stars will stay.",
+      "k110": "The catalogue of stars with exoplanets will be updated with the new discoveries from the NASA Exoplanet Archive."
     },
     "htmlLang": "en-CA",
     "ogLocale": "en_CA"
@@ -415,7 +427,10 @@ const ALIEN_SKY_LANGUAGES = {
       "k104": "La Vía Láctea vista desde fuera, con Sol y la región que cubre el catálogo de estrellas (el 95 % de sus estrellas). Desde aquí, viaja a cualquier estrella, como Vega.",
       "k105": "Este viaje empieza fuera de la Vía Láctea, mirando nuestra galaxia desde muy lejos. Entramos en el brazo de Orión, donde la imagen de la galaxia da paso a las estrellas reales del catálogo. El viaje termina justo fuera del Sistema Solar, con el Sol y sus planetas a la vista. Acerca la imagen, y ahí está la Tierra, girando en el espacio.",
       "k106": "Descárgalo en el App Store",
-      "k107": "Al iniciarse, aparece un panel mientras la app busca tu ubicación (hasta 15 segundos). Si no la encuentra, la app usa tu última ubicación conocida o, si no hay ninguna, la latitud 0°, longitud 0°, y te lo indica."
+      "k107": "Al iniciarse, aparece un panel mientras la app busca tu ubicación (hasta 15 segundos). Si no la encuentra, la app usa tu última ubicación conocida o, si no hay ninguna, la latitud 0°, longitud 0°, y te lo indica.",
+      "k108": "Próximamente",
+      "k109": "Un mejor catálogo de estrellas para el viaje interestelar: las estrellas se elegirán por su brillo real (magnitud absoluta) y no por lo brillantes que se ven desde la Tierra. Así, más estrellas luminosas lejanas del Sol se sumarán a tus viajes, y se conservarán las estrellas más cercanas.",
+      "k110": "El catálogo de estrellas con exoplanetas se actualizará con los nuevos descubrimientos del NASA Exoplanet Archive."
     },
     "htmlLang": "es",
     "ogLocale": "es_ES"
@@ -523,7 +538,10 @@ const ALIEN_SKY_LANGUAGES = {
       "k104": "La Voie lactée vue de l’extérieur, avec Sol et la région couverte par le catalogue d’étoiles (95 % de ses étoiles). D’ici, voyagez vers n’importe quelle étoile, comme Vega.",
       "k105": "Ce voyage commence hors de la Voie lactée : notre galaxie vue de très loin. Nous entrons dans le bras d’Orion, où l’image de la galaxie laisse place aux vraies étoiles du catalogue. Le voyage s’arrête juste à l’extérieur du système solaire, avec le Soleil et ses planètes en vue. Zoomez, et voici la Terre, qui tourne dans l’espace.",
       "k106": "Télécharger dans l’App Store",
-      "k107": "Au lancement, un panneau s’affiche pendant que l’app cherche votre position (jusqu’à 15 secondes). Si elle est introuvable, l’app utilise votre dernière position connue, ou sinon la latitude 0°, longitude 0°, et vous en avertit."
+      "k107": "Au lancement, un panneau s’affiche pendant que l’app cherche votre position (jusqu’à 15 secondes). Si elle est introuvable, l’app utilise votre dernière position connue, ou sinon la latitude 0°, longitude 0°, et vous en avertit.",
+      "k108": "À venir",
+      "k109": "Un meilleur catalogue d’étoiles pour le voyage interstellaire : les étoiles seront choisies selon leur vraie luminosité (magnitude absolue) plutôt que selon leur éclat vu de la Terre. Davantage d’étoiles lumineuses éloignées du Soleil se joindront ainsi à vos voyages, et les étoiles les plus proches resteront.",
+      "k110": "Le catalogue des étoiles avec exoplanètes sera mis à jour avec les nouvelles découvertes du NASA Exoplanet Archive."
     },
     "htmlLang": "fr-CA",
     "ogLocale": "fr_CA"
@@ -631,7 +649,10 @@ const ALIEN_SKY_LANGUAGES = {
       "k104": "La Via Lattea vista dall’esterno, con Sol e la regione coperta dal catalogo stellare (il 95% delle sue stelle). Da qui, viaggia verso qualsiasi stella, come Vega.",
       "k105": "Questo viaggio parte fuori dalla Via Lattea, guardando la nostra galassia da molto lontano. Entriamo nel braccio di Orione, dove l’immagine della galassia lascia il posto alle vere stelle del catalogo. Il viaggio finisce appena fuori dal Sistema Solare, con il Sole e i suoi pianeti in vista. Ingrandisci, ed ecco la Terra, che gira nello spazio.",
       "k106": "Scarica su App Store",
-      "k107": "All’avvio, un pannello appare mentre l’app cerca la tua posizione (fino a 15 secondi). Se non la trova, l’app usa la tua ultima posizione nota oppure latitudine 0°, longitudine 0°, e te lo segnala."
+      "k107": "All’avvio, un pannello appare mentre l’app cerca la tua posizione (fino a 15 secondi). Se non la trova, l’app usa la tua ultima posizione nota oppure latitudine 0°, longitudine 0°, e te lo segnala.",
+      "k108": "Prossimamente",
+      "k109": "Un catalogo stellare migliore per il viaggio interstellare: le stelle saranno scelte in base alla loro luminosità reale (magnitudine assoluta) invece che a quanto appaiono luminose dalla Terra. Così più stelle luminose lontane dal Sole entreranno nei tuoi viaggi, e le stelle più vicine resteranno.",
+      "k110": "Il catalogo delle stelle con esopianeti sarà aggiornato con le nuove scoperte del NASA Exoplanet Archive."
     },
     "htmlLang": "it-IT",
     "ogLocale": "it_IT"
@@ -739,7 +760,10 @@ const ALIEN_SKY_LANGUAGES = {
       "k104": "Dải Ngân Hà nhìn từ bên ngoài, với Sol và vùng mà danh mục sao bao phủ (95% số sao của danh mục). Từ đây, hãy du hành đến bất kỳ ngôi sao nào, như Vega.",
       "k105": "Chuyến đi này bắt đầu từ bên ngoài Dải Ngân Hà, nhìn thiên hà của chúng ta từ rất xa. Chúng ta bay vào nhánh Orion, nơi hình ảnh thiên hà nhường chỗ cho những ngôi sao thật trong danh mục. Chuyến đi kết thúc ngay bên ngoài Hệ Mặt Trời, với Mặt Trời và các hành tinh trong tầm mắt. Phóng to, và đây là Trái Đất, đang quay trong không gian.",
       "k106": "Tải xuống trên App Store",
-      "k107": "Khi khởi động, một bảng hiện ra trong lúc ứng dụng tìm vị trí của bạn (tối đa 15 giây). Nếu không tìm được, ứng dụng dùng vị trí đã biết gần nhất của bạn, hoặc nếu không có thì dùng vĩ độ 0°, kinh độ 0°, và báo cho bạn biết."
+      "k107": "Khi khởi động, một bảng hiện ra trong lúc ứng dụng tìm vị trí của bạn (tối đa 15 giây). Nếu không tìm được, ứng dụng dùng vị trí đã biết gần nhất của bạn, hoặc nếu không có thì dùng vĩ độ 0°, kinh độ 0°, và báo cho bạn biết.",
+      "k108": "Sắp ra mắt",
+      "k109": "Danh mục sao tốt hơn cho chuyến du hành liên sao: các ngôi sao sẽ được chọn theo độ sáng thật (cấp sao tuyệt đối) thay vì độ sáng khi nhìn từ Trái Đất. Nhờ vậy, nhiều ngôi sao sáng ở xa Mặt Trời hơn sẽ xuất hiện trong các chuyến đi của bạn, và những ngôi sao gần nhất vẫn được giữ lại.",
+      "k110": "Danh mục các ngôi sao có ngoại hành tinh sẽ được cập nhật theo những phát hiện mới từ NASA Exoplanet Archive."
     },
     "htmlLang": "vi-VN",
     "ogLocale": "vi_VN"
@@ -847,7 +871,10 @@ const ALIEN_SKY_LANGUAGES = {
       "k104": "Млечный Путь извне, с Sol и областью, которую охватывает звёздный каталог (95 % его звёзд). Отсюда можно отправиться к любой звезде, например к Vega.",
       "k105": "Это путешествие начинается за пределами Млечного Пути: мы видим нашу Галактику издалека. Мы влетаем в рукав Ориона, где изображение Галактики сменяется настоящими звёздами каталога. Путешествие заканчивается сразу за пределами Солнечной системы, с Солнцем и его планетами перед глазами. Приблизьте, и вот Земля, вращающаяся в космосе.",
       "k106": "Загрузите в App Store",
-      "k107": "При запуске появляется панель, пока приложение определяет ваше местоположение (до 15 секунд). Если его не удаётся найти, приложение использует последнее известное местоположение, а если его нет — широту 0°, долготу 0°, и сообщает вам об этом."
+      "k107": "При запуске появляется панель, пока приложение определяет ваше местоположение (до 15 секунд). Если его не удаётся найти, приложение использует последнее известное местоположение, а если его нет — широту 0°, долготу 0°, и сообщает вам об этом.",
+      "k108": "Скоро",
+      "k109": "Улучшенный звёздный каталог для межзвёздных путешествий: звёзды будут отбираться по их истинной светимости (абсолютной звёздной величине), а не по тому, насколько яркими они кажутся с Земли. Так в ваших путешествиях появится больше ярких звёзд, далёких от Солнца, а ближайшие звёзды останутся.",
+      "k110": "Каталог звёзд с экзопланетами будет обновляться новыми открытиями из NASA Exoplanet Archive."
     },
     "htmlLang": "ru-RU",
     "ogLocale": "ru_RU"
@@ -955,7 +982,10 @@ const ALIEN_SKY_LANGUAGES = {
       "k104": "درب التبانة من الخارج، مع Sol والمنطقة التي يغطيها فهرس النجوم (95% من نجومه). ومن هنا سافر إلى أي نجم، مثل Vega.",
       "k105": "تبدأ هذه الرحلة خارج درب التبانة، حيث نرى مجرتنا من بعيد. نطير إلى ذراع الجبّار، حيث تحلّ النجوم الحقيقية من الفهرس محلّ صورة المجرة. تنتهي الرحلة خارج المجموعة الشمسية مباشرة، والشمس وكواكبها أمام أعيننا. كبّر الصورة، فتظهر الأرض وهي تدور في الفضاء.",
       "k106": "تنزيل من App Store",
-      "k107": "عند التشغيل، تظهر لوحة بينما يبحث التطبيق عن موقعك (حتى 15 ثانية). إذا تعذّر العثور عليه، يستخدم التطبيق آخر موقع معروف لك، وإلا فخط العرض 0° وخط الطول 0°، ويخبرك بذلك."
+      "k107": "عند التشغيل، تظهر لوحة بينما يبحث التطبيق عن موقعك (حتى 15 ثانية). إذا تعذّر العثور عليه، يستخدم التطبيق آخر موقع معروف لك، وإلا فخط العرض 0° وخط الطول 0°، ويخبرك بذلك.",
+      "k108": "قريبًا",
+      "k109": "فهرس نجوم أفضل للسفر بين النجوم: ستُختار النجوم حسب سطوعها الحقيقي (القدر المطلق) بدلًا من مدى سطوعها كما تُرى من الأرض. وهكذا ستنضم إلى رحلاتك نجوم ساطعة أكثر بعيدة عن الشمس، مع الإبقاء على أقرب النجوم.",
+      "k110": "سيُحدَّث فهرس النجوم ذات الكواكب الخارجية بالاكتشافات الجديدة من NASA Exoplanet Archive."
     },
     "htmlLang": "ar",
     "ogLocale": "ar_AR"
@@ -1063,7 +1093,10 @@ const ALIEN_SKY_LANGUAGES = {
       "k104": "从外部看到的银河系，显示 Sol 和星表覆盖的区域（其中 95% 的恒星）。从这里可以前往任何恒星，例如 Vega。",
       "k105": "这次旅程从银河系外开始，从远处眺望我们的星系。我们飞进猎户臂，星系的图像渐渐变成星表中真实的恒星。旅程在太阳系外不远处结束，太阳和行星都在眼前。放大，就能看到在太空中旋转的地球。",
       "k106": "在 App Store 下载",
-      "k107": "启动时，应用查找您的位置期间会显示一个面板（最多 15 秒）。如果找不到位置，应用会使用您上次已知的位置；若没有，则使用纬度 0°、经度 0°，并告知您。"
+      "k107": "启动时，应用查找您的位置期间会显示一个面板（最多 15 秒）。如果找不到位置，应用会使用您上次已知的位置；若没有，则使用纬度 0°、经度 0°，并告知您。",
+      "k108": "即将推出",
+      "k109": "为星际旅行准备的更好星表：恒星将按其真实亮度（绝对星等）挑选，而不是按从地球上看起来的亮度。这样，更多远离太阳的明亮恒星将出现在你的旅程中，而最近的恒星都会保留。",
+      "k110": "系外行星恒星目录将根据 NASA Exoplanet Archive 的新发现进行更新。"
     },
     "htmlLang": "zh-CN",
     "ogLocale": "zh_CN"
@@ -1171,7 +1204,10 @@ const ALIEN_SKY_LANGUAGES = {
       "k104": "從外部看到的銀河系，顯示 Sol 和星表涵蓋的區域（其中 95% 的恆星）。從這裡可以前往任何恆星，例如 Vega。",
       "k105": "這次旅程從銀河系外開始，從遠處眺望我們的星系。我們飛進獵戶臂，星系的圖像漸漸變成星表中真實的恆星。旅程在太陽系外不遠處結束，太陽和行星都在眼前。放大，就能看到在太空中旋轉的地球。",
       "k106": "在 App Store 下載",
-      "k107": "啟動時，應用程式尋找您的位置期間會顯示一個面板（最多 15 秒）。如果找不到位置，應用程式會使用您上次已知的位置；若沒有，則使用緯度 0°、經度 0°，並告知您。"
+      "k107": "啟動時，應用程式尋找您的位置期間會顯示一個面板（最多 15 秒）。如果找不到位置，應用程式會使用您上次已知的位置；若沒有，則使用緯度 0°、經度 0°，並告知您。",
+      "k108": "即將推出",
+      "k109": "為星際旅行準備的更好星表：恆星將按其真實亮度（絕對星等）挑選，而不是按從地球上看起來的亮度。這樣，更多遠離太陽的明亮恆星將出現在你的旅程中，而最近的恆星都會保留。",
+      "k110": "系外行星恆星目錄將根據 NASA Exoplanet Archive 的新發現進行更新。"
     },
     "htmlLang": "zh-TW",
     "ogLocale": "zh_TW"
@@ -1279,7 +1315,10 @@ const ALIEN_SKY_LANGUAGES = {
       "k104": "外から見た天の川銀河。Sol と恒星カタログが収める範囲（カタログの恒星の95%）が表示されます。ここから Vega など好きな恒星へ旅できます。",
       "k105": "旅は天の川銀河の外から。遠くから私たちの銀河を眺めます。オリオン腕に入ると、銀河の絵はカタログの本物の星々に変わります。旅は太陽系のすぐ外で終わり、太陽と惑星たちが見えます。ズームすると、宇宙で回る地球が現れます。",
       "k106": "App Store からダウンロード",
-      "k107": "起動時、アプリが現在地を探している間はパネルが表示されます（最大15秒）。見つからない場合は最後に確認された位置を使い、それもなければ緯度0°・経度0°を使って、そのことをお知らせします。"
+      "k107": "起動時、アプリが現在地を探している間はパネルが表示されます（最大15秒）。見つからない場合は最後に確認された位置を使い、それもなければ緯度0°・経度0°を使って、そのことをお知らせします。",
+      "k108": "今後の予定",
+      "k109": "恒星間の旅のための、より良い恒星カタログ：恒星を地球からの見かけの明るさではなく、本当の明るさ（絶対等級）で選ぶようになります。これにより、太陽から遠く離れた明るい恒星がもっと旅に加わり、最も近い恒星も残ります。",
+      "k110": "系外惑星のある恒星のカタログは、NASA Exoplanet Archive の新しい発見に合わせて更新されます。"
     },
     "htmlLang": "ja-JP",
     "ogLocale": "ja_JP"
@@ -1387,7 +1426,10 @@ const ALIEN_SKY_LANGUAGES = {
       "k104": "바깥에서 본 우리은하. Sol과 별 목록이 포함하는 영역(목록 별의 95%)이 표시됩니다. 여기에서 Vega 같은 어떤 별로든 여행할 수 있습니다.",
       "k105": "이 여행은 우리은하 밖에서 시작해, 멀리서 우리 은하를 바라봅니다. 오리온 팔로 들어가면, 은하 그림이 목록에 있는 실제 별들로 바뀝니다. 여행은 태양계 바로 바깥에서 끝나고, 태양과 행성들이 눈앞에 보입니다. 확대하면, 우주에서 자전하는 지구가 나타납니다.",
       "k106": "App Store에서 다운로드",
-      "k107": "실행 시 앱이 위치를 찾는 동안 패널이 표시됩니다(최대 15초). 위치를 찾지 못하면 마지막으로 알려진 위치를 사용하고, 그것도 없으면 위도 0°, 경도 0°를 사용하며 그 사실을 알려 줍니다."
+      "k107": "실행 시 앱이 위치를 찾는 동안 패널이 표시됩니다(최대 15초). 위치를 찾지 못하면 마지막으로 알려진 위치를 사용하고, 그것도 없으면 위도 0°, 경도 0°를 사용하며 그 사실을 알려 줍니다.",
+      "k108": "준비 중인 기능",
+      "k109": "성간 여행을 위한 더 나은 별 목록: 별을 지구에서 보이는 밝기가 아니라 실제 밝기(절대등급)로 선택하게 됩니다. 그래서 태양에서 멀리 떨어진 밝은 별이 더 많이 여행에 함께하고, 가장 가까운 별들은 그대로 남습니다.",
+      "k110": "외계 행성이 있는 별 목록은 NASA Exoplanet Archive의 새로운 발견에 따라 업데이트됩니다."
     },
     "htmlLang": "ko-KR",
     "ogLocale": "ko_KR"
