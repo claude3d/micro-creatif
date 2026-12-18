@@ -1,5 +1,9 @@
 /* Micro Créatif
    Virtual Telescope website languages
+   Version 3.4 — 2026-12-18 12:50 (Vietnam time), by Claude AI: k65 says atmospheric refraction only if selected in
+   Settings, in the 12 languages.
+   Version 3.3 — 2026-12-18 12:40 (Vietnam time), by Claude AI: k65 now lists the corrections applied to each star
+   (proper motion, precession, nutation, annual aberration, atmospheric refraction), in the 12 languages.
    Version 3.2 — 2026-12-18 08:05 (Vietnam time), by Claude AI: k64–k67, the new section "A telescope simulator that
    calculates the sky" (Virtual Telescope Pro), in the 12 languages.
    Version 3.1 — 2026-12-14 20:40 (Vietnam time), by Claude AI: the Tethys picture is removed, so k13 is the Titan caption
@@ -128,7 +132,7 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "Die hellen Ausrichtungssterne zum Ausrichten Ihres Teleskops.",
       "k51": "Tippen Sie auf einen Stern oder Planeten, um seine Informationen zu sehen. Der Katalog der kostenlosen App umfasst rund 110,000 Sterne; Pro umfasst rund 2.5 Millionen und zeigt zusätzlich die wichtigsten Monde von Mars, Jupiter und Saturn.",
       "k64": "Ein Teleskopsimulator, der den Himmel berechnet",
-      "k65": "Bei Virtual Telescope Pro wählen Sie, wohin Sie Ihr Teleskop richten, oder, wenn Sie in der Liste die Sonne, den Mond, einen Planeten, einen bestimmten Stern oder ein Messier-Objekt auswählen, sagt Ihnen die App, in welche Richtung Sie zielen müssen. Aus einem Katalog mit rund 2.5 Millionen Sternen baut sie dann das Gesichtsfeld Stern für Stern auf: Es sind keine vorgefertigten Bilder.",
+      "k65": "Bei Virtual Telescope Pro wählen Sie, wohin Sie Ihr Teleskop richten, oder, wenn Sie in der Liste die Sonne, den Mond, einen Planeten, einen bestimmten Stern oder ein Messier-Objekt auswählen, sagt Ihnen die App, in welche Richtung Sie zielen müssen. Aus einem Katalog mit rund 2.5 Millionen Sternen berechnet sie die Position jedes einzelnen Sterns für den gegenwärtigen Augenblick, nachdem sie die Korrekturen für Eigenbewegung, Präzession, Nutation, jährliche Aberration und atmosphärische Refraktion (wenn sie in den Einstellungen gewählt ist) angebracht hat. Dann baut sie das Gesichtsfeld Stern für Stern auf: Es sind keine vorgefertigten Bilder.",
       "k66": "Die Planeten, die wichtigsten Monde von Mars, Jupiter und Saturn sowie die 110 Messier-Objekte, als Fotografien dargestellt, werden an ihren genauen Positionen eingefügt. Auch die Ausrichtung der Saturnringe und die Position des Großen Roten Flecks auf Jupiter werden berücksichtigt.",
       "k67": "Außerdem enthält sie einen Koordinatenumrechner: RA/Dec, Stundenwinkel und Azimut/Höhe."
     },
@@ -204,7 +208,7 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "The bright alignment stars, to align your telescope.",
       "k51": "Tap a star or a planet for its information. The free app’s catalog has about 110,000 stars; Pro has about 2.5 million and adds the main moons of Mars, Jupiter and Saturn.",
       "k64": "A telescope simulator that calculates the sky",
-      "k65": "With Virtual Telescope Pro, you choose where to point your telescope or, if you select the Sun, the Moon, a planet, a specific star or a Messier object from the list, the app tells you which direction to aim. From a catalog of about 2.5 million stars, it then builds the field of view star by star: these are not predefined images.",
+      "k65": "With Virtual Telescope Pro, you choose where to point your telescope or, if you select the Sun, the Moon, a planet, a specific star or a Messier object from the list, the app tells you which direction to aim. From a catalog of about 2.5 million stars, it calculates the position of each one at the present moment, after applying the corrections for proper motion, precession, nutation, annual aberration and atmospheric refraction (if selected in Settings). It then builds the field of view star by star: these are not predefined images.",
       "k66": "The planets, the main moons of Mars, Jupiter and Saturn, and the 110 Messier objects, shown as photographs, are added at their exact positions. The orientation of Saturn’s rings and the position of Jupiter’s Great Red Spot are also respected.",
       "k67": "It also includes a coordinate converter: RA/Dec, hour angle and azimuth/altitude."
     },
@@ -280,7 +284,7 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "Las estrellas brillantes de alineación, para alinear su telescopio.",
       "k51": "Toque una estrella o un planeta para ver su información. El catálogo de la app gratuita tiene unas 110,000 estrellas; Pro tiene unos 2.5 millones y añade las principales lunas de Marte, Júpiter y Saturno.",
       "k64": "Un simulador de telescopio que calcula el cielo",
-      "k65": "Con Virtual Telescope Pro, usted elige hacia dónde apuntar su telescopio o, si selecciona en la lista el Sol, la Luna, un planeta, una estrella concreta o un objeto Messier, la app le indica en qué dirección apuntar. A partir de un catálogo de unos 2.5 millones de estrellas, construye entonces el campo visual estrella por estrella: no son imágenes predefinidas.",
+      "k65": "Con Virtual Telescope Pro, usted elige hacia dónde apuntar su telescopio o, si selecciona en la lista el Sol, la Luna, un planeta, una estrella concreta o un objeto Messier, la app le indica en qué dirección apuntar. A partir de un catálogo de unos 2.5 millones de estrellas, calcula la posición de cada una en el momento presente, tras aplicar las correcciones de movimiento propio, precesión, nutación, aberración anual y refracción atmosférica (si está seleccionada en Ajustes). Construye entonces el campo visual estrella por estrella: no son imágenes predefinidas.",
       "k66": "Los planetas, las principales lunas de Marte, Júpiter y Saturno, y los 110 objetos Messier, representados con fotografías, se añaden en sus posiciones exactas. También se respetan la orientación de los anillos de Saturno y la posición de la Gran Mancha Roja de Júpiter.",
       "k67": "Incluye además un conversor de coordenadas: AR/Dec, ángulo horario y acimut/altura."
     },
@@ -356,7 +360,7 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "Les étoiles brillantes d’alignement, pour aligner votre télescope.",
       "k51": "Touchez une étoile ou une planète pour voir ses informations. Le catalogue de l’app gratuite compte environ 110,000 étoiles ; Pro en compte environ 2.5 millions et ajoute les principales lunes de Mars, de Jupiter et de Saturne.",
       "k64": "Un simulateur de télescope qui calcule le ciel",
-      "k65": "Avec Virtual Telescope Pro, vous choisissez où pointer votre télescope ou, si vous sélectionnez dans la liste le Soleil, la Lune, une planète, une étoile spécifique ou un objet de Messier, l’application vous indique la direction à viser. À partir d’un catalogue d’environ 2.5 millions d’étoiles, elle construit alors le champ de vision étoile par étoile : ce ne sont pas des images prédéfinies.",
+      "k65": "Avec Virtual Telescope Pro, vous choisissez où pointer votre télescope ou, si vous sélectionnez dans la liste le Soleil, la Lune, une planète, une étoile spécifique ou un objet de Messier, l’application vous indique la direction à viser. À partir d’un catalogue d’environ 2.5 millions d’étoiles, elle calcule la position de chacune à l’instant présent, après avoir fait les corrections pour : mouvement propre, précession, nutation, aberration annuelle, puis réfraction atmosphérique (si elle est sélectionnée dans Réglages). Elle construit alors le champ de vision étoile par étoile : ce ne sont pas des images prédéfinies.",
       "k66": "S’y ajoutent, à leur position exacte, les planètes, les principales lunes de Mars, de Jupiter et de Saturne, ainsi que les 110 objets de Messier, représentés par des photographies. L’orientation des anneaux de Saturne et la position de la Grande Tache rouge de Jupiter sont également respectées.",
       "k67": "Elle comprend aussi un convertisseur de coordonnées : AD/Déc, angle horaire et azimut/hauteur."
     },
@@ -432,7 +436,7 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "Le stelle brillanti di allineamento, per allineare il tuo telescopio.",
       "k51": "Tocca una stella o un pianeta per le sue informazioni. Il catalogo dell’app gratuita ha circa 110,000 stelle; Pro ne ha circa 2.5 milioni e aggiunge le principali lune di Marte, Giove e Saturno.",
       "k64": "Un simulatore di telescopio che calcola il cielo",
-      "k65": "Con Virtual Telescope Pro scegli dove puntare il telescopio oppure, se selezioni dall’elenco il Sole, la Luna, un pianeta, una stella specifica o un oggetto di Messier, l’app ti indica la direzione in cui puntare. A partire da un catalogo di circa 2.5 milioni di stelle, costruisce poi il campo visivo stella per stella: non sono immagini predefinite.",
+      "k65": "Con Virtual Telescope Pro scegli dove puntare il telescopio oppure, se selezioni dall’elenco il Sole, la Luna, un pianeta, una stella specifica o un oggetto di Messier, l’app ti indica la direzione in cui puntare. A partire da un catalogo di circa 2.5 milioni di stelle, calcola la posizione di ciascuna nel momento presente, dopo aver applicato le correzioni per moto proprio, precessione, nutazione, aberrazione annua e rifrazione atmosferica (se selezionata in Impostazioni). Costruisce poi il campo visivo stella per stella: non sono immagini predefinite.",
       "k66": "I pianeti, le principali lune di Marte, Giove e Saturno e i 110 oggetti di Messier, rappresentati da fotografie, vengono aggiunti nelle loro posizioni esatte. Sono rispettati anche l’orientamento degli anelli di Saturno e la posizione della Grande Macchia Rossa di Giove.",
       "k67": "Include anche un convertitore di coordinate: AR/Dec, angolo orario e azimut/altezza."
     },
@@ -508,7 +512,7 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "Các sao căn chỉnh sáng, để căn chỉnh kính thiên văn của bạn.",
       "k51": "Chạm vào một ngôi sao hoặc hành tinh để xem thông tin. Danh mục của ứng dụng miễn phí có khoảng 110,000 ngôi sao; Pro có khoảng 2.5 triệu và bổ sung các vệ tinh chính của Sao Hỏa, Sao Mộc và Sao Thổ.",
       "k64": "Trình mô phỏng kính thiên văn tính toán bầu trời",
-      "k65": "Với Virtual Telescope Pro, bạn chọn hướng để chĩa kính thiên văn, hoặc nếu bạn chọn trong danh sách Mặt Trời, Mặt Trăng, một hành tinh, một ngôi sao cụ thể hay một thiên thể Messier, ứng dụng sẽ cho bạn biết cần hướng kính về đâu. Từ danh mục khoảng 2.5 triệu ngôi sao, ứng dụng dựng nên trường nhìn từng ngôi sao một: đây không phải là hình ảnh dựng sẵn.",
+      "k65": "Với Virtual Telescope Pro, bạn chọn hướng để chĩa kính thiên văn, hoặc nếu bạn chọn trong danh sách Mặt Trời, Mặt Trăng, một hành tinh, một ngôi sao cụ thể hay một thiên thể Messier, ứng dụng sẽ cho bạn biết cần hướng kính về đâu. Từ danh mục khoảng 2.5 triệu ngôi sao, ứng dụng tính vị trí của từng ngôi sao vào thời điểm hiện tại, sau khi áp dụng các hiệu chỉnh về chuyển động riêng, tuế sai, chương động, quang sai thường niên và khúc xạ khí quyển (nếu được chọn trong Cài đặt). Sau đó ứng dụng dựng trường nhìn từng ngôi sao một: đây không phải là hình ảnh dựng sẵn.",
       "k66": "Các hành tinh, các vệ tinh chính của Sao Hỏa, Sao Mộc và Sao Thổ, cùng 110 thiên thể Messier được thể hiện bằng ảnh chụp, được thêm vào đúng vị trí của chúng. Hướng của vành đai Sao Thổ và vị trí Vết Đỏ Lớn của Sao Mộc cũng được thể hiện đúng.",
       "k67": "Ứng dụng còn có công cụ chuyển đổi tọa độ: RA/Dec, góc giờ và phương vị/độ cao."
     },
@@ -584,7 +588,7 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "Яркие звёзды для выравнивания вашего телескопа.",
       "k51": "Нажмите на звезду или планету, чтобы увидеть сведения о ней. Каталог бесплатного приложения — около 110,000 звёзд; в Pro — около 2.5 миллиона, а также основные спутники Марса, Юпитера и Сатурна.",
       "k64": "Симулятор телескопа, который вычисляет небо",
-      "k65": "В Virtual Telescope Pro вы сами выбираете, куда направить телескоп, а если выберете в списке Солнце, Луну, планету, конкретную звезду или объект Мессье, приложение подскажет, в каком направлении его навести. Затем по каталогу примерно из 2.5 миллиона звёзд оно строит поле зрения звезда за звездой: это не готовые картинки.",
+      "k65": "В Virtual Telescope Pro вы сами выбираете, куда направить телескоп, а если выберете в списке Солнце, Луну, планету, конкретную звезду или объект Мессье, приложение подскажет, в каком направлении его навести. По каталогу примерно из 2.5 миллиона звёзд оно вычисляет положение каждой из них на настоящий момент, учтя поправки на собственное движение, прецессию, нутацию, годичную аберрацию и атмосферную рефракцию (если она выбрана в настройках). Затем оно строит поле зрения звезда за звездой: это не готовые картинки.",
       "k66": "Планеты, основные спутники Марса, Юпитера и Сатурна, а также 110 объектов Мессье, показанные фотографиями, добавляются в их точных положениях. Учитываются и ориентация колец Сатурна, и положение Большого красного пятна Юпитера.",
       "k67": "Есть и конвертер координат: RA/Dec, часовой угол и азимут/высота."
     },
@@ -660,7 +664,7 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "نجوم المحاذاة الساطعة، لمحاذاة تلسكوبك.",
       "k51": "المس نجمًا أو كوكبًا لعرض معلوماته. يضم فهرس التطبيق المجاني نحو 110,000 نجم؛ ويضم Pro نحو 2.5 مليون نجم ويضيف الأقمار الرئيسية للمريخ والمشتري وزحل.",
       "k64": "محاكي تلسكوب يحسب السماء",
-      "k65": "في Virtual Telescope Pro تختار أنت الاتجاه الذي توجّه إليه تلسكوبك، أو إذا اخترت من القائمة الشمس أو القمر أو كوكبًا أو نجمًا معيّنًا أو جرمًا من أجرام مسييه، يخبرك التطبيق بالاتجاه الذي يجب أن توجّهه إليه. ثم يبني مجال الرؤية نجمًا نجمًا من فهرس يضم نحو 2.5 مليون نجم: فهي ليست صورًا معدّة مسبقًا.",
+      "k65": "في Virtual Telescope Pro تختار أنت الاتجاه الذي توجّه إليه تلسكوبك، أو إذا اخترت من القائمة الشمس أو القمر أو كوكبًا أو نجمًا معيّنًا أو جرمًا من أجرام مسييه، يخبرك التطبيق بالاتجاه الذي يجب أن توجّهه إليه. ومن فهرس يضم نحو 2.5 مليون نجم، يحسب موضع كل نجم في اللحظة الحالية بعد تطبيق تصحيحات الحركة الذاتية والمبادرة والتنوّس والزيغ السنوي والانكسار الجوي (إذا كان مفعّلًا في الإعدادات). ثم يبني مجال الرؤية نجمًا نجمًا: فهي ليست صورًا معدّة مسبقًا.",
       "k66": "وتضاف في مواقعها الدقيقة الكواكب، والأقمار الرئيسية للمريخ والمشتري وزحل، وأجرام مسييه الـ110 ممثَّلةً بصور فوتوغرافية. كما يُراعى اتجاه حلقات زحل وموقع البقعة الحمراء العظيمة على المشتري.",
       "k67": "ويتضمن أيضًا محوّل إحداثيات: RA/Dec والزاوية الساعية والسمت/الارتفاع."
     },
@@ -736,7 +740,7 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "明亮的校准星，用于校准您的望远镜。",
       "k51": "轻点恒星或行星查看其信息。免费版的星表约有 11 万颗恒星；Pro 约有 250 万颗，并增加火星、木星和土星的主要卫星。",
       "k64": "会计算天空的望远镜模拟器",
-      "k65": "在 Virtual Telescope Pro 中，您可以自行选择望远镜的指向；如果您从列表中选择太阳、月亮、某颗行星、某颗特定恒星或某个梅西耶天体，应用会告诉您应该朝哪个方向指向。随后，它根据约 250 万颗恒星的星表，逐颗构建出视场：这些并不是预先制作好的图像。",
+      "k65": "在 Virtual Telescope Pro 中，您可以自行选择望远镜的指向；如果您从列表中选择太阳、月亮、某颗行星、某颗特定恒星或某个梅西耶天体，应用会告诉您应该朝哪个方向指向。它根据约 250 万颗恒星的星表，在完成自行、岁差、章动、周年光行差和大气折射（若在设置中选择）的修正后，计算每颗恒星此刻的位置。随后逐颗构建出视场：这些并不是预先制作好的图像。",
       "k66": "行星、火星、木星和土星的主要卫星，以及以照片呈现的 110 个梅西耶天体，都添加在它们的精确位置上。土星环的朝向和木星大红斑的位置也如实呈现。",
       "k67": "它还包含坐标转换器：RA/Dec、时角和方位角/高度角。"
     },
@@ -812,7 +816,7 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "明亮的校準星，用於校準您的望遠鏡。",
       "k51": "輕點恆星或行星查看其資訊。免費版的星表約有 11 萬顆恆星；Pro 約有 250 萬顆，並增加火星、木星和土星的主要衛星。",
       "k64": "會計算天空的望遠鏡模擬器",
-      "k65": "在 Virtual Telescope Pro 中，您可以自行選擇望遠鏡的指向；如果您從列表中選擇太陽、月亮、某顆行星、某顆特定恆星或某個梅西耶天體，應用程式會告訴您應該朝哪個方向指向。隨後，它根據約 250 萬顆恆星的星表，逐顆建構出視場：這些並不是預先製作好的影像。",
+      "k65": "在 Virtual Telescope Pro 中，您可以自行選擇望遠鏡的指向；如果您從列表中選擇太陽、月亮、某顆行星、某顆特定恆星或某個梅西耶天體，應用程式會告訴您應該朝哪個方向指向。它根據約 250 萬顆恆星的星表，在完成自行、歲差、章動、周年光行差和大氣折射（若在設定中選擇）的修正後，計算每顆恆星此刻的位置。隨後逐顆建構出視場：這些並不是預先製作好的影像。",
       "k66": "行星、火星、木星和土星的主要衛星，以及以照片呈現的 110 個梅西耶天體，都加在它們的精確位置上。土星環的朝向和木星大紅斑的位置也如實呈現。",
       "k67": "它還包含座標轉換器：RA/Dec、時角和方位角/高度角。"
     },
@@ -888,7 +892,7 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "望遠鏡のアライメントに使う明るい星。",
       "k51": "恒星や惑星をタップすると情報を表示。無料版のカタログは約11万個の恒星、Pro は約250万個で、火星・木星・土星の主な衛星も加わります。",
       "k64": "空を計算する望遠鏡シミュレーター",
-      "k65": "Virtual Telescope Pro では、望遠鏡を向ける先を自分で選べます。また、リストから太陽、月、惑星、特定の恒星、メシエ天体を選ぶと、どの方向に向ければよいかをアプリが教えてくれます。そして約250万個の恒星のカタログから、視野を星ひとつずつ作り上げます。あらかじめ用意された画像ではありません。",
+      "k65": "Virtual Telescope Pro では、望遠鏡を向ける先を自分で選べます。また、リストから太陽、月、惑星、特定の恒星、メシエ天体を選ぶと、どの方向に向ければよいかをアプリが教えてくれます。約250万個の恒星のカタログから、固有運動、歳差、章動、年周光行差、大気差（設定で選択している場合）の補正を行ったうえで、各恒星の現在の位置を計算し、視野を星ひとつずつ作り上げます。あらかじめ用意された画像ではありません。",
       "k66": "惑星、火星・木星・土星の主な衛星、そして写真で表示される110個のメシエ天体が、正確な位置に加えられます。土星の環の向きや、木星の大赤斑の位置も再現されます。",
       "k67": "座標変換ツール（RA/Dec、時角、方位角/高度）も備えています。"
     },
@@ -964,7 +968,7 @@ const VIRTUAL_TELESCOPE_LANGUAGES = {
       "k48": "망원경 정렬에 쓰는 밝은 정렬용 별.",
       "k51": "별이나 행성을 탭하면 정보가 나타납니다. 무료 앱의 카탈로그는 약 11만 개의 별, Pro는 약 250만 개이며 화성·목성·토성의 주요 위성도 더합니다.",
       "k64": "하늘을 계산하는 망원경 시뮬레이터",
-      "k65": "Virtual Telescope Pro에서는 망원경을 향할 곳을 직접 고르거나, 목록에서 태양, 달, 행성, 특정 별 또는 메시에 천체를 선택하면 앱이 어느 방향을 겨눠야 하는지 알려 줍니다. 그런 다음 약 250만 개의 별이 담긴 카탈로그로 시야를 별 하나하나 구성합니다. 미리 만들어 둔 이미지가 아닙니다.",
+      "k65": "Virtual Telescope Pro에서는 망원경을 향할 곳을 직접 고르거나, 목록에서 태양, 달, 행성, 특정 별 또는 메시에 천체를 선택하면 앱이 어느 방향을 겨눠야 하는지 알려 줍니다. 약 250만 개의 별이 담긴 카탈로그에서 고유운동, 세차, 장동, 연주광행차, 대기 굴절(설정에서 선택한 경우)을 보정한 뒤 각 별의 현재 위치를 계산하고, 시야를 별 하나하나 구성합니다. 미리 만들어 둔 이미지가 아닙니다.",
       "k66": "행성, 화성·목성·토성의 주요 위성, 그리고 사진으로 표현된 110개의 메시에 천체가 정확한 위치에 더해집니다. 토성 고리의 방향과 목성 대적점의 위치도 그대로 반영됩니다.",
       "k67": "좌표 변환기(RA/Dec, 시간각, 방위각/고도)도 포함되어 있습니다."
     },

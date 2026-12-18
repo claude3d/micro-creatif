@@ -3,6 +3,8 @@
 <html lang="en">
 <!-- Micro Créatif -->
 <!-- virtual-telescope.html -->
+<!-- Version 4.10 — 2026-12-18 12:50 (Vietnam time), by Claude AI: the new section says atmospheric refraction is applied if selected in Settings (k65); languages file loaded as ?v=3.4 -->
+<!-- Version 4.9 — 2026-12-18 12:40 (Vietnam time), by Claude AI: the new section lists the corrections applied to each star (k65, 12 languages); languages file loaded as ?v=3.3 -->
 <!-- Version 4.8 — 2026-12-18 08:05 (Vietnam time), by Claude AI: the new section is translated into the 12 languages (k64–k67); languages file loaded as ?v=3.2 -->
 <!-- Version 4.7 — 2026-12-18 08:05 (Vietnam time), by Claude AI: new section after the Free vs Pro table, "A telescope simulator that calculates the sky" (Virtual Telescope Pro), in English only for now -->
 <!-- Version 4.6 — 2026-12-14 20:45 (Vietnam time), by Claude AI: in the Free vs Pro table, "Stars in their real colours" (k58) moved down to start the Pro-only rows, after the rows both apps have -->
@@ -474,7 +476,7 @@ html[dir="rtl"] .lang-select-wrap .lang-caret-icon{left:9px;}
 </section>
 <section class="card note sky">
 <h2 data-i18n="k64">A telescope simulator that calculates the sky</h2>
-<p data-i18n="k65">With Virtual Telescope Pro, you choose where to point your telescope or, if you select the Sun, the Moon, a planet, a specific star or a Messier object from the list, the app tells you which direction to aim. From a catalog of about 2.5 million stars, it then builds the field of view star by star: these are not predefined images.</p>
+<p data-i18n="k65">With Virtual Telescope Pro, you choose where to point your telescope or, if you select the Sun, the Moon, a planet, a specific star or a Messier object from the list, the app tells you which direction to aim. From a catalog of about 2.5 million stars, it calculates the position of each one at the present moment, after applying the corrections for proper motion, precession, nutation, annual aberration and atmospheric refraction (if selected in Settings). It then builds the field of view star by star: these are not predefined images.</p>
 <p data-i18n="k66">The planets, the main moons of Mars, Jupiter and Saturn, and the 110 Messier objects, shown as photographs, are added at their exact positions. The orientation of Saturn’s rings and the position of Jupiter’s Great Red Spot are also respected.</p>
 <p data-i18n="k67">It also includes a coordinate converter: RA/Dec, hour angle and azimuth/altitude.</p>
 </section>
@@ -505,7 +507,7 @@ html[dir="rtl"] .lang-select-wrap .lang-caret-icon{left:9px;}
 <footer>
 <p>© Micro Créatif</p>
 <p data-i18n="k42"></p>
-<p>Version 4.8</p>
+<p>Version 4.10</p>
 <p data-i18n="k43"></p>
 </footer>
 <script>
@@ -522,7 +524,7 @@ document.querySelectorAll(".submenu a").forEach(function(link){
 link.addEventListener("click",function(){menu.style.display="none";});
 });
 </script>
-<script defer="" src="virtual-telescope-languages.js?v=3.2"></script>
+<script defer="" src="virtual-telescope-languages.js?v=3.4"></script>
 <script>
 (function(){
 const box=document.getElementById("stars");
