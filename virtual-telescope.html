@@ -3,6 +3,8 @@
 <html lang="en">
 <!-- Micro Créatif -->
 <!-- virtual-telescope.html -->
+<!-- Version 4.8 — 2026-12-18 08:05 (Vietnam time), by Claude AI: the new section is translated into the 12 languages (k64–k67); languages file loaded as ?v=3.2 -->
+<!-- Version 4.7 — 2026-12-18 08:05 (Vietnam time), by Claude AI: new section after the Free vs Pro table, "A telescope simulator that calculates the sky" (Virtual Telescope Pro), in English only for now -->
 <!-- Version 4.6 — 2026-12-14 20:45 (Vietnam time), by Claude AI: in the Free vs Pro table, "Stars in their real colours" (k58) moved down to start the Pro-only rows, after the rows both apps have -->
 <!-- Version 4.5 — 2026-12-14 20:40 (Vietnam time), by Claude AI: the Tethys picture is removed (16 pictures); Titan uses k13 again; languages file loaded as ?v=3.1 -->
 <!-- Version 4.4 — 2026-12-14 20:35 (Vietnam time), by Claude AI: the seven pictures removed in 4.3 are back (Titan after Tethys, its caption now k63; the star information after the Pleiades; Go To, Moon Planets &amp; Sun, Alignment Stars, All Stars and Messier Objects after the converter), so the page has 17 pictures; languages file loaded as ?v=3.0 -->
@@ -345,6 +347,7 @@ line-height:1.45;
 max-width:860px;
 margin:0 auto 28px;
 }
+.sky{margin-top:24px;}
 .back{
 display:inline-block;
 margin-top:10px;
@@ -469,6 +472,12 @@ html[dir="rtl"] .lang-select-wrap .lang-caret-icon{left:9px;}
 </tfoot>
 </table>
 </section>
+<section class="card note sky">
+<h2 data-i18n="k64">A telescope simulator that calculates the sky</h2>
+<p data-i18n="k65">With Virtual Telescope Pro, you choose where to point your telescope or, if you select the Sun, the Moon, a planet, a specific star or a Messier object from the list, the app tells you which direction to aim. From a catalog of about 2.5 million stars, it then builds the field of view star by star: these are not predefined images.</p>
+<p data-i18n="k66">The planets, the main moons of Mars, Jupiter and Saturn, and the 110 Messier objects, shown as photographs, are added at their exact positions. The orientation of Saturn’s rings and the position of Jupiter’s Great Red Spot are also respected.</p>
+<p data-i18n="k67">It also includes a coordinate converter: RA/Dec, hour angle and azimuth/altitude.</p>
+</section>
 <div class="cards">
 <div class="card">
 <h2 data-i18n="k31"></h2>
@@ -496,7 +505,7 @@ html[dir="rtl"] .lang-select-wrap .lang-caret-icon{left:9px;}
 <footer>
 <p>© Micro Créatif</p>
 <p data-i18n="k42"></p>
-<p>Version 4.6</p>
+<p>Version 4.8</p>
 <p data-i18n="k43"></p>
 </footer>
 <script>
@@ -513,7 +522,7 @@ document.querySelectorAll(".submenu a").forEach(function(link){
 link.addEventListener("click",function(){menu.style.display="none";});
 });
 </script>
-<script defer="" src="virtual-telescope-languages.js?v=3.1"></script>
+<script defer="" src="virtual-telescope-languages.js?v=3.2"></script>
 <script>
 (function(){
 const box=document.getElementById("stars");
