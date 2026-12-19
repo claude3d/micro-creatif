@@ -2,6 +2,7 @@
 <html lang="en">
 <!-- Micro Créatif -->
 <!-- time-travel.html -->
+<!-- Version 4.38 — 2026-12-19 18:25 (Vietnam time), by Claude AI: YouTube link to the Micro Créatif channel (not to single videos) added to the footer, after Version; footer a styled as the footer text -->
 <!-- Version 4.37 — 2026-12-11 13:00 (Vietnam time), by Claude AI: the space bar always played the guide (with its narration), even when the tutorial or another video was the one on screen, so two narrations could play at once; it now plays or pauses the video most on screen, and each video's own play/pause events handle its narration -->
 <!-- Version 4.36 — 2026-12-11 12:40 (Vietnam time), by Claude AI: tutorial texts loaded as ?v=1.8 (all 12 languages) -->
 <!-- Version 4.35 — 2026-12-11 12:20 (Vietnam time), by Claude AI: the page itself removes the tutorial subtitle after 3 s (small script under the subtitle); tutorial file loaded as ?v=1.7 -->
@@ -592,6 +593,8 @@ font-size:18px;
 line-height:1.7;
 opacity:0.9;
 }
+footer a{color:inherit;text-decoration:underline;}
+.footer-youtube{margin:8px 0;}
 
 /* Compact lower-page layout: wide single-column reading, minimal empty space. */
 .hardcore-catalogue ul{
@@ -1139,7 +1142,8 @@ document.getElementById("tutorialVideo").addEventListener("timeupdate", function
 <footer>
 <p>© Micro Créatif</p>
 <p data-i18n="footer.locations"></p>
-<p>Version 4.37</p>
+<p>Version 4.38</p>
+<div class="footer-youtube"><a href="https://www.youtube.com/@microcreatif" rel="noopener" target="_blank">YouTube</a></div>
 <p data-i18n="footer.privacy"></p>
 </footer>
 
